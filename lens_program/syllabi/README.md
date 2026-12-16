@@ -9,6 +9,7 @@ Format: JHU SOE `SyllabusTemplate_2026.docx`. Required sections, in order: SOE l
 | Course | File | State |
 | --- | --- | --- |
 | LEN 1 | `LEN01_Principles_Syllabus.docx` | **Spring 2027, revised December 16, 2026.** The 15-week course has seven modules and five unchanged CLOs. Its 23 assignments total 100 points across projects (68), Reflections (14), Hypothes.is (14), and individual check-ins (4). Rubrics use Excellent, Proficient, Developing, Beginning, and No Evidence with whole and half points. Projects have separate criteria. Each 2-point activity receives one overall rating. The syllabus includes the current weekly cases, reading assignments, disclosure policy, and meeting windows. The course description, objective mappings, and university grade scale are unchanged. |
+| LEN 1 alignment | [Spring 2027 assessment map](../decisions/12_len01_assessment_map.md) | All 27 module outcomes, five course objectives and 23 graded assignments. |
 | LEN 1 filing | `LEN01_CPC_Course_Proposal_approved.pdf` | The approved CPC new-course proposal (seven-CLO version, 20/20/20/30/10 weights). The CLO set and weights changed in the September redesign; CPC does not need the revised syllabus (editor decision, 2026-09-11; CLOs and weights are course-owned) |
 | LEN 2–10 | — | **Not regenerated.** The June 2026 drafts carry v1 tags, 14-week schedules, and the pre-template format |
 

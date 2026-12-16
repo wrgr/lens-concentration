@@ -16,7 +16,9 @@ The course owner authorized this structure on October 13, 2026, while requesting
 
 The complete cycle—Understand → Map → Design → Build → Instrument → Experiment → Evaluate → Understand, with 8. Refine throughout—spans Modules 5–6. Module 5 explicitly revisits the learning-sciences principle under constraint from CLO 2; Module 6 evaluates, revises, and documents the cycle. The Iteration Cycle Report still assesses CLOs 2 and 5.
 
-## What stays fixed
+## October 2026 baseline
+
+The [December assessment map](12_len01_assessment_map.md) replaces the point scale and deadlines below for Spring 2027. The module sequence and five CLOs remain in effect.
 
 - Course title and numbers: Principles of Learning Engineering for Next-Generation Systems, ED.893.660 / ED.893.860.
 - Fifteen teaching weeks, five CLO statements, and the adopted concentration objectives.

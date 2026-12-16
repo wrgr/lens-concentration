@@ -32,6 +32,8 @@ Every syllabus, every casebook `lens-anchor` field, and every rubric line carryi
 
 ## 2. CLOs
 
+**Spring 2027.** See the [current module and assessment map](12_len01_assessment_map.md) and [syllabus](../syllabi/LEN01_Principles_Syllabus.docx). The assessment column below refers to the earlier A1/A2 structure.
+
 LEN 1 serves **LEO-1** (Systems Analysis) and **LEO-2** (Iterative Development), and **PLO-1, PLO-2, PLO-3**, per doc 2 §5.2.
 
 | CLO | Statement | LEO | PLO | Assessment |
@@ -62,7 +64,7 @@ MLOs live in the module guide and Canvas, not the syllabus. Module grain, 2 to 4
 | 6 | 12–13 | Evaluating and Refining | 5 |
 | 7 | 14–15 | Making the Case | 5 |
 
-See [decision 10](10_len01_seven_module_authoring.md) for authorization, unchanged assessments, Capability Matters explorations, and the Week 7 case replacement. Sections 1, 4, and 5 preserve earlier development findings; they are not a current build-status checklist.
+See [decision 10](10_len01_seven_module_authoring.md) for the October authorization, Capability Matters explorations, and the Week 7 case replacement. Sections 1, 4, and 5 preserve earlier development findings; they are not a current build-status checklist.
 
 ---
 
