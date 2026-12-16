@@ -8,7 +8,7 @@ Format: JHU SOE `SyllabusTemplate_2026.docx`. Required sections, in order: SOE l
 
 | Course | File | State |
 | --- | --- | --- |
-| LEN 1 | `LEN01_Principles_Syllabus.docx` | **Current — September 2026 redesign; seven-module authoring grouping authorized October 13.** SOE template, 15 weeks / 7 modules, **five CLOs** (frame, measure, build), weights 25 / 15 / 15 / 20 / 25. Title corrected to *…for Next-Generation Systems* (the CPC-filed title) on 2026-09-11; the iteration cycle now reads in the eight-step form of doc 2 v2.8 (course description, CLO 5, Assignment 2, Week 10); the AI grading-policy item carries the course-owned policy (AI permitted with declaration; analytical reasoning assessed directly), replacing the SOE default text. Course number set to ED.893.660 (MA) / ED.893.860 (DOC) (editor, 2026-09-11). Grading policy carries the rubric statement (five levels, even split, Mastery = B-range standard, reasoning-and-evidence criterion on every rubric) |
+| LEN 1 | `LEN01_Principles_Syllabus.docx` | **Spring 2027, revised December 16, 2026.** The 15-week course has seven modules and five unchanged CLOs. Its 23 assignments total 100 points across projects (68), Reflections (14), Hypothes.is (14), and individual check-ins (4). Rubrics use Excellent, Proficient, Developing, Beginning, and No Evidence with whole and half points. Projects have separate criteria. Each 2-point activity receives one overall rating. The syllabus includes the current weekly cases, reading assignments, disclosure policy, and meeting windows. The course description, objective mappings, and university grade scale are unchanged. |
 | LEN 1 filing | `LEN01_CPC_Course_Proposal_approved.pdf` | The approved CPC new-course proposal (seven-CLO version, 20/20/20/30/10 weights). The CLO set and weights changed in the September redesign; CPC does not need the revised syllabus (editor decision, 2026-09-11; CLOs and weights are course-owned) |
 | LEN 2–10 | — | **Not regenerated.** The June 2026 drafts carry v1 tags, 14-week schedules, and the pre-template format |
 
@@ -22,7 +22,7 @@ Format: JHU SOE `SyllabusTemplate_2026.docx`. Required sections, in order: SOE l
 
 **Additional Reading is one peer-reviewed paper per week.** Where the available literature does not supply one at that standard, the syllabus says so in its Course Notes rather than presenting a weaker source as equivalent. LEN 1 flags four such weeks.
 
-**A case is assigned every week.** Until cases are selected, slots are specified by what the case must teach. Case identifiers go in at LMS build.
+**A case is assigned every week.** LEN 1 lists each case by number and title. The weekly reading guides include stable identifiers and disclosures.
 
 **The syllabus `.docx` has no `.md` source.** Edits are made in the docx itself (python-docx or Word) and logged in the Status row; this is the one `lens_program/` docx that is not regenerated from Markdown.
 
@@ -34,4 +34,4 @@ Read `../decisions/03_tag_renumber_v1_to_v21.md` §1 first. The tag remap is a t
 
 ## October module grouping
 
-[Decision 10](../decisions/10_len01_seven_module_authoring.md) splits the iteration work into Designing and Building (Weeks 10–11) and Evaluating and Refining (Weeks 12–13); Making the Case becomes Module 7. Weekly content, CLO statements, weights, points, and deadlines are preserved. Course authoring and editorial review remain in the private companion repository.
+[Decision 10](../decisions/10_len01_seven_module_authoring.md) splits the iteration work into Designing and Building (Weeks 10–11) and Evaluating and Refining (Weeks 12–13); Making the Case becomes Module 7. That October decision preserved the grading plan then in use. The December 16 revision sets the current assignment values and deadlines. Course authoring and editorial review remain in the private companion repository.
