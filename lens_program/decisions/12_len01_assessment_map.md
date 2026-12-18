@@ -1,4 +1,4 @@
-# LEN01 course and module assessment map
+# LENS01 course and module assessment map
 
 **Spring 2027 · ED.893.660 and ED.893.860**
 
