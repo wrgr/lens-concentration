@@ -367,12 +367,13 @@
 // Each case keeps its own counter (reset in `case()`); `#cn()` steps
 // it and prints the next superscript number. The matching reference
 // text is supplied, in the same order, to `case-references()`. The
-// marker count must equal the reference-list length — enforced by
-// scripts/check-cases.sh.
+// marker count cannot exceed the reference-list length. Additional
+// source entries may follow the numbered inline citations.
 #let case-cite = counter("case-cite")
 #let cn() = context {
   case-cite.step()
-  cite-num(case-cite.get().first())
+  // The current context reads the counter before the emitted step.
+  cite-num(case-cite.get().first() + 1)
 }
 
 // ---- Per-case numbered reference list ----

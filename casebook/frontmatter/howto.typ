@@ -22,14 +22,15 @@
 #set par(justify: true, leading: 0.64em)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  This book collects a growing record of real incidents in which capability —
-  what people could or could not do inside a complex system —
-  determined whether the system worked. Some are failures: lives
-  lost, systems wrecked, billions written off. Some are successes:
-  deliberate interventions that engineered capability into the
-  architecture of the work. Together they form an evidence base for
-  the argument that capability is a designable, measurable property
-  of every complex system.
+  Read the teaching label separately from the historical outcome.
+  *Documented learning engineering* presents an intervention or evaluation.
+  *Potential learning engineering response* identifies a task the record
+  gives us reason to redesign, rehearse or assess. Its proposed response
+  remains to be tested. *Capability design* shows how tools, roles or rules
+  change the conditions for performance. *Failure diagnosis* and *Context
+  and comparison* help you decide what evidence to collect and whether a
+  learning intervention fits. The closing epilogue is a prospective studio
+  invitation.
 ]
 
 #v(6pt)
@@ -148,10 +149,9 @@
   stroke: (left: 2pt + gold),
   {
     text(font: serif, size: 11pt, style: "italic", fill: navy)[
-      The strongest cases pair a catastrophic failure with a systematic
-      capability intervention. Together they show both the cost of the gap and
-      the tractability of the solution. The discipline that closes that gap is
-      learning engineering.
+      Compare a documented failure with a related intervention. Ask what
+      people needed to do, what the system made possible, and what
+      evidence would justify a change in your own setting.
     ]
   }
 )

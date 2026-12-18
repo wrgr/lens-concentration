@@ -641,39 +641,18 @@
 #case(
   number: 15,
   slug: "i-pass-handoff-bundle-structuring-the",
-  title: "I-PASS Handoff Bundle — Structuring the Human-to-Human Transfer",
+  title: "I-PASS — Designing a Reliable Clinical Handoff",
   year: "2014",
   domains-list: ("clinical care", "patient safety", "team communication"),
   modes-code: "HKN",
-  impact: "Across nine pediatric residency programs, implementation of the I-PASS handoff bundle (mnemonic + training + faculty development + sustainability campaign) was associated with a 23% relative reduction in medical errors and a 30% reduction in preventable adverse events, without negatively affecting resident workflow — the study design 'precludes definitively establishing a causal link'",
+  impact: "Across nine pediatric residency programs, medical errors fell 23% and preventable adverse events fell 30% after the handoff bundle was introduced.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
   induced-anchor: "3.3",
   lens-anchor: "D2/PT5",
   leo-anchor: "LEO-2, LEO-5",
-  summary: [
-    The shift-change handoff is the moment in inpatient care where
-    patient state has to be transferred accurately across a human
-    boundary under time pressure. Loss of safety-critical
-    information at handoff is a documented failure mode, and the
-    cognitive demand on the outgoing resident — synthesize, prioritize,
-    and convey — exceeds what unaided improvisation can reliably
-    deliver. I-PASS is a structured handoff bundle: a mnemonic
-    (Illness severity, Patient summary, Action list, Situation
-    awareness and contingency planning, Synthesis by receiver),
-    paired with formal trainee education, faculty development, and
-    a sustainability campaign. Starmer et al. (_NEJM_, 2014) studied
-    its implementation at nine pediatric residency programs and
-    reported a 23% relative reduction in medical errors and a 30% reduction in preventable adverse events, with no negative effect on resident workflow. The hedge survives verbatim: the authors
-    state plainly that "our study design precludes definitively
-    establishing a causal link." Published correspondence cautions
-    against implementing the mnemonic alone without the full
-    bundle. The case is the structured-transfer companion to Case
-    177 (CIRAS) at the cultural-half-of-capability layer, and the
-    small-tier intervention spine for state-transparency under
-    stress.
-  ],
+  summary: [I-PASS pairs a structured oral and written handoff with resident practice, faculty observation and feedback, and support for sustained use. The receiving clinician summarizes the handoff to check understanding. In a nine-site before-and-after study, handoffs improved and error rates fell, without a significant change in observed workflow or handoff duration. The evaluation studied the bundle as a whole.],
   sections: (
     [
       The shift-change handoff is a structural risk point in
@@ -721,14 +700,9 @@
       The hedge is binding and survives into the case
       verbatim. The authors state in the published paper that
       "our study design precludes definitively establishing a
-      causal link" — pre/post evaluation across multiple sites is
-      the strongest practical design in this setting, and it
-      cannot rule out secular trends in patient-safety culture,
+      causal link" — the before-and-after evaluation cannot rule out secular trends in patient-safety culture,
       simultaneous quality-improvement work, or the
-      sites' own selection into the trial. The 23% reduction is
-      the strongest available evidence; it is not closed proof
-      that the bundle alone produced the effect. Treating it as
-      either is a misreading of what the study design supports.#cn()
+      sites' own selection into the trial. Significant reductions in medical errors occurred at six of the nine sites.#cn()
     ],
     [
       What the case carries for the corpus is the
@@ -743,8 +717,8 @@
       faculty development, sustainability) is what makes the
       mnemonic real in operation. The pattern is partly borrowed
       from aviation discipline, so the case also seeds the
-      cross-domain-adaptation conversation that v1 Cases 117 (CRM)
-      and 89 (ASRS) anchor in aviation evidence.
+      cross-domain-adaptation conversation that Cases 117 (CRM)
+      and 119 (ASRS) anchor in aviation evidence.
     ],
   ),
   beats: (
@@ -754,52 +728,32 @@
     "Hedge preserved verbatim: 'our study design precludes definitively establishing a causal link'",
     "Published correspondence cautions against implementing the mnemonic alone without the full bundle",
   ),
-  approaches: (
-    during: (
-      [Specify the information classes the receiver needs in order to take over safely (illness severity, patient summary, action list, situation awareness, synthesis by receiver) and structure the handoff conversation around them, rather than around the outgoing operator's narrative preference.],
-      [Treat the mnemonic, the trainee education, the faculty development, and the sustainability campaign as one bundle; the published correspondence is explicit that the mnemonic alone does not carry the result.],
-      [Design the evaluation to track preventable adverse events and resident workflow together, so that the intervention's effect on patient harm and on the work it adds are visible in the same evidence record.],
-    ),
-    after: (
-      [Report the 23\% relative reduction together with the verbatim hedge that "our study design precludes definitively establishing a causal link"; the strongest available evidence is not closed proof.],
-      [Carry the bundle-not-mnemonic warning into any adaptation: implementations that drop the faculty-development and sustainability components are not implementations of the intervention the published evidence is about.],
-      [Build the cross-domain adaptation conversation deliberately — aviation CRM and ASRS evidence (v1 Cases 117, 119) is part of the I-PASS lineage and CIRAS (Case 177) is the non-aviation companion at the cultural-commitment layer.],
-    ),
-  ),
+  approaches: none,
   references: (
-    [Starmer, A. J., Spector, N. D., Srivastava, R., West, D. C., Rosenbluth, G., Allen, A. D., Noble, E. L., Tse, L. L., Dalal, A. K., Keohane, C. A., Lipsitz, S. R., Rothschild, J. M., Wien, M. F., Yoon, C. S., Zigmont, K. R., Wilson, K. M., O'Toole, J. K., Solan, L. G., Aylor, M., Bismilla, Z., Coffey, M., Mahant, S., Blankenburg, R. L., Destino, L. A., Everhart, J. L., Patel, S. J., Bale, J. F., Spackman, J. B., Stevenson, A. T., Calaman, S., Cole, F. S., Balmer, D. F., Hepps, J. H., Lopreiato, J. O., Yu, C. E., Sectish, T. C., \& Landrigan, C. P. (2014). Changes in medical errors after implementation of a handoff program. _New England Journal of Medicine_, 371(19):1803–1812. doi:10.1056/NEJMsa1405556 — the case's primary evaluation.],
+    [Starmer, A. J., Spector, N. D., Srivastava, R., West, D. C., Rosenbluth, G., Allen, A. D., Noble, E. L., Tse, L. L., Dalal, A. K., Keohane, C. A., Lipsitz, S. R., Rothschild, J. M., Wien, M. F., Yoon, C. S., Zigmont, K. R., Wilson, K. M., O'Toole, J. K., Solan, L. G., Aylor, M., Bismilla, Z., Coffey, M., Mahant, S., Blankenburg, R. L., Destino, L. A., Everhart, J. L., Patel, S. J., Bale, J. F., Spackman, J. B., Stevenson, A. T., Calaman, S., Cole, F. S., Balmer, D. F., Hepps, J. H., Lopreiato, J. O., Yu, C. E., Sectish, T. C., \& Landrigan, C. P. (2014). Changes in medical errors after implementation of a handoff program. _New England Journal of Medicine_, 371(19):1803–1812. #link("https://doi.org/10.1056/NEJMsa1405556")[doi:10.1056/NEJMsa1405556] — the case's primary evaluation.],
     [Colligan, L., Brick, D., \& Patterson, E. S. (2015). Changes in medical errors with a handoff program. _New England Journal of Medicine_, 372(5):490 — the correspondence cautioning against implementing the mnemonic alone; authors' reply at 372(5):490–491.],
     [Sectish, T. C., Starmer, A. J., Landrigan, C. P., \& Spector, N. D. (2010). Establishing a multisite education and research project requires leadership, expertise, collaboration, and an important aim. _Pediatrics_, 126(4):619–622 — the I-PASS Study Group methodology and design rationale.],
     [Cohen, M. D., \& Hilligoss, P. B. (2010). The published literature on handoffs in hospitals: deficiencies identified in an extensive review. _Quality and Safety in Health Care_ — the broader handoff-failure-mode literature.],
   ),
   quote: [Our study design precludes definitively establishing a causal link between implementation of the I-PASS Handoff Bundle and improved patient safety.],
   quote-source: "Starmer et al., NEJM 2014.",
-  le-insight: [
-    I-PASS is the structured-handoff intervention the
-    patient-safety literature anchors on — a 23% relative
-    reduction in medical errors and a 30% reduction in
-    preventable adverse events across nine residency
-    programs, with no negative effect on resident workflow. The hedge that survives verbatim is the
-    authors' own: the study design "precludes definitively
-    establishing a causal link," and the bundle, not the
-    mnemonic alone, is what the evidence is about.
-  ],
+  le-insight: [A reliable handoff depends on what both clinicians can do and whether their workflow gives them a shared structure and an opportunity to check understanding.],
   lens-approach: [
-    I-PASS is the state-transparency-under-stress case at the
-    human–human boundary (induced 3.3; LENS D2/PT5) — Domain 2
-    for bundle-as-intervention; Domain 5 for the institutional
-    faculty-development commitment. Pair with Case 177 (CIRAS)
-    and v1 Cases 117 (CRM) and 89 (ASRS).
+    Map what the incoming resident needs to know and do. Use practice, faculty
+    observation and feedback to build that capability. Instrument handoff
+    completeness, receiver synthesis, workflow and patient harm separately.
+    Pair with Keystone (Case 19) to examine how learning and changes in the
+    work system contribute to safety.
   ],
+  scope-limit: [The study estimates changes after implementation of the whole
+    bundle. It cannot isolate the effect of its training or mnemonic, and the
+    results varied across sites.],
   literature-items: (
     [Starmer et al. (2014), _NEJM_],
     [Colligan, Brick \& Patterson (2015), _NEJM_ correspondence],
     [Sectish et al. (2010), _Academic Medicine_],
   ),
-  reflection-list: (
-    [Identify a moment in your domain's workflow where state has to be transferred accurately across a human boundary under time pressure. What are the information classes (the analog of I-PASS's five) the receiver needs in order to take over safely, and what bundle around the structuring artifact would make it land?],
-    [The 23\% relative reduction is the strongest available evidence and the authors are explicit it is not closed proof. What additional evidence — a cluster-randomized rollout, a residual-error analysis at the handoff point — would you require before treating the figure as closure rather than strong signal?],
-  ),
+  reflection-list: ([What does the receiver need to understand before taking responsibility?], [How would you measure handoff quality, workload and patient harm separately?]),
   courses: ("LEN 2", "LEN 4", "LEN 7"),
 )
 
@@ -811,7 +765,7 @@
   year: "2014",
   domains-list: ("nursing education", "clinical simulation", "regulation"),
   modes-code: "GKD",
-  impact: "A longitudinal RCT randomized students across multiple U.S. nursing programs to control, 25%, or 50% simulation substitution for traditional clinical hours; 660 took the NCLEX with no statistically significant differences in clinical competency, nursing knowledge, or NCLEX pass rates — the number of nursing regulatory bodies permitting up to 50% simulation substitution in prelicensure RN programs rose from 1 in 2014 to 23 in 2022",
+  impact: "A longitudinal RCT randomized students across multiple U.S. nursing programs to control, 25%, or 50% simulation substitution for traditional clinical hours; 666 completed the study at graduation and 660 took the NCLEX with no statistically significant differences in clinical competency, nursing knowledge, or NCLEX pass rates — the number of nursing regulatory bodies permitting up to 50% simulation substitution in prelicensure RN programs rose from 1 in 2014 to 23 in 2022",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
@@ -833,7 +787,7 @@
     substitution. Hayden et al. (_Journal of Nursing Regulation_,
     2014) reported no statistically significant differences in
     clinical competency, nursing knowledge, or NCLEX pass rates
-    across the three groups; 660 participants took the NCLEX. The
+    across the three groups. At graduation, 666 participants had completed the study. A total of 660 took the NCLEX. The
     follow-up (2023) documents the institutional transfer: the
     number of nursing regulatory bodies permitting up to 50%
     substitution in RN programs rose from 1 in 2014 to 23 in 2022 —
@@ -919,7 +873,7 @@
   ),
   beats: (
     "NCSBN longitudinal RCT — students at multiple U.S. nursing programs randomized to control, 25%, or 50% simulation substitution for traditional clinical hours",
-    "Hayden et al. 2014 (_J Nursing Regulation_): no statistically significant differences in clinical competency, nursing knowledge, or NCLEX pass rates across groups; 660 took the NCLEX",
+    "Hayden et al. 2014 (_J Nursing Regulation_): no statistically significant differences in clinical competency, nursing knowledge, or NCLEX pass rates across groups; 666 completed the study at graduation and 660 took the NCLEX",
     "Result holds only 'under conditions comparable to those described in the study' (high-quality simulation, trained faculty, structured debriefing)",
     "Institutional transfer: number of nursing regulatory bodies permitting up to 50% substitution in RN programs rose from 1 in 2014 to 23 in 2022 — single evidence base propagating across the regulatory field",
     "Pair with Case 40 (Colorado CTSA team-science) at the cross-domain workforce-intervention layer",
@@ -1310,108 +1264,60 @@
   year: "2004 – present",
   domains-list: ("healthcare",),
   modes-code: "TN",
-  impact: "Central-line-associated bloodstream infections (CLABSI) reduced to near zero across 103 Michigan ICUs; ~1,500 lives saved in 18 months; ~$175M saved; sustained at ten years",
+  impact: "Across 103 Michigan ICUs, the median reported infection rate fell from 2.7 to 0 per 1,000 catheter-days at three months. Low rates persisted in follow-up.",
   diagram: dgm.dgm-keystone,
   kind: "intervention",
   summary: [
-    Peter Pronovost's central-line checklist has five items — wash hands,
-    use full barrier precautions, clean the skin with chlorhexidine, avoid the
-    femoral insertion site, and remove unnecessary catheters — and not one of them was unknown
-    to the physicians it governed. The question was never what to do, but
-    whether it would be done every time. The Keystone project, launched
-    across 103 Michigan ICUs in 2004, paired the checklist with a cultural change: nurses were empowered to stop the procedure, in non-emergency situations, whenever a step was skipped. That authorization is the element the case treats as decisive — though it
-    rode inside a multi-component bundle (clinician education, a dedicated line
-    cart, daily catheter-review goals, and monthly infection-rate feedback) that
-    the trial tested as a whole and could not decompose. Central-line-associated bloodstream infections
-    fell to near zero, an estimated 1,500 lives and \$175 million were saved
-    in eighteen months, and the effect was sustained at ten years.
+    The Michigan Keystone ICU program combined established central-line infection prevention
+    practices with clinician education, a dedicated line cart, daily catheter review, and
+    monthly infection-rate feedback. Nurses could stop non-emergency insertions when steps
+    were missed. In a prospective quality-improvement cohort across 103 ICUs, the median
+    reported rate fell to zero at three months. The modeled incidence rate at 16–18 months
+    was 66% below baseline. The study evaluated the package as implemented. Nurse stop
+    authority is a plausible mechanism, alongside education, supplies, feedback and a
+    network of participating units.
   ],
   sections: (
-    // -- Background --
-    [
-      Central-line-associated bloodstream infections were a common, often
-      fatal complication of intensive care, and the steps to prevent them
-      were well established and uncontroversial. The problem was
-      reliability: in the existing culture, a nurse who saw a physician
-      skip a sterile step had no procedural path to intervene without
-      crossing the hospital's authority gradient. The knowledge was
-      universal and the steps cheap; what was missing was any mechanism that
-      made the right action happen every time rather than most of the time,
-      which is precisely where a fatal infection finds its opening.#cn()
-    ],
-    // -- The Intervention --
-    [
-      In 2004, Peter Pronovost's team launched the Keystone ICU project
-      across 103 Michigan units. It combined a simple five-item central-line checklist — hand washing, full-barrier precautions at insertion, chlorhexidine skin prep, avoiding the femoral site where possible, and removing unnecessary catheters — with an explicit authorization: nurses were empowered to stop any non-emergency procedure in which a step was missed. The authorization was deliberate — a nurse who would otherwise have had to challenge a senior physician on her own account now acted on a standing institutional warrant, which is what lowered the personal risk of intervening.#cn()
-    ],
-    // -- How It Worked --
-    [
-      The checklist was the technical half; the nurses' enforcement authority was the cultural half. The trial could not weigh the two, and the program's own ex post theory credits the networked collaborative and the monthly infection data alongside the stop.
-      Before Keystone, the path to intervene did not exist; after it, the
-      path was institutional and expected. The pairing converted knowledge
-      everyone already had into behavior that happened every time. The
-      checklist gave the nurse an objective, impersonal basis for the stop —
-      a missed item, not a judgment about the physician — which is what made
-      the authority usable in practice rather than merely on paper.#cn()
-    ],
-    // -- The Evidence --
-    [
-      Across the Michigan ICUs, the median quarterly CLABSI rate fell to
-      zero, and the state's units outperformed 90% of ICUs
-      nationwide. The program was estimated to have saved roughly 1,500
-      lives and \$175 million within eighteen months. Results were published
-      in the _New England Journal of Medicine_ in 2006, and follow-up
-      showed the effect sustained at ten years. The durability mattered as
-      much as the size of the drop: an improvement that survives a decade is
-      evidence the change was built into the system's structure rather than
-      riding on the initial enthusiasm of a single project.#cn()
-    ],
-    // -- What Transferred --
-    [
-      What Keystone established was not which component worked but that
-      the bundle worked and traveled. The model was packaged as the AHRQ
-      CUSP toolkit, adopted in more than forty states, and replicated
-      internationally — the checklist, the nurse-stop authorization, the
-      line cart, the daily goals sheet, and the monthly infection
-      feedback moving together, because that is the unit the evidence
-      covers. Packaging the approach as a
-      reusable toolkit was itself part of what transferred — it turned a
-      single project's success into something other institutions could adopt
-      without rediscovering the load-bearing role of the authority change.#cn()
-    ],
+    [The valued work was a reliable sterile insertion. Recommended practices included hand hygiene, full-barrier precautions, chlorhexidine, avoiding the femoral site where possible and removing unnecessary catheters. The workflow had to make it possible for staff to follow those practices and speak up when a step was missed.#cn()],
+    [In 2004 the Michigan Keystone ICU project introduced education, a dedicated line cart, a checklist and daily catheter review. In non-emergencies, nurses could stop insertions that departed from the protocol. Monthly reports made unit infection rates visible to staff and leaders.#cn()],
+    [The checklist gave staff a shared reference for intervening. Stop authority was one possible mechanism. A retrospective explanation by program leaders and social scientists identifies the cross-unit collaborative, peer norms, feedback and several complementary changes. The study design cannot distinguish their contributions.#cn()],
+    [In the prospective cohort, the median infection rate dropped from 2.7 to 0 per 1,000 catheter-days at three months, with an adjusted incidence-rate ratio of 0.34 at 16–18 months. Median zero does not mean every unit reached zero. Follow-up through 2013 reported sustained low rates in Michigan with the intervention in orientation and continued monthly reporting.#cn()],
+    [Related approaches spread. England’s stepped Matching Michigan program documented falling infection rates, while infections outside the targeted ICUs declined in parallel. Its investigators cautioned that the decline could reflect wider trends. This is a transfer case for evaluating what teams can do locally and which changes can be attributed to the program.#cn()],
   ),
   beats: (
-    "Central-line infections persisted because nurses lacked procedural path to intervene across the authority gradient",
-    "Pronovost paired a five-item sterile checklist with a required nurse stop authority",
-    "An institutional warrant rather than a personal one, triggered by a missed item rather than a judgment",
-    "CLABSI rates fell near zero across 103 ICUs; effect sustained at ten years",
-    "Packaged as the AHRQ CUSP toolkit and replicated in forty states and internationally as a whole bundle",
+    "The intervention made established sterile procedures easier to perform reliably",
+    "Nurses gained explicit authority to stop a non-emergency insertion",
+    "Education, equipment and feedback supported the shared procedure",
+    "The reported ICU median reached zero, with low rates sustained at follow-up",
+    "England’s comparison illustrates why transfer and causal attribution need separate evidence",
   ),
+  competing-readings: (
+    [Dixon-Woods et al. identify complementary mechanisms including peer norms and the collaborative’s feedback infrastructure. The cohort does not isolate the contribution of nurse stop authority.],
+    [England’s Matching Michigan program reported a parallel decline in pre-ICU infections, consistent with a wider secular trend.],
+  ),
+  scope-limit: [
+    The 2006 cohort measured reported infections, not directly observed lives saved or
+    savings, and did not randomize program components.
+  ],
   references: (
-    [Pronovost & Vohr (2010), _Safe Patients, Smart Hospitals_ — the checklist-plus-nurse-authority pairing (paraphrased).],
-    [Pronovost, P. et al. (2006), "An Intervention to Decrease Catheter-Related Bloodstream Infections in the ICU," _NEJM_ 355 — the trial and the near-zero result.],
-    [Bosk, C. et al. (2009), "Reality check for checklists," _The Lancet_ — the critique: the Keystone result cannot be attributed cleanly to the checklist, and the bundle's active ingredient is not established.],
-    [Pronovost, P. et al. (2016), \"Sustaining Reductions in CLABSI in Michigan ICUs: A 10-Year Analysis,\" _Am J Med Qual_ 31(3):197–202 — the effect sustained through 2013.],
-    [Agency for Healthcare Research and Quality, CUSP toolkit — dissemination across states.],
+    [#link("https://www.penguinrandomhouse.com/books/136089/safe-patients-smart-hospitals-by-peter-pronovost-md-phd-and-eric-vohr/")[Pronovost and Vohr, Safe Patients, Smart Hospitals (2010)]],
+    [#link("https://doi.org/10.1056/NEJMoa061115")[Pronovost et al. (2006), prospective cohort and intervention]],
+    [#link("https://pmc.ncbi.nlm.nih.gov/articles/PMC3142336/")[Dixon-Woods et al. (2011), explanations for the Michigan result]],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/25609646/")[Pronovost et al. (2016), ten-year follow-up]],
+    [#link("https://qualitysafety.bmj.com/content/22/2/110")[Bion et al. (2013), Matching Michigan outcomes and secular trends]],
   ),
   quote: [The checklist gave the nurse an impersonal reason to stop: a missed item rather than a judgment about the physician.],
   quote-source: "Editors' synthesis of Pronovost & Vohr, Safe Patients, Smart Hospitals, 2010",
   le-insight: [
-    Keystone is the strongest healthcare evidence that a protocol and the
-    authority to enforce it should be designed and shipped together — and
-    the clearest demonstration of what a bundled trial cannot tell you
-    afterwards. The result is large, durable, and widely replicated; it
-    does not decompose. Treating the cultural half as engineering rather
-    than aspiration is the commitment the case supports. Naming which
-    half carried the effect is not.
+    The program coupled staff competence with resources, a shared protocol and usable
+    authority. The studies support analysis of the bundle, including staff orientation and
+    feedback over time. They cannot identify a necessary or sufficient component.
   ],
   lens-approach: [
-    LENS uses Keystone in LEN 4 and LEN 10 as the canonical worked example
-    of measurement linked to intervention. Studio projects require students
-    to specify both halves of the pair, name the authority that authorizes
-    the cultural half, and identify the measurement signal that will
-    confirm or refute the effect. The course treats "is the cultural change
-    actually authorized?" as falsifiable, not stated.
+    Observe whether a clinician notices a missing sterile step and whether colleagues can
+    resolve the interruption safely. A simulation or live process audit can measure that
+    mechanism, while infection rates address a different claim. Specify evidence for both
+    before transferring the bundle to a new unit.
   ],
   literature-items: (
     [Gawande, _The Checklist Manifesto_ (2009)],
@@ -1440,7 +1346,7 @@
   induced-anchor: "4.1",
   lens-anchor: "D3/PT3",
   leo-anchor: "LEO-3",
-  coi: "Institutional overlap: an editor shares an institution (Johns Hopkins) with the study's lead author; no editor was personally involved in the Keystone ICU work. Included on the published peer-reviewed evidence (NEJM 2006) and its sustained, independently replicated results.",
+  coi: "Institutional overlap: an editor shares a Johns Hopkins affiliation with the study’s lead author. No editor was personally involved in the Keystone work.",
 )
 
 // ---- Case 20 — trews-sepsis-watch ----
@@ -1448,90 +1354,39 @@
   number: 20,
   slug: "trews-sepsis-watch",
   title: "TREWS / Sepsis Watch",
-  year: "2018 – 2022",
+  year: "2018 – 2026",
   domains-list: ("healthcare", "clinical AI"),
   modes-code: "HKG",
-  impact: "Prospective multi-site evidence of reduced mortality, organ failure, and length of stay when clinicians engaged with ML sepsis alerts in deployed care",
+  impact: "Among 6,877 TREWS-alerted sepsis patients identified before antibiotics, confirmation within three hours was associated with 3.3 percentage points lower adjusted in-hospital mortality.",
   kind: "intervention",
   scale: "big",
   evidence-source: "peer-reviewed",
   induced-anchor: "3.1",
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-4, LEO-3",
-  coi: "Institutional overlap: an editor shares an institution (Johns Hopkins) with authors of this work and its deployment sites (five JHU hospitals); no editor was personally involved. Included on the published peer-reviewed evidence (Nature Medicine 2022).",
+  coi: "Institutional overlap: an editor shares a Johns Hopkins affiliation with researchers and deployment sites. The 2022 papers also disclose author financial interests in Bayesian Health.",
   summary: [
-    The Targeted Real-time Early Warning System (TREWS) is a machine-learning
-    sepsis-detection tool deployed at five Johns Hopkins hospitals; Duke's
-    Sepsis Watch follows the same pattern. The Adams et al. prospective multi-site study (_Nature Medicine_ 2022) reported reduced in-hospital mortality, reduced organ failure, and shorter length of stay associated with deployment; the companion Henry et al. paper reported the antibiotic-timing effect — conditional on
-    clinicians acting on alerts within a defined window. The benefit was
-    not the model in isolation. It was the model plus a deliberately
-    engineered alert, workflow, and clinician-confirmation layer that made
-    the alert actionable at the bedside. The honest hedge in the literature
-    is that the evidence is prospective and observational, not RCT; the
-    field notes RCTs are still pending. The case is the positive counter to
-    the Epic Sepsis Model (Case 5): same delegation task, opposite outcome,
-    and the difference is in the engineering of the human–machine boundary
-    and the discipline of the surrounding evidence work.
+    TREWS flags possible sepsis and asks a clinician to review and confirm or dismiss the
+    alert. Across five hospitals, Adams et al. compared patients with sepsis alerted before
+    antibiotics whose alert was confirmed within three hours with those whose alert was not
+    confirmed within that window. Early confirmation was associated with lower adjusted
+    mortality, organ failure and length of stay. Henry et al. report a shorter time to the
+    first antibiotic order. Both are observational comparisons among patients exposed to
+    TREWS. Duke’s Sepsis Watch is a separate implementation of a related workflow.
   ],
   sections: (
-    [
-      Sepsis is among the most consequential time-dependent diagnoses in
-      hospital medicine: every hour of delayed antibiotics is associated
-      with increased mortality, and the disease is heterogeneous enough
-      that bedside clinicians frequently miss the earliest signal in a
-      patient already being treated for something else. The promise of
-      machine learning has been to surface that earliest signal from the
-      continuously updated EHR trace — vitals, labs, medications — and
-      route it to a clinician who can act in time.#cn()
-    ],
-    [
-      TREWS, deployed across five Johns Hopkins hospitals, and Sepsis Watch
-      at Duke are the two best-documented instances of this approach. The
-      Adams et al. prospective study of ~590,000 patient encounters
-      reported that when clinicians confirmed an alert within three hours,
-      in-hospital mortality, organ failure, and length of stay were lower than for patients whose alert was not confirmed within that window, after adjustment for presentation and severity. The
-      evidence is observational rather than randomized, but it is
-      multi-site, pre-registered, and outcome-grounded.#cn()
-    ],
-    [
-      The capability the deployment supplied was not "the model." It was
-      the alert designed to fit into a specific clinical workflow, the
-      confirmation step that put a clinician between the model and the
-      action, and the institutional commitment to measure outcomes — not
-      adoption — as the metric of success. The reported benefit collapsed
-      when clinicians did not engage with the alert: the model on its own
-      did nothing. The deliverable was the interface, the role design, and
-      the surrounding evidence loop, not the prediction.#cn()
-    ],
-    [
-      The honest hedge survives into the literature. The Adams et al.
-      paper, and the broader sepsis-AI field, explicitly note that the
-      outcome inference is conditional on the population, the workflow,
-      and the engagement pattern measured at these sites — and that
-      randomized trials remain pending. The benefit is real on the
-      evidence presented, but it is not a closed proof; it is the strongest
-      available evidence that delegation of early detection to ML can be
-      done as a paired intervention with measurable outcome improvement.#cn()
-    ],
-    [
-      What TREWS teaches is that the failure pattern of clinical AI
-      (Case 35) is not inevitable. When the model is treated as one
-      component of a deliberately designed human–machine system — with an
-      alert that fits the workflow, a clinician role that retains
-      authority, a deployment that is observed prospectively, and a
-      willingness to report null effects in non-engaged subgroups — the
-      delegation can produce capability rather than alert fatigue. The
-      case is the engineering counter to Watson for Oncology (the model
-      marketed ahead of its capability) and the Epic Sepsis Model (the
-      model deployed ahead of its validation).
-    ],
+    [Clinical teams need to evaluate a possible sepsis signal promptly in the context of the patient’s condition and existing treatment. Duke’s Sepsis Watch implementation describes the work of integrating a similar model into local clinical roles. Its results are separate from TREWS’s outcome study.#cn()],
+    [Adams et al. monitored 590,736 patients across five hospitals and focused on 6,877 patients with sepsis alerted before antibiotics. Confirmation within three hours was associated with 3.3 percentage points lower adjusted in-hospital mortality, lower organ failure and shorter stays. Patients in both comparison groups were exposed to the system.#cn()],
+    [Henry et al. reported that confirmation within three hours was associated with a 1.85-hour shorter adjusted median time to the first antibiotic order compared with delayed, dismissed or unaddressed alerts. The device routes a signal to a clinician who retains judgment, but timing of confirmation may also reflect case clarity, workload or care already underway.#cn()],
+    [A commercial descendant received FDA clearance in April 2026. The submission summary describes validation of critical-task usability and a multisite diagnostic study covering 7,732 encounters. These are evidence about usability and discrimination under specified conditions, distinct from evidence about patient outcomes after adoption.#cn()],
+    [To test the coupling, evaluate whether clinicians can interpret a useful or misleading alert, choose an appropriate action, and recover when a handoff fails. Measure time to appropriate treatment, unnecessary antibiotics, alert burden and patient outcomes separately. Compare against usual care in a controlled rollout where feasible.],
   ),
   beats: (
-    "Sepsis is time-critical and heterogeneous; ML can surface the earliest signal from the EHR trace",
-    "Prospective multi-site evidence reports lower mortality, organ failure, and LOS when clinicians engage alerts",
-    "The deliverable is not the model — it is the alert design, the clinician role, and the evidence loop",
-    "Evidence is observational and prospective, not RCT; benefit collapses without clinician engagement",
-    "Delegation of detection can be done as a paired intervention with measured outcomes — the engineering counter",
+    "The alert supports a clinician’s review of a possible time-critical condition",
+    "The study compared early and later or absent confirmation within a deployed system",
+    "Early confirmation was associated with shorter time to antibiotic order and lower adjusted mortality",
+    "A later clearance adds usability and diagnostic validation evidence",
+    "A controlled comparison is needed for a causal claim about deployment",
   ),
   approaches: (
     during: (
@@ -1540,39 +1395,35 @@
       [Instrument the deployment for outcomes (mortality, organ failure, antibiotic timeliness) before the first alert fires — adoption is not the metric of success.],
     ),
     after: (
-      [Report engagement-stratified outcomes honestly — including the subgroups where the alert was not acted on and the benefit was not observed.],
+      [Report engagement-stratified outcomes honestly — including the patients whose alerts were not confirmed within the defined window and the limitations of comparing those groups.],
       [Treat the prospective/observational design as a constraint to be replaced by RCT evidence when feasible, not as a result that ends the evidence work.],
       [Carry the model's hedges into the deployment documentation so the next site adopts the model and the discipline that produced it.],
     ),
   ),
+  scope-limit: [
+    The comparison does not identify the causal effect of adoption, early confirmation, or
+    any component of the interface. TREWS and Epic were not tested head to head.
+  ],
   references: (
-    [Sendak et al. (2020), "Real-world integration of a sepsis deep learning technology into routine clinical care: implementation study," _JMIR Medical Informatics_ 8(7):e15182 (Sepsis Watch implementation).],
-    [Adams et al. (2022), "Prospective, multi-site study of patient outcomes after implementation of the TREWS machine learning-based early warning system for sepsis," _Nature Medicine_ 28(7):1455–1460, doi:10.1038/s41591-022-01894-0.],
-    [Henry et al. (2022), "Factors driving provider adoption of the TREWS machine learning-based early warning system and its effects on sepsis treatment timing," _Nature Medicine_ 28(7):1447–1454, doi:10.1038/s41591-022-01895-z.],
-    [Wong et al. (2021), "External Validation of a Widely Implemented Proprietary Sepsis Prediction Model," _JAMA Internal Medicine_ 181(8):1065–1070 — the foil case (102).],
+    [#link("https://doi.org/10.2196/15182")[Sendak et al. (2020), Duke Sepsis Watch implementation]],
+    [#link("https://doi.org/10.1038/s41591-022-01894-0")[Adams et al. (2022), within-deployment patient outcomes]],
+    [#link("https://doi.org/10.1038/s41591-022-01895-z")[Henry et al. (2022), adoption and antibiotic orders]],
+    [#link("https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250680.pdf")[FDA (2026), Bayesian Health Sepsis Flagging Device K250680, §§7.2 and 8]],
   ),
-  quote: [The benefit is not the model. It is the model used as part of a system clinicians can act on.],
+  quote: [
+    The alert, the clinician’s interpretation and the opportunity to act are each observable
+    parts of the workflow.
+  ],
   quote-source: "Editors' synthesis of Adams et al. (2022) and Henry et al. (2022).",
   le-insight: [
-    TREWS is the strongest current evidence that delegating early
-    sepsis detection to a machine-learning system can improve patient
-    outcomes — when the delegation is engineered as a paired
-    intervention. The capability deliverable is the alert design,
-    the clinician role, and the outcome-grounded evidence loop, not
-    the model.
+    This is a documented performance-support design. The work system couples a signal, a
+    clinician decision and an authorized action. The observational outcome association
+    motivates evaluation of that coupling and its consequences.
   ],
   lens-approach: [
-    TREWS is the positive Domain 3 / Problem Type 6 case the corpus
-    needed: a documented delegation to AI that worked, with the
-    explanation locatable in the human–machine interface and the
-    governance discipline rather than the model. LENS uses it in
-    Domain 3 (Human-System Collaboration) for the
-    delegation-with-revocation pattern, in Domain 4 (Test and
-    Evaluation) for outcome-grounded prospective evidence under the
-    judgment-under-inadequate-evidence LEO, and in Domain 5
-    (Navigating Sociotechnical Constraints) for the workflow-fit
-    discipline. It is the foil drafted directly against the Epic
-    Sepsis Model (Case 5).
+    Contrast TREWS’s within-deployment comparison with Epic v1’s external model validation.
+    Evaluate the entire clinician–system task and specify how to measure the harms and
+    benefits of acting on an alert in a new setting.
   ],
   literature-items: (
     [Adams et al. (2022), _Nature Medicine_],
@@ -2426,7 +2277,7 @@
   year: "1990 – 2020 – 2025",
   domains-list: ("medical devices", "clinical care", "health equity"),
   modes-code: "DGN",
-  impact: "A bedside device validated on a non-representative population systematically under-detected hypoxemia in Black patients for thirty years; the bias persisted because validation asked only for a token darkly-pigmented minimum and reported accuracy as a single pooled number, never broken out by skin tone",
+  impact: "In two cohorts, occult hypoxemia was nearly three times as frequent in patients classified as Black as in patients classified as White at displayed SpO2 of 92–96%.",
   kind: "intervention",
   scale: "big",
   evidence-source: "peer-reviewed",
@@ -2434,20 +2285,13 @@
   lens-anchor: "D4/PT5",
   leo-anchor: "LEO-4, LEO-5",
   summary: [
-    Pulse oximetry — the noninvasive bedside measurement of blood oxygen
-    saturation — is one of the most widely used patient-monitoring tools
-    in clinical medicine. Sjoding et al. (_NEJM_ 2020) found that across
-    two large cohorts, Black patients had nearly three times the
-    frequency of *occult hypoxemia* (arterial saturation \<88% despite a
-    pulse-ox reading of 92–96%) as White patients. The finding replicated
-    Jubran & Tobin (_Chest_ 1990), published thirty years earlier and
-    overlooked operationally. The bias persisted because validation asked only for two darkly pigmented subjects or fifteen percent of the pool and pooled every measurement into one accuracy number — the aggregate on FDA clearance documentation concealed a group-specific failure mode. The discovery drove FDA review and, in
-    January 2025, a draft guidance recommending that manufacturers
-    evaluate device performance across diverse skin pigmentations during
-    validation. The case is a *failure-to-intervention arc*: the failure
-    sat in the validation architecture for three decades; the
-    intervention is the regulatory change-control on validation, and its
-    measured effect on the disparities outcome is not yet documented.
+    Two cohorts in Sjoding et al. (2020) showed nearly threefold higher occult hypoxemia
+    among patients classified as Black compared with those classified as White. The study
+    used race categories and did not directly measure pigmentation. The 2013 FDA guidance
+    recommended a pigmentation range and at least two darkly pigmented participants or 15%
+    of the sample, whichever was larger. Pooled accuracy could conceal subgroup error. A
+    2025 FDA draft proposes direct pigmentation characterization and performance reporting
+    by subgroup. Its effect on patient outcomes has not been established.
   ],
   sections: (
     [
@@ -2475,15 +2319,7 @@
       household-scale triage tool, made it harder to ignore.#cn()
     ],
     [
-      Validation at clearance asked for two darkly pigmented subjects or fifteen percent of the pool, and pooled every paired measurement into one accuracy figure. The aggregate accuracy
-      number — clinically acceptable on average — concealed a
-      group-specific failure mode. The capability gap was not in the
-      clinician using the device or in the manufacturer's engineering;
-      it was in the regulatory machinery that approved a measurement
-      device without checking whether its measurement held across the
-      patients it would meet. The Sjoding paper's lasting contribution
-      was not the technical finding alone — Jubran & Tobin had supplied
-      that — but the disconfirmation of the validation architecture.#cn()
+      The 2013 FDA guidance recommends at least two darkly pigmented participants or 15 percent of the pool, whichever is larger. Aggregate reporting can mask subgroup error. Device design, measured pigmentation, testing conditions and clinician decisions are different parts of the system; the Sjoding study did not isolate their contributions.#cn()
     ],
     [
       The FDA's January 2025 draft guidance recommends that pulse
@@ -2497,11 +2333,7 @@
       continuing work the intervention sets up.#cn()
     ],
     [
-      What the case teaches is that a measurement-device failure can
-      persist for three decades inside an aggregate accuracy number,
-      and that the capability deliverable is a validation architecture
-      that surfaces group-specific failure modes by stratifying outcome
-      metrics by relevant demographic characteristics. Pulse oximetry
+      What the case teaches is that aggregate accuracy can conceal group-specific error and that testing should cover relevant skin pigmentation and conditions of use. Pulse oximetry
       pairs with eGFR (Case 25) and pain assessment (Case 6) in the
       race-construct trio. The mechanisms are distinct — eGFR is
       construct definition; pulse oximetry is validation architecture;
@@ -2513,10 +2345,10 @@
   ),
   beats: (
     "Pulse oximetry depends on tissue absorbance, including melanin; clearance documentation reports aggregate accuracy",
-    "Jubran & Tobin 1990 documented the bias; the finding did not change validation practice for thirty years",
+    "Jubran and Tobin documented accuracy differences in ventilator-dependent patients in 1990",
     "Sjoding et al. 2020 replicated in two large modern cohorts; ~3× higher occult hypoxemia in Black patients",
-    "Validation carried a token darkly-pigmented minimum and one pooled accuracy number — aggregate accuracy concealed a group-specific failure",
-    "FDA 2025 draft guidance corrects the validation architecture; the measured disparities-outcome effect is the continuing work",
+    "The 2013 minimum and pooled accuracy could miss subgroup performance differences",
+    "FDA 2025 draft guidance proposes changes to the validation architecture; the measured disparities-outcome effect is the continuing work",
   ),
   approaches: (
     during: (
@@ -2530,6 +2362,14 @@
       [When a published finding sits operationally inert for years, ask whether the publication channel reached the operational community; the structural problem may be in how validation evidence diffuses, not in whether it exists.],
     ),
   ),
+  competing-readings: (
+    [Device design and the validation sample both matter. An independent #link("https://pmc.ncbi.nlm.nih.gov/articles/PMC13668029/")[comparison of 34 oximeters] reports variation across products and questions the FDA draft’s 150-participant recommendation, while documenting differential performance.],
+  ),
+  scope-limit: [
+    The observational clinical comparison uses race categories. It does not identify the
+    mechanism for each device or establish the effects of the proposed guidance or of
+    clinician training.
+  ],
   references: (
     [Jubran & Tobin (1990), "Reliability of Pulse Oximetry in Titrating Supplemental Oxygen Therapy in Ventilator-Dependent Patients," _Chest_ 97(6):1420–1425 — original finding, published thirty years earlier.],
     [Fawzy et al. (2022), "Racial and Ethnic Discrepancy in Pulse Oximetry and Delayed Identification of Treatment Eligibility Among Patients With COVID-19," _JAMA Internal Medicine_ — downstream effect during the pandemic.],
@@ -2538,25 +2378,12 @@
   ),
   quote: [Aggregate accuracy is not group accuracy. A device can be acceptable on average and unsafe for one population.],
   quote-source: "Editors' synthesis of Sjoding et al. (2020) and the FDA 2025 draft guidance.",
-  le-insight: [
-    Pulse oximetry is the validation-architecture instance of the
-    race-construct trio. The bias was published in 1990, persisted
-    for thirty years inside aggregate clearance accuracy, was
-    re-documented in 2020, and reached the regulatory architecture
-    in 2025. The capability deliverable is demographic
-    stratification at validation, not after deployment.
-  ],
+  le-insight: [Aggregate accuracy can conceal subgroup performance differences. Measure device error across conditions of use and test how clinicians respond when readings and clinical context disagree. The FDA draft describes proposed validation changes.],
   lens-approach: [
-    Pulse oximetry is the validation-architecture intervention in
-    the race-construct trio (Cases 25, 26 and 6). LENS uses it in
-    Domain 4 (Test and Evaluation) for the subobjective *Gap
-    attribution* (4.2) — the gap is in the validation architecture, not
-    the device or the clinician — and in Domain 5 (Navigating
-    Sociotechnical Constraints) for the FDA clearance / device
-    oversight regime. Adjacent to Case 35 (radiology AI
-    miscalibration), which is the same diagnosis at a different
-    technological boundary, and to the Epic Sepsis Model
-    (Case 5) for the post-deployment-surveillance pattern.
+    Distinguish device measurement, clinician interpretation and patient outcomes. Design a
+    representative scenario to test whether clinicians recognize a discrepancy and can
+    access a confirmatory measurement. Separately compare devices across measured skin
+    pigmentation and test conditions.
   ],
   literature-items: (
     [Sjoding et al. (2020), _NEJM_],
@@ -2565,8 +2392,8 @@
   ),
   reflection-list: (
     [Identify a measurement device in your domain whose validation reports an aggregate accuracy number. Across which demographic characteristics could the measurement physics change? What would a stratified validation protocol look like, and who would have to approve it?],
-    [The Sjoding finding replicated Jubran & Tobin thirty years later. What is the institutional architecture that should have surfaced the original finding to the regulatory regime? Where did the publication-to-operations channel break, and where does it still break in your domain?],
-    [The FDA 2025 draft guidance corrects the validation architecture. Specify the downstream outcome (under-treated hypoxemia in patients of color) and the surveillance plan you would tie to the guidance so the intervention's effect on harm is measurable.],
+    [The Sjoding cohorts raised a related concern three decades after Jubran and Tobin. What is the institutional architecture that should have surfaced the original finding to the regulatory regime? Where did the publication-to-operations channel break, and where does it still break in your domain?],
+    [The FDA 2025 draft guidance proposes changes to the validation architecture. Specify the downstream outcome (under-treated hypoxemia in patients of color) and the surveillance plan you would tie to the guidance so the intervention's effect on harm is measurable.],
   ),
   courses: ("LEN 4", "LEN 7", "LEN 9"),
 )
@@ -5570,11 +5397,11 @@
 #case(
   number: 43,
   slug: "rwanda-mhealth-maternal-care-community",
-  title: "Rwanda mHealth Maternal Care — Community Health Workers as the Capability Interface",
+  title: "Rwanda RapidSMS and Community Health Workers",
   year: "2013 – 2018",
   domains-list: ("global health", "mHealth", "maternal and newborn care"),
   modes-code: "HN",
-  impact: "A Rwanda mHealth monitoring system equipped community health workers with mobile decision support for maternal and newborn care; the published evaluations were mixed — uptake of maternal and newborn services rose only where the system was paired with added training, supervision, and equipment, while an interrupted time series on national survey data found no significant change in uptake, coverage already sitting above 90% — with the technology designed to extend the CHW's diagnostic-and-referral role rather than replacing it",
+  impact: "Selected service-use measures improved in districts that received RapidSMS and additional support. A separate national survey analysis found no significant change in the outcomes it studied.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
@@ -5583,21 +5410,14 @@
   lens-anchor: "D5/PT4",
   leo-anchor: "LEO-2, LEO-5",
   summary: [
-    Between 2013 and 2018 Rwanda's Ministry of Health, working with
-    research partners, deployed an mHealth monitoring system that
-    placed mobile-phone-mediated decision support into the hands of
-    community health workers (CHWs) responsible for maternal and newborn care — pregnancy registration, follow-up across the continuum of care, and emergency alerts to the ambulance system. Peer-reviewed evaluations were mixed: uptake rose only where
-    the system was paired with added support (Ruton et al., 2018),
-    while an interrupted time series on national survey data found no significant change in uptake at all (Hategeka et al., 2019). The case sits at the small (program/study) tier
-    and teaches a precise pattern: capability delivered at the
-    periphery of the formal health system, with the technology
-    designed to extend the CHW's diagnostic-and-referral role
-    rather than replace it. The evidence-tier flag is honest — two peer-reviewed evaluations pointing different ways, with broader impact claims still resting partly on practitioner reporting. As a non-US
-    small-tier case it pairs naturally with the PEPFAR
-    Sub-Saharan training-modality comparison as the African
-    workforce-capability evidence the corpus has been thin on, and
-    it carries the standing "future validation ongoing" language
-    into print rather than overclaiming what one study can settle.
+    Rwanda scaled RapidSMS nationally in 2013. Community health workers used
+    mobile phones to register pregnancies, coordinate follow-up and send
+    emergency alerts. An analysis of routine records found improvements on
+    selected service-use measures in districts receiving additional training,
+    supervision and equipment. A separate analysis of national survey data
+    found no significant changes on its measures. The studies ask related
+    questions using different data, and the contrast shows why the support
+    surrounding a tool matters to its evaluation.
   ],
   sections: (
     [
@@ -5682,25 +5502,8 @@
   ),
   quote: [The mHealth tool did not centralize the work. It instrumented the periphery — and kept judgment where it already was.],
   quote-source: "Editors' synthesis of Hategeka et al. (2019), Ruton et al. (2018), and the Rwanda CHW program documentation.",
-  le-insight: [
-    Rwanda mHealth is a small-tier capability-extension case at
-    the frontline: technology designed around an existing CHW
-    role, with peer-reviewed evaluation showing uptake gains only when
-    the system was paired with added support, and an interrupted national-survey time series showing no significant change at all. The evidence-tier flag is binding — two process studies do not close the durability or generalization question, and the broader impact claims rest partly on practitioner reporting. Future
-    validation ongoing.
-  ],
-  lens-approach: [
-    Rwanda mHealth is the small-tier non-US frontline-capability
-    case (induced 6.4; LENS D5/PT4). LENS uses it in Domain 5
-    (Navigating Sociotechnical Constraints) for the periphery-
-    extension pattern — the technology supports the CHW's
-    diagnostic-and-referral role without relocating judgment to
-    the center — and in Domain 2 (Iterative Development) for
-    the scope-the-tool-to-the-role design discipline. Direct
-    pair with Case 18 (PEPFAR Sub-Saharan training-modality
-    comparison) as the African workforce-capability evidence
-    the v2 corpus needs.
-  ],
+  le-insight: [Messaging can help community health workers register pregnancies and coordinate follow-up. Its value depends on training, supervision, equipment and the capacity to respond.],
+  lens-approach: [Map the work from registration to follow-up. Observe whether workers can use the tool, whether facilities receive and act on referrals, and where families encounter barriers. Measure service use separately from skill and health outcomes.],
   literature-items: (
     [Hategeka et al. (2019), _Global Health Research and Policy_; Ruton et al. (2018), _Health Policy and Planning_],
     [Rwanda MoH community-health program documentation],
@@ -5712,6 +5515,7 @@
     [Specify the village-level and health-system-level instrumentation you would put in place for a comparable deployment so that the frontline-extension pattern can be evaluated against an alternative deployment that relocates judgment to the clinic level.],
   ),
   courses: ("LEN 4", "LEN 7", "LEN 8"),
+  scope-limit: [The evaluations used different data and comparisons. Neither isolates the effect of training or establishes a mortality benefit.],
 )
 
 // ---- Case 44 — japan-pmda-pre-approved-change ----

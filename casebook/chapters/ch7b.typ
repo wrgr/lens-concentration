@@ -19,11 +19,11 @@
 #case(
   number: 194,
   slug: "estonia-x-road-continuous-migration-as",
-  title: "Estonia X-Road — Continuous Migration as a Governance Pattern (and the No-Legacy Paradox)",
+  title: "Estonia X-Road — Interoperability and the Migration Question",
   year: "2001 – present",
   domains-list: ("e-government", "distributed data exchange", "national IT infrastructure"),
   modes-code: "GKN",
-  impact: "By December 2024 Estonia reported effectively 100% digitalization of government services across the X-Road data-exchange layer, with the tax authority reporting around 99% of tax declarations filed electronically and a three-minute online filing; the self-critique is that the country has now created its own legacy system — the very thing the program set out to avoid",
+  impact: "X-Road enabled decentralized data exchange in Estonia. The wider digital-service ecosystem also depends on digital identity, service owners and public institutions.",
   kind: "intervention",
   scale: "big",
   evidence-source: "program-report",
@@ -31,162 +31,43 @@
   lens-anchor: "D1/PT1",
   leo-anchor: "LEO-1, LEO-5",
   summary: [
-    Estonia launched X-Road in 2001 as the answer to fragmented
-    government databases: a distributed data-exchange layer that
-    lets services interoperate without forcing a central
-    monolith. By December 2024 the country reported effectively
-    100% digitalization of government services across X-Road,
-    with the tax authority reporting around 99% of declarations filed electronically and a three-minute online filing. The case sits inside C7 not because of the
-    headline outcomes but because of the decisive
-    self-critique surfaced in the published academic analysis: by
-    committing the country to X-Road as the data-exchange layer,
-    Estonia has effectively created its own legacy system — the
-    very thing its founders set out to avoid. The "no-legacy
-    paradox" is the C7 teaching the corpus does not get from any
-    other case: success-as-aging is the failure mode, and the
-    modernization regime must contemplate its own future
-    obsolescence as part of its current design discipline. The
-    decisive self-critique — the no-legacy paradox — is written
-    text in Kattel and Mergel's own analysis (the 2019 Oxford
-    chapter and the 2018 IIPP working paper behind it), not
-    practitioner reflection, and the program is well-documented in
-    academic and program-report sources alike. What remains open is whether
-    the deliberate generational-replacement plans carry through. Cross-listed with
-    Gap 5 (non-US/UK/EU coverage, Estonia).
+    Estonia launched X-Road in 2001 as a data-exchange layer for a fragmented set of public databases. Separate digital identity and service layers help turn interoperability into usable services. Kattel and Mergel argue that choosing a common platform can itself create a legacy dependency. Estonia’s National Audit Office separately found that putting information online did not establish delivery of proactive services around life events. The case offers a transition and governance comparison. The sources do not establish whether agency teams can migrate services safely across platform generations.
   ],
   sections: (
-    [
-      Estonia's pre-2001 problem was the standard one for a
-      small state with a recent administrative inheritance:
-      government databases were fragmented, agency-by-agency,
-      with no common exchange layer. X-Road was the architectural
-      answer — a distributed data-exchange protocol that lets
-      each agency keep its own system but interoperate via a
-      shared, authenticated channel. The design choice avoided
-      the trap of a central monolith and made cross-agency
-      services possible without requiring agencies to surrender
-      their data.#cn()
-    ],
-    [
-      The deployment trajectory across two decades has been the
-      defining national IT case study in the EU region. By
-      December 2024 the country reported effectively 100%
-      digitalization of government services, with the tax authority
-      reporting around 99% of tax declarations filed electronically and a
-      three-minute online filing. The Mission
-      Mystique and the Hiding Hand chapter (Oxford 2019) and the
-      ICEGOV 2021 historical analysis are the academic
-      treatments; the X-Road Global program documentation extends
-      the case to the institutions that have since adopted the
-      protocol elsewhere.#cn()
-    ],
-    [
-      What makes this a C7 case and not just a
-      digital-government success story is the self-critique. The
-      analysis says it outright. Kattel and Mergel write that with the decision to focus its digital development on X-Road only, Estonia has effectively created its own legacy system — a move that the initial thinkers wanted to avoid. The paradox is named against Estonia's own design rule: no legacy, meaning public digital infrastructure should not run on solutions older than thirteen years. The protocol is
-      now twenty-plus years old; the agency systems that hang
-      off it have accreted their own logic; the generational
-      replacement of the platform itself is now the
-      modernization problem the founders thought they had
-      designed out. Success-as-aging is the failure mode.#cn()
-    ],
-    [
-      The sourcing is worth stating precisely, because the
-      self-critique is the decisive part. The academic
-      sources — an edited-volume chapter (whose open-access working-paper
-      version is where the paradox sentence is checkable) and a
-      refereed conference paper, not journal articles — cover the
-      program's design, its trajectory, and the
-      self-critical framing including the no-legacy paradox; the
-      program-report and practitioner material supplies the
-      day-to-day operational picture around it. The country's
-      generational-replacement plans for X-Road exist and have begun
-      to materialize: X-Road version 7 ("Unicorn") is in production
-      and version 8 ("Spaceship") is planned for 2026, re-scoping the
-      platform toward a federated "dataspace" model and aligning its
-      trust framework with the Gaia-X trust framework — the modernization regime
-      acting on its own paradox rather than leaving it as theory.
-      Future validation will continue as the next-generation
-      data-exchange architecture is deployed.#cn()
-    ],
-    [
-      What the case adds at the LENS layer is the C7 teaching
-      that no other corpus case supplies: a modernization
-      regime must contemplate its own future obsolescence as
-      part of its current design discipline. The Domain-1 frame
-      applies: systems analysis of the data-exchange layer as
-      an artifact whose own aging trajectory is part of the
-      system's behavior. The Domain-5 frame applies because the
-      sociotechnical commitment of a state to a single
-      data-exchange protocol is itself the governance choice
-      that determines what the future modernization will have
-      to undo. The case is also a Gap-5 non-US/UK case from a
-      small EU state, which the corpus needs.
-    ],
+    [Estonia introduced X-Road in 2001 to let organizations exchange data without moving each database into a central repository. Agencies and service owners remain distinct.#cn()],
+    [Interoperability is one enabling layer. The digital ecosystem also relies on digital identity, agencies and service owners. An online transaction cannot be attributed to a data exchange layer alone.#cn()],
+    [Kattel and Mergel argue that commitment to a common data-exchange platform can itself create a legacy dependency. The claim is a policy interpretation, rather than a measured failed transition.#cn()],
+    [Estonia's National Audit Office found that putting information online had not established proactive services around life events. This distinguishes online availability from an agency's demonstrated ability to make the service work for the person who needs it.#cn()],
+    [Use X-Road as a transition comparison. Test a representative cross-agency migration and fallback before making claims about migration capability or transfer to a different institutional setting.],
   ),
-  beats: (
-    "X-Road launched 2001 as distributed data-exchange answer to fragmented government databases",
-    "By Dec 2024: effectively 100% digitalization; tax authority reports ~99% of declarations filed electronically and a three-minute online filing",
-    "The decisive self-critique — the no-legacy paradox — surfaces in Kattel and Mergel's own analysis",
-    "Success-as-aging is the failure mode; generational replacement of the platform itself is the new modernization problem",
-    "Sources are academic analysis plus program-report and practitioner material; whether the replacement plans carry through is open",
-  ),
-  approaches: (
-    during: (
-      [Design the data-exchange or platform layer so that its own future obsolescence is contemplated in the current design — the no-legacy paradox is the warning the case carries.],
-      [Treat the generational-replacement plan as part of the deployment commitment, not as a future problem; the Estonia case is open precisely because the replacement is open.],
-      [Document the sociotechnical commitment of the state or institution to the platform explicitly, so the cost of future replacement is in the record from the start.],
-    ),
-    after: (
-      [Track the platform's aging trajectory as a system variable — accreted agency logic, protocol drift, dependency depth — not only its operational uptime.],
-      [Carry the self-critical framing honestly; the teaching is that success creates its own aging problem, not that the program failed.],
-      [Pair with other C7 cases — Patriot/Dhahran (Case 129), Ariane 5 (Case 101), Knight Capital (Case 143), CrowdStrike (Case 172), TSB (Case 152) — for the failure-and-modernization contrast, and with Case 116 (Eurocat ATM modernization) for the small-tier transition thread.],
-    ),
-  ),
+  beats: ("X-Road lets separate organizations exchange data.", "Digital identity and service owners supply other necessary parts of digital government.", "Analysts argue that a shared platform can create a legacy dependency.", "The state audit distinguishes online availability from effective proactive service delivery.", "Evidence on agency migration and recovery capability is the open question.",),
+  approaches: none,
   references: (
-    [Jackson, Dreyling, & Pappel (2021), "A Historical Analysis on Interoperability in Estonian Data Exchange Architecture," _ICEGOV 2021_ proceedings, doi:10.1145/3494193.3494209.],
-    [Republic of Estonia, e-Estonia briefing materials and Year-in-Review documentation (2024) — program-report sourcing, including the e-Tax figures (around 99% of declarations filed electronically; three minutes to file) and the December 2024 100%-digital milestone.],
-    [Kattel, R., & Mergel, I. (2018), "Estonia's digital transformation: Mission mystique and the hiding hand," UCL Institute for Innovation and Public Purpose Working Paper 2018-09 — the open-access version carrying the no-legacy-paradox sentence verbatim and the thirteen-year no-legacy design principle.],
-    [X-Road Global / Nordic Institute for Interoperability Solutions (NIIS) — program documentation and deployment-partner case studies.],
-    [Kattel, R., & Mergel, I. (2019), "Estonia's Digital Transformation: Mission Mystique and the Hiding Hand," in Compton, M., & 't Hart, P. (eds.), _Great Policy Successes_ (Oxford University Press, 2019) — the analytical chapter; an edited-volume chapter, not a peer-reviewed journal article.],
+    [#link("https://dspace.ut.ee/items/4fe2551a-f2f3-4632-a3ff-c03eaefcaaad/full")[University of Tartu: Estonian digital ecosystem]],
+    [#link("https://dspace.ut.ee/items/4fe2551a-f2f3-4632-a3ff-c03eaefcaaad/full")[University of Tartu: Estonian digital ecosystem]],
+    [#link("https://academic.oup.com/book/42635/chapter/358101931")[Kattel and Mergel, Oxford policy case]],
+    [#link("https://riigikontroll.ee/en/news/digital-event-services-have-so-far-failed-reach-promised-level")[Estonian National Audit Office, proactive event services]],
   ),
-  quote: [Success creates its own aging problem. The modernization regime must contemplate its own future obsolescence as part of its current design.],
-  quote-source: "Editors' synthesis of the no-legacy paradox in the Estonia X-Road analysis.",
+  quote: [
+    Interoperability and access are infrastructure outcomes. Use the case to ask what agency teams need to learn and demonstrate for a safe migration: testing, coordination, fallback and service continuity.
+  ],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Estonia X-Road is the C7 case the corpus needed for the
-    success-as-aging failure mode: a 100%-digitalization
-    program whose own success has now created the legacy
-    system its founders set out to avoid. Evidence is mixed —
-    academic analysis (an edited-volume chapter and a conference
-    paper) plus program-report and
-    practitioner reflection; the generational-replacement
-    trajectory is the open empirical question. Non-US/UK case, Gap-5 cross-listed.
+    Interoperability and access are infrastructure outcomes. Use the case to ask what agency teams need to learn and demonstrate for a safe migration: testing, coordination, fallback and service continuity.
   ],
   lens-approach: [
-    X-Road is the C7 big-tier transition case with a small-tier
-    self-critique (induced 7.1 and 5.3 alternate; LENS D1/PT1).
-    LENS uses it in Domain 1 (Systems Analysis) for LEO-1 —
-    the data-exchange layer is an artifact whose own aging is
-    part of system behavior — and in Domain 5 (Navigating
-    Sociotechnical Constraints) for LEO-5, since the state's
-    commitment to the protocol is itself the governance choice
-    determining future modernization cost. Pair with Case 116
-    (Eurocat) for the small-tier transition thread and with the
-    big-tier C7 failures the corpus already documents — Ariane 5
-    (Case 101), Knight Capital (Case 143), TSB (Case 152),
-    CrowdStrike (Case 172), Y2K (Case 174).
+    Treat X-Road as a transition comparison. Specify an agency-team migration exercise with representative transactions, independent validation and a rollback decision, then test it before making a capability claim.
   ],
   literature-items: (
     [Kattel & Mergel (2019), _Mission Mystique_ chapter — Estonia digital transformation],
     [Jackson et al. (2021), ICEGOV 2021 — historical interoperability analysis],
     [X-Road Global / NIIS program documentation],
   ),
-  reflection-list: (
-    [Identify a platform or data-exchange layer in your context whose success has created a generational-replacement problem the original design did not contemplate. What would the no-legacy-paradox-aware redesign look like?],
-    [Specify the aging-trajectory variables you would track on the platform (accreted agency logic, protocol drift, dependency depth) so the future-obsolescence question is in the operational record, not a future surprise.],
-    [The case is peer-reviewed analysis plus program-report plus practitioner reflection. What additional evidence would you require before committing your own institution to a platform that may itself become the legacy system in twenty years?],
-  ),
+  reflection-list: ([Treat X-Road as a transition comparison. Specify an agency-team migration exercise with representative transactions, independent validation and a rollback decision, then test it before making a capability claim.],),
   courses: ("LEN 1", "LEN 5", "LEN 6"),
+  scope-limit: [
+    The sources do not attribute all digitization to X-Road, establish a measured legacy-replacement failure, or demonstrate that teams developed migration capability.
+  ],
 )
 
 // ---- Case 195 — tesla-autopilot-recurring-fatalities ----
@@ -355,141 +236,59 @@
 #case(
   number: 196,
   slug: "fintech-lending-fairness-audit-when",
-  title: "Fintech Lending Fairness Audit — When Including Race Reduces Disparity",
+  title: "Fintech Lending — A Profit-Based Fairness Audit",
   year: "2025",
   domains-list: ("finance", "algorithmic fairness", "fintech"),
   modes-code: "DGN",
-  impact: "A fintech-lending fairness audit finds a consumer-credit model miscalibrated by group when the protected attribute is withheld, and shows that using the attribute to correct the calibration reduces the disparity — surfacing the next teaching point: competing fairness definitions disagree, and the choice is a judgment",
+  impact: "A 2025 preprint applied a profit-based audit to approximately 80,000 originated personal loans and examined a model correction in a counterfactual.",
   kind: "frontier",
   scale: "small",
-  evidence-source: "peer-reviewed",
+  evidence-source: "practitioner",
   evidence-flag: "preprint-tier",
   induced-anchor: "8.1",
   lens-anchor: "D4/PT6",
   leo-anchor: "LEO-4, LEO-3",
   summary: [
-    The Coots et al. (2025) fintech lending fairness audit, posted as a
-    preprint, examines a deployed consumer-lending model and finds it
-    miscalibrated by group when the protected attribute is withheld from
-    inputs — underestimating default risk for some borrowers and
-    overestimating it for others. It then shows that using the protected
-    attribute in a controlled fashion to correct the calibration reduces
-    the resulting disparity — a small-scale echo of the pattern Bartlett
-    documented at the mortgage-market scale. The case is a frontier candidate: it
-    sharpens the teaching point that "fairness through unawareness" is
-    not the conservative or safe choice it is often assumed to be, and
-    it surfaces the next layer — competing fairness definitions disagree
-    about what the same model is doing, and the practitioner has to
-    decide *which definition* the deployment is being held to before the
-    measured disparity can even be interpreted. The evidence-tier flag
-    is preprint: the finding has not yet completed peer review, the
-    metric choices and mitigation specifics may move, and future
-    validation will continue. The teaching point survives those caveats,
-    which is why the case is included with the flag rather than held.
+    Coots, Bartlett, Nyarko and Goel used originated loans from one U.S. fintech platform to estimate differences in lender profit by race and gender. The researchers estimated lower profits on loans to Black borrowers and men, which their metric interprets as relatively favorable decisions for those groups. They linked the pattern to miscalibrated risk estimates and modeled a potential correction using race and gender. The proposal is a research counterfactual. The paper does not establish effects of a deployed change.
   ],
   sections: (
-    [
-      The lending pair (Cases 186 and 196) takes the practitioner past
-      the first equity intuition — *just don't use the protected
-      attribute* — and into the harder territory the equity literature
-      now operates in. Bartlett showed that omission preserves the
-      disparity through correlated features. The Coots audit shows the
-      next thing: the model is miscalibrated by group when the attribute
-      is withheld, and using it to correct the calibration lowers the
-      resulting disparity. Both findings are about the
-      same family of models; they disagree about what makes a model
-      fair.#cn()
-    ],
-    [
-      The audit is a profit-and-calibration analysis of a deployed
-      fintech-lending model. Under unawareness — the protected attribute
-      withheld from inputs — the model is miscalibrated by group,
-      underestimating default risk for some borrowers and overestimating
-      it for others. Using the protected attribute to correct that
-      calibration reduces the resulting disparity — small scale, but the
-      pattern matches the mortgage-finance finding (Case 186) and the
-      broader fair-ML literature that omission does not equal fairness.#cn()
-    ],
-    [
-      The case is a frontier candidate because it surfaces the layer
-      Bartlett alone does not reach: competing fairness definitions
-      disagree about the same model. A model that is more equitable on
-      group calibration may be less equitable on equalized odds, and
-      vice versa; the impossibility results of the fair-ML literature
-      (Chouldechova; Kleinberg, Mullainathan, & Raghavan) make this
-      explicit. The Coots audit is concrete enough to ground the choice:
-      the practitioner cannot postpone the question of *which
-      definition* the deployment is being held to.#cn()
-    ],
-    [
-      The evidence-tier flag matters here and is rendered under
-      the case title. The Coots audit is a preprint; the metric choices,
-      the mitigation specifics, the dataset window, and the reported
-      magnitude may move in peer review. The structural pattern — that
-      using the protected attribute to correct group miscalibration can
-      reduce disparity relative to omission — is consistent with the
-      broader fair-ML literature and with Bartlett's mortgage-finance
-      finding, but the specific magnitudes in the audit should be
-      treated as the strongest current preprint claim, not as a settled
-      fact. Future validation will continue, and this case will be
-      updated when peer review lands.#cn()
-    ],
-    [
-      What the pair (Cases 186 + 196) teaches together is the form of
-      the equity capability deliverable: the practitioner must specify,
-      in advance, the fairness definition the deployment will be
-      evaluated against, audit on outputs rather than reasoning about
-      inputs, and decide on judgment that the trade-offs across
-      competing definitions are acceptable for the deployment context.
-      This is the case-grounded basis for the subobjective *Fairness beyond
-      omission* (4.6) and the subobjective *Judgment under inadequate evidence* (4.4)
-      — the audit is itself a worked
-      example of deciding under irreducible disagreement.#cn()
-    ],
+    [The study uses expected profit as a measure of lending decisions. It focuses on a sample of approximately 80,000 originated personal loans from one platform. The sample cannot directly reveal outcomes for rejected applicants.#cn()],
+    [The authors estimated that loans made to Black borrowers and men yielded lower profits. Under their method, this pattern suggests relatively favorable decisions for these groups. The paper reports that the model underestimated risk for Black borrowers and overestimated risk for women.#cn()],
+    [The study examined risk aversion and borrower shopping as other contributors. It then modeled how incorporating race and gender might correct calibration and the disparity under its profit measure. The analysis does not establish that a lender implemented or should implement this design.#cn()],
+    [The audit is a preprint. Its findings depend on its proxy measurements, sample selection, profit model and assumptions about decision makers. Legal compliance, group calibration and other equity objectives need distinct arguments and evidence.#cn()],
+    [An auditor’s work is to decide which claim the data can support, document excluded populations, and explain the result to people with authority to act. These tasks are an opportunity for learning design. The preprint evaluates the audit method and does not measure improvements in auditor judgment.#cn()],
   ),
   beats: (
-    "Past omission: a model miscalibrated by group under unawareness, where using the protected attribute to correct the calibration reduces the disparity",
-    "Coots audit: a profit/calibration analysis of a deployed fintech-lending model finding group miscalibration under unawareness",
-    "Frontier point: competing fairness definitions disagree about the same model; impossibility results force a choice",
-    "Preprint-tier evidence; metric specifics and magnitudes may move in peer review; future validation will continue",
-    "The capability deliverable is to pre-specify the fairness definition, audit on outputs, and decide under irreducible disagreement",
+    "An audit measures disparity through expected profit on originated loans",
+    "The preprint finds lower estimated profits on loans to Black borrowers and men",
+    "The paper investigates risk calibration and competing explanations",
+    "A race- and gender-aware correction is modeled as a counterfactual",
+    "Effects in production and legal compliance remain separate questions",
   ),
   approaches: (
     during: (
-      [Specify, before model selection, which fairness definition the deployment is being held to — group calibration, equalized odds, demographic parity — and the metric values that will count as acceptable.],
-      [If the protected attribute is included under a controlled-mitigation regime, document the inclusion path (training-time, post-processing) and the auditing pipeline that verifies the mitigation does what it claims.],
-      [Distinguish what is preprint-tier evidence from what is settled in the literature you are drawing on, so a deployment decision does not ride on the strongest unreviewed claim.],
+      [State the audit metric, comparison groups, sample selection and decision context.],
+      [Distinguish protected attributes used to evaluate performance from inputs to an operational model.],
     ),
     after: (
-      [Audit the deployed model on outputs stratified by protected attribute, with the pre-registered fairness definition; publish the metric values and the cases that disconfirm them.],
-      [Track the preprint to publication; when peer review lands, update the auditing pipeline to reflect the settled metric choices and any revised magnitudes.],
-      [When competing fairness definitions disagree, name the trade-off explicitly in the deployment documentation; do not present the chosen definition as the technical optimum.],
+      [Evaluate sensitivity to alternative assumptions and missing groups.],
+      [Require further evidence and independent review before treating a counterfactual as an operational option.],
     ),
   ),
   references: (
-    [Coots, Bartlett, Nyarko, & Goel (2025), "Algorithmic Bias in Lending: Evidence from a Fintech Audit," arXiv:2512.20753 — audit of ~80,000 personal loans showing model miscalibration disparities and that controlled inclusion of protected attributes could correct them; the evidence-tier flag is binding until peer review completes.],
-    [Bartlett, Morse, Stanton, & Wallace (2022), "Consumer-lending discrimination in the FinTech era," _Journal of Financial Economics_ 143(1):30–56 — the paired big-tier case (186).],
-    [Chouldechova (2017), "Fair Prediction with Disparate Impact," _Big Data_ 5(2):153–163 — the impossibility result for calibration and error-rate parity.],
-    [Kleinberg, Mullainathan, & Raghavan (2017), "Inherent Trade-Offs in the Fair Determination of Risk Scores," _ITCS_ — competing fairness definitions are not jointly achievable.],
-    [Mitchell, Potash, Barocas, D'Amour, & Lum (2021), "Algorithmic Fairness: Choices, Assumptions, and Definitions," _Annual Review of Statistics and Its Application_ 8:141–163 — practitioner-facing survey.],
+    [#link("https://arxiv.org/html/2512.20753v1")[Coots et al., A Profit-Based Measure of Lending Discrimination, version 1]],
+    [#link("https://arxiv.org/html/2512.20753v1")[Coots et al., A Profit-Based Measure of Lending Discrimination, version 1]],
+    [#link("https://arxiv.org/html/2512.20753v1")[Coots et al., A Profit-Based Measure of Lending Discrimination, version 1]],
+    [#link("https://arxiv.org/html/2512.20753v1")[Coots et al., A Profit-Based Measure of Lending Discrimination, version 1]],
+    [#link("https://arxiv.org/html/2512.20753v1")[Coots et al., A Profit-Based Measure of Lending Discrimination, version 1]],
   ),
-  quote: [Once you accept that omission is not the answer, the next question — which fairness definition — is the one the deployment cannot avoid.],
-  quote-source: "Editors' synthesis of Coots et al. (2025) and Mitchell et al. (2021).",
+  quote: [A profit-based disparity measure answers a narrower question than whether lending is equitable.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    The Coots audit is the small-tier frontier instance of the
-    finding that using a protected attribute to correct group
-    miscalibration can reduce disparity relative to omission. With Bartlett
-    (Case 186) it forms the canonical lending pair: omission does
-    not fix the harm; competing fairness definitions disagree about
-    what fix is. Evidence is preprint-tier; future validation will
-    continue.
+    Which borrowers enter an audit and which outcome it measures constrain what it can establish. A change that improves calibration or profit parity can have different effects on other criteria and on people outside the observed sample.
   ],
   lens-approach: [
-    Coots is the small-tier frontier counter-case to Bartlett. LENS
-    uses the pair in Domain 4 (Test and Evaluation) for the subobjective *Fairness beyond omission* (4.6); in Domain 4 again for the subobjective *Judgment under inadequate evidence* (4.4) (the pair is itself a
-    decision under irreducible disagreement); and in Domain 3 (Human-System Collaboration) for delegation of
-    consequential consumer-finance decisions to a model. The
-    preprint-tier flag is binding until peer review completes.
+    Give analysts two candidate audit reports with different measures and populations. Evaluate whether they identify the excluded applicants, explain the direction of effects, distinguish proposed from observed interventions and document what additional evidence a deployment decision needs.
   ],
   literature-items: (
     [Coots, Bartlett, Nyarko, & Goel (2025), arXiv:2512.20753 — fintech lending audit],
@@ -497,11 +296,13 @@
     [Kleinberg, Mullainathan, & Raghavan (2017), _ITCS_],
   ),
   reflection-list: (
-    [Identify a fairness audit in your domain conducted at preprint or unpublished stage. What part of its claim survives if peer review modifies the metric choices? What part is contingent on the specific magnitudes?],
-    [Specify which fairness definition your deployment is being held to before the audit is run. What trade-off — across calibration, equalized odds, demographic parity — does that choice accept?],
-    [Coots' finding is consistent with Bartlett (Case 186) and with the broader fair-ML literature, but the specific magnitudes are preprint-tier. What is the minimum follow-up evidence you would require before allowing this case to drive an operational decision in your context?],
+    [What would you need to learn about denied applicants to assess the intervention’s effects on access?],
   ),
   courses: ("LEN 4", "LEN 7", "LEN 9"),
+  competing-readings: (
+    [The authors examine miscalibration, lender risk aversion and borrower shopping. The profit criterion, calibration, and measures of access or treatment answer different questions.],
+  ),
+  scope-limit: [One originated-loan dataset and a modeled correction establish neither effects on applicants who were denied nor a legal or operational recommendation.],
 )
 
 // ---- Case 197 — predictive-policing-predpol ----
@@ -824,11 +625,11 @@
 #case(
   number: 199,
   slug: "waymos-safety-case-framework-governance",
-  title: "Waymo's Safety Case Framework — Governance Objection Dissolved by Designed Artifact",
+  title: "Waymo’s Safety Case — Process Assurance and Its Limits",
   year: "2023 – 2026",
   domains-list: ("autonomous vehicles", "transportation safety", "public-sector governance"),
   modes-code: "GKN",
-  impact: "After a California court let Waymo withhold trade-secret-laden safety data from a DMV public-disclosure request, the company answered the governance objection with a published, structured safety case framework — and in November 2025 commissioned the first independent third-party audits of both the safety case and the remote-assistance program",
+  impact: "Waymo published its safety case methodology and reported external process audits. Independent incident records show why operational evidence remains necessary.",
   kind: "intervention",
   scale: "big",
   evidence-source: "practitioner",
@@ -837,159 +638,46 @@
   lens-anchor: "D5/PT6",
   leo-anchor: "LEO-5, LEO-3",
   summary: [
-    In 2022 a California court permitted Waymo to withhold
-    trade-secret-laden safety details from a public DMV disclosure,
-    leaving regulators and the riding public with a credibility gap
-    Waymo could not close by sharing the contested data. The
-    company's response was to publish, in 2023, a structured
-    *safety case framework*: a top-down argument with explicit
-    claims, sub-claims, and the evidence types each rests on,
-    accompanied by published operating-domain performance figures.
-    In November 2025 Waymo released the first independent
-    third-party audits of both the safety case and the
-    remote-assistance program — the audits themselves disclosed,
-    rather than the underlying trade-secret data the original
-    objection targeted. The pattern is the
-    OU-Analyse / inBloom move (governance objection dissolved by
-    better design) transposed from education into physical-safety
-    AV: the response to an opacity objection was a falsifiable
-    argument structure auditable by third parties, not a defense
-    of opacity. The evidence-tier flag rendered under the title is not a formality — the analysis rests on the practitioner
-    whitepaper plus the 2025 audit summaries, not on a
-    peer-reviewed safety-engineering evaluation. Future validation
-    will continue as the audit cadence and post-deployment
-    failure record accumulate.
+    Waymo published an autonomous vehicle safety framework in 2020 and elaborated its safety case methodology in 2023. A California court had separately issued preliminary relief in a public records dispute about information submitted to the DMV. In November 2025 Waymo reported company-commissioned TÜV SÜD audits of safety case and remote assistance processes. The public account describes process conformance, while agency investigations and recalls address separate questions about vehicle behavior.
   ],
   sections: (
-    [
-      The precipitating event was not a crash. In 2022 a California
-      court ruled that Waymo could withhold trade-secret-laden
-      safety details from a DMV public-records process. The company
-      had a legal answer to the disclosure request and no
-      legitimacy answer to the public-trust gap that ruling
-      created. The governance objection — "you are asking us to
-      trust an opaque system whose failure modes we cannot
-      inspect" — could not be answered by disclosing the contested
-      data without giving up the trade-secret position the court
-      had just protected.#cn()
-    ],
-    [
-      Waymo's 2023 response was to publish a structured *safety
-      case framework*: a top-down argument with claims and
-      sub-claims, the evidence categories each rests on
-      (operational performance data, simulation and testing,
-      hazard analysis, third-party assessment), and the
-      operational-domain figures available at the time of
-      publication. The artifact's design move is that the
-      *structure* of the safety argument is public even where
-      individual evidence items remain proprietary — outside
-      auditors can interrogate the chain of reasoning without
-      seeing the trade secrets.#cn()
-    ],
-    [
-      In November 2025 Waymo commissioned and released the
-      results of independent third-party audits of the safety
-      case and of the remote-assistance program. The audits
-      themselves — not the underlying data — were the disclosure
-      artifact. The pattern is OU-Analyse / inBloom in the AV
-      domain: a governance objection answered by a designed
-      legitimacy artifact rather than by disclosure of the
-      contested data. Where opacity could not be defended, a
-      structured falsifiable argument plus audited assurance
-      took its place.#cn() The post-deployment failure record the
-      framework anticipated has since begun to accumulate under real
-      regulator action: a December 2025 recall over vehicles not
-      stopping for school buses, a January 2026 NHTSA/NTSB
-      investigation after a Waymo struck a child near a Santa Monica
-      school, and a June 2026 recall of roughly 3,900 vehicles for
-      entering freeway construction zones — the safety-case regime now
-      being stress-tested by the revocation-and-recall machinery it
-      was built to invite rather than resist.#cn()
-    ],
-    [
-      The evidence-tier flag rendered under the case title is doing real work. The framework and audit summaries are
-      practitioner-authored or auditor-authored — not
-      peer-reviewed safety-engineering analyses. Some
-      audit-tier elements push toward investigation-grade, but
-      the synthesis as a whole rests on Waymo and Montreal AI
-      Ethics Institute documents. The honest framing in print
-      is that the source confidence is flagged and that future
-      validation — particularly post-deployment failure-record
-      analysis and continued auditor independence — is
-      ongoing.#cn()
-    ],
-    [
-      The teaching point for LENS is that delegation of
-      consequential decisions to an automated system creates a
-      governance debt that the deploying organization owes the
-      public. The subobjective *Delegation with revocation* (3.3) is the
-      capability the case exercises: the safety case framework
-      is the artifact that makes revocation possible —
-      regulators or auditors can identify which sub-claim has
-      failed, on what evidence, and require the deploying
-      organization to act on the gap. Pair with Case 190
-      (Cruise) as the foil: the same regulatory regime, the
-      opposite governance choice, the opposite outcome. Pair
-      with Case 200 (CPUC permit framework) as the
-      regulator-side counterpart of the deployer-side
-      artifact.#cn()
-    ],
+    [A 2022 California court document describes preliminary injunctive relief in a dispute over public release of redacted application material. It is evidence about handling a records request. It does not establish that the regulator lacked the submitted material.#cn()],
+    [Waymo’s 2023 methodology describes a structure of safety claims and supporting evidence. Waymo explicitly traces the methodology to its published 2020 framework. The timing does not establish that the records litigation caused the framework’s development or that its publication resolved objections to withholding data.#cn()],
+    [Waymo’s November 2025 release says TÜV SÜD reviewed safety case management and implementation and examined remote assistance training and operations. It reports conformance with cited process standards and practices. The public release is Waymo’s summary of the audits.#cn()],
+    [In December 2025 Waymo recalled software after incidents involving stopped school buses. NTSB opened a related investigation after observing continued concerns and examining an incident in January 2026. Other federal records describe a pedestrian collision near a school and an additional recall related to flooded roadways. A review of assurance practices and field evidence about behavior in specific conditions support different claims.#cn()],
+    [Safety assessors must determine whether evidence is accessible, sufficient and applicable to a condition of use. Remote assistance personnel must interpret ambiguous situations under time pressure. Evidence about either capability needs observation of the relevant task under representative conditions.#cn()],
   ),
   beats: (
-    "2022 court let Waymo withhold trade-secret safety data from a public DMV disclosure — public-trust gap with no disclosure-side answer",
-    "2023 response: structured safety case framework — claims/sub-claims/evidence types public; trade-secret items remain proprietary",
-    "November 2025 independent third-party audits of safety case and remote-assistance program — the audits disclosed, not the underlying data",
-    "Practice-synthesis tier: Waymo whitepaper + Montreal AI Ethics Institute + 2025 audit summaries; future validation ongoing",
-    "Pairs with Case 190 (Cruise foil) and Case 200 (CPUC permit framework); exercises NEW LEO Delegation with revocation",
+    "A 2022 preliminary court ruling concerned public release of redacted records",
+    "Waymo’s 2023 safety case methodology developed a framework published in 2020",
+    "Commissioned audits assessed assurance and remote assistance processes",
+    "Recall and investigation records provide separate operating evidence",
+    "Reviewers need a task and criteria for testing a safety claim",
   ),
   approaches: (
     during: (
-      [Treat the disclosure objection as a design problem: what falsifiable artifact can you publish that addresses the legitimacy gap without requiring you to surrender trade-secret evidence?],
-      [Structure the safety case as a top-down argument with explicit claims, sub-claims, and evidence types so an outside auditor can interrogate the *chain of reasoning* rather than only the contested data points.],
-      [Commission and publish third-party audits of the argument structure and of the operational programs (e.g. remote assistance) that the safety case rests on — the audits are the disclosure artifact when the data cannot be.],
+      [Make claims, scope and supporting evidence inspectable for a designated reviewer.],
+      [Practice identifying the evidence needed when an unusual event challenges a safety claim.],
     ),
     after: (
-      [Treat the safety case framework as a living document — update the claims and evidence as post-deployment failure data accumulates, and publish the updates so the legitimacy artifact does not calcify.],
-      [Use the subobjective *Delegation with revocation* (3.3): design the framework so a regulator or auditor can identify which sub-claim has failed and trigger a revocation pathway, not only a "trust us, we will fix it" assurance.],
-      [Carry the practice-synthesis evidence-tier flag honestly in any program documentation citing the framework — the artifact pattern is teachable, but the magnitude of its public-trust effect is still being measured.],
+      [Revisit the assurance argument when recall or incident evidence contradicts an assumption.],
+      [Evaluate whether reviewers have information and authority to escalate gaps.],
     ),
   ),
-  // NAKED CLAIM (cite-order pass, Aug 2026): marker 1 asserts the 2022 California
-  // court ruling permitting Waymo to withhold trade-secret safety detail from the DMV
-  // public-records process. No reference in this tuple sources it; the reference list
-  // was rotated by one and position 1 is filled by the Cruise/DMV foil only so that
-  // markers 2-6 bind correctly. Editor: supply the 2022 court/DMV record, or cut the
-  // claim. Do not resolve by re-rotating the tuple.
   references: (
-    [Cruise / California DMV Order of Suspension (October 2023) — paired Case 190 as the foil.],
-    [Waymo (2023), "A Blueprint for AV Safety: Waymo's Toolkit For Building a Credible Safety Case," whitepaper.],
-    [Waymo (November 2025), "Independent Audits of Waymo's Safety Case and Remote Assistance Programs," summary release.],
-    [NHTSA recall and investigation record (December 2025 school-bus recall; January 2026 NHTSA/NTSB investigation of a Santa Monica child-strike; June 2026 recall of ~3,900 vehicles over freeway construction zones) — the post-deployment failure record under regulator action.],
-    [Montreal AI Ethics Institute (2023), summary and analysis of the Waymo safety case framework.],
-    [California Public Utilities Commission, AV passenger-service permit framework documents — paired Case 200 for the regulator-side artifact.],
+    [#link("https://www.thesedonaconference.org/sites/default/files/3-14_Waymo_v_CA_DMV_Order_granting_PI_Feb_22_2022.pdf")[California Superior Court, preliminary injunction record]],
+    [#link("https://waymo.com/blog/2023/03/a-blueprint-for-av-safety-waymos/")[Waymo’s framework publication and 2020 lineage]],
+    [#link("https://waymo.com/blog/2025/11/independent-audits/")[Waymo’s published audit announcement]],
+    [#link("https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf")[NHTSA recall 25E-084] · #link("https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx")[NTSB school-bus investigation HWY26FH007] · #link("https://www.ntsb.gov/investigations/Pages/HWY26FH008.aspx")[NTSB pedestrian collision investigation] · #link("https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E026-6527.pdf")[NHTSA flooding-related recall 26E026]],
+    [#link("https://waymo.com/blog/2023/03/a-blueprint-for-av-safety-waymos/")[Waymo’s framework publication and 2020 lineage] · #link("https://waymo.com/blog/2025/11/independent-audits/")[Waymo’s published audit announcement]],
   ),
-  quote: [Where opacity could not be defended, a structured falsifiable argument plus audited assurance took its place.],
-  quote-source: "Editors' synthesis of the Waymo safety case framework and the November 2025 third-party audits.",
+  quote: [Auditable safety processes and safe operation require different evidence.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Waymo's safety case framework is the AV-domain instance of
-    the OU-Analyse / inBloom move: a governance objection
-    dissolved by a designed artifact, not by disclosure of the
-    contested data. Evidence-tier flag is practice-synthesis;
-    the artifact pattern is teachable and the third-party
-    audit posture pushes some elements toward
-    investigation-grade, but the synthesis as a whole is
-    practitioner-authored and future validation is ongoing.
+    An assurance framework helps reviewers organize evidence. The ability to challenge a claim also depends on access to evidence, the scope of the review and authority to require a correction.
   ],
   lens-approach: [
-    Waymo is the AV-safety governance case (induced 5.1; LENS
-    D5/PT6). LENS uses it in Domain 5 (Navigating
-    Sociotechnical Constraints) for the subobjective *Delegation
-    with revocation* (3.3) — the safety case is what makes
-    revocation possible — and in Domain 3 (Emerging Systems
-    and Human-System Collaboration) for the deployer-side artifact that
-    permits oversight of a system whose internals are trade
-    secret. Pair with Case 190 (Cruise) as the foil and Case
-    200 (CPUC) as the regulator-side complement.
+    Give assessors an assurance claim and an incident that falls near its operating boundary. Observe whether they identify a gap, seek relevant evidence and escalate it. Where training is the intervention, assess whether that judgment transfers to unfamiliar scenarios. Keep process conformance and operational safety outcomes separate.
   ],
   literature-items: (
     [Waymo (2023), safety case framework whitepaper],
@@ -997,10 +685,13 @@
     [Montreal AI Ethics Institute (2023), analysis of the framework],
   ),
   reflection-list: (
-    [Identify an automated system in your context that faces a public-trust objection it cannot answer by full disclosure. What falsifiable argument structure could you publish that would make the system's reasoning auditable without requiring disclosure of the contested data?],
-    [Specify how a regulator or independent auditor would *revoke* the delegation in your system if a sub-claim of the safety case failed. The subobjective *Delegation with revocation* (3.3) requires this pathway to exist before deployment, not only after a public-facing failure.],
+    [What could a reviewer infer from process conformance, and what would still require operating evidence?],
   ),
   courses: ("LEN 4", "LEN 8", "LEN 9"),
+  competing-readings: (
+    [Waymo presents assurance audits as a source of confidence. Public regulators’ incident and recall records examine specific operating failures. The two lines of evidence have different scopes.],
+  ),
+  scope-limit: [A published methodology and a summary of commissioned process audits do not establish resolution of a public records dispute or safety across all operating conditions.],
 )
 
 // ---- Case 200 — cpuc-av-passenger-service-permits ----
@@ -1530,11 +1221,11 @@
 #case(
   number: 203,
   slug: "nyc-ll144-aedt-2023",
-  title: "NYC Local Law 144 — Bias Audits as Governance Artifact",
+  title: "NYC Local Law 144 — Bias Audits, Disclosure and Enforcement",
   year: "2023 – present",
   domains-list: ("government", "hiring algorithms", "audit and disclosure"),
   modes-code: "DGK",
-  impact: "New York City Local Law 144 of 2021, implemented through Department of Consumer and Worker Protection rules effective July 5 2023, requires employers using \"automated employment decision tools\" (AEDTs) for hiring or promotion decisions in NYC to conduct annual independent bias audits, publish audit summaries, and provide candidate notice; the first national municipal regulation of algorithmic hiring tools at this scope",
+  impact: "NYC began enforcement in July 2023. Studies document disclosure and implementation gaps. Effects on hiring equity remain unestablished.",
   kind: "intervention",
   scale: "small",
   evidence-source: "program-report",
@@ -1542,176 +1233,58 @@
   lens-anchor: "D5/PT5",
   leo-anchor: "LEO-4, LEO-5",
   summary: [
-    New York City Local Law 144 of 2021 became operationally
-    effective on July 5, 2023, after the New York City Department
-    of Consumer and Worker Protection finalized implementing
-    rules. The law requires employers using "automated employment
-    decision tools" (AEDTs) for hiring or promotion decisions in
-    NYC to conduct annual independent bias audits, to publish a
-    summary of the most recent audit on the employer's website,
-    and to provide candidate notice that an AEDT will be used.
-    The audit must compute selection-rate and impact-ratio
-    metrics by sex, race/ethnicity, and intersectional categories.
-    The law was the first municipal regulation of algorithmic
-    hiring tools at this scope in the United States and has
-    been an influential reference for subsequent state-level
-    proposals. Independent academic critiques have surfaced two limitations that matter: bias audits without bias data —
-    employers often lack the protected-attribute data the audit
-    metrics require — and null compliance — 18 of 391 employers posted an audit at all, and non-compliance cannot be established. The case pairs with Case 85 (OU
-    Analyse — governance-objection dissolved by design), Case
-    86 (Gándara community-college predictive equity), and Case
-    182 (Amazon hiring AI). The intervention is the audit-as-
-    governance-artifact discipline; whether the audits reduce
-    actual disparate impact at the hiring level remains under-
-    evidenced.
+    NYC Local Law 144 requires independent bias audits, public summaries and advance notice for covered automated employment decision tools. The design aims to make tool use and selected disparities visible. Research found limited discoverability and variable audit content. The state Comptroller found weaknesses in enforcement, and DCWP disputed parts of the assessment. The record documents an implemented disclosure system with unresolved effects.
   ],
   sections: (
-    [
-      Local Law 144 was passed by the New York City Council on
-      10 November 2021 and became law without the Mayor's signature on 11 December 2021, the Mayor returning it unsigned on 13 December, with
-      the operational rules to be specified by the Department of
-      Consumer and Worker Protection. The rulemaking process
-      extended through 2022 and into 2023, with two rounds of
-      public comment that surfaced substantial industry and
-      civil-society engagement. The final rules became effective
-      on July 5, 2023, and the law moved from statute to
-      operational regime on that date. The scope is municipal —
-      employers using an AEDT for a hiring or promotion decision
-      affecting a position in New York City — but the practical
-      reach is broad because many employers operating nationally
-      use AEDTs that touch New York City positions.#cn()
-    ],
-    [
-      The operational requirements have three components. First,
-      an annual independent bias audit by a person or entity
-      that has not used or developed the AEDT, computing
-      selection-rate and impact-ratio metrics by sex, race/
-      ethnicity, and the intersectional categories the rules
-      specify. Second, publication of a summary of the most
-      recent audit on the employer's website, including the
-      date the audit was conducted, the date the AEDT was first
-      used, and the audit's selection-rate and impact-ratio
-      findings. Third, candidate notice — applicants must be
-      told that an AEDT will be used and given a process to
-      request alternative selection or accommodations. The audit-
-      and-notice structure is the artifact the law produces; the
-      law does not prohibit AEDTs or set bias thresholds for
-      use, and the regulatory theory is disclosure-and-audit
-      rather than substantive standards.#cn()
-    ],
-    [
-      The independent academic critiques have surfaced two limitations that matter. Andrus, Spitzer, Brown, and Xiang's 2021 interviews with 38 algorithmic-fairness practitioners found that they routinely lack access to the demographic data bias detection requires; an employer deploying an AEDT inherits that constraint, and the audits that proceed are either limited to attributes the employer happens to have or rely on imputation methods whose accuracy is itself under-evidenced. Wright et al.'s 2024 study put 155 investigators onto 391 employers and found 18 had posted an audit report and 13 a transparency notice; the posted audits were data tables with minimal explanation, none of them sufficient to inform a job seeker's decision to opt out. The paper names the deeper problem *null compliance* — employers hold enough discretion over whether the law applies that non-compliance cannot be established at all.
-    ],
-    [
-      The case pairs with Case 85 (OU Analyse) for the
-      governance-objection-dissolved-by-design thread: OU
-      Analyse's deployment surfaced an equity question that the
-      design process resolved structurally; Local Law 144's
-      audit regime surfaces equity questions structurally
-      through disclosure rather than through a design change.
-      Pair with Case 86 (Gándara community-college predictive
-      equity) for the predictive-equity thread at higher-
-      education scale. Pair with Case 182 (Amazon hiring AI) for
-      the same domain — the audit regime is the governance
-      instrument that, had it been in place, would have applied
-      to an internal recruiting tool of Amazon's described
-      character had it been deployed against NYC candidates.
-      The case is the rare example in the corpus of an
-      intervention at the regulatory scale; whether the audit
-      regime reduces actual disparate impact at the hiring level
-      remains under-evidenced, and the open evaluation question
-      is part of the case. A December 2025 New York State
-      Comptroller audit sharpened that question from the
-      enforcement side: it found the Department of Consumer and
-      Worker Protection's enforcement of the law "ineffective" —
-      flagging only one likely non-compliant disclosure among the
-      32 it reviewed, where the Comptroller identified at least
-      17, and finding that roughly 75% of test complaint calls to
-      311 never reached the agency — moving the open issue from
-      whether disclosure reduces disparate impact to whether the
-      regime is being enforced at all.#cn()
-    ],
-    [
-      The hedges are explicit. The bias-audit-as-
-      governance-artifact intervention is an audit-and-disclosure
-      regime, not a substantive-standards regime; the law does
-      not require employers to achieve any specific impact ratio
-      or to refrain from deploying an AEDT that performs poorly
-      on the audit. Whether the disclosure-and-audit structure
-      reduces actual disparate impact at the hiring level is an
-      empirical question the published evidence does not yet
-      resolve. The 5% posting rate and the unprovability of non-compliance are themselves findings the case carries — a governance artifact almost nobody publishes, and whose absence proves nothing, is a weaker instrument than the regulatory theory assumes. The intervention is real and
-      its limits are real; the change-control-and-disclosure-as-
-      governance-artifacts LEO is anchored by the case at the
-      municipal-regulatory scale, and the evaluation arc the
-      audit regime opens is at the start of its evidence
-      development.
-    ],
+    [New York City adopted Local Law 144 in 2021 and began enforcement on 5 July 2023. Coverage turns on how a tool is used in hiring or promotion. Rules address auditor independence, selection and scoring measures, and conditions for use of historical or test data.#cn()],
+    [Employers and employment agencies must publish specified audit information and give notice to covered candidates or employees. The law provides for requests concerning an alternative process or accommodation. It does not require employers to provide an alternative in all cases or set a pass threshold for impact ratios.#cn()],
+    [In Null Compliance, investigators found 18 audit reports and 13 notices among 391 employers observed. They could not determine that all 391 employers used a covered tool. A separate analysis of published audits found variation in contents and methodological practices.#cn()],
+    [The New York State Comptroller found enforcement ineffective in its 2025 report. In the overlap of reviews it identified at least 17 instances of potential noncompliance, compared with one identified by DCWP. These are potential issues, not 17 confirmed noncompliant firms. DCWP disputed aspects of the audit and emphasized scope determinations and complaint procedures.#cn()],
+    [A useful disclosure has to be findable, interpretable and actionable. Candidates need to know whether and how a tool affected them, and regulators need sufficient evidence to investigate. Effects on hiring equity require evidence about decisions and outcomes in addition to the existence of published reports.#cn()],
   ),
   beats: (
-    "NYC Local Law 144 of 2021; Department of Consumer and Worker Protection implementing rules effective July 5 2023; first U.S. municipal AEDT regulation at this scope",
-    "Three requirements: annual independent bias audit, publication of audit summary, candidate notice and alternative-selection request process",
-    "Audit metrics: selection rate and impact ratio by sex, race/ethnicity, intersectional categories; computed by independent auditor not associated with the AEDT",
-    "Andrus et al. 2021, 38 practitioner interviews: the demographic data bias detection requires is routinely unavailable; Wright et al. 2024: 18 of 391 employers posted an audit, and null compliance makes non-compliance unprovable",
-    "Pair with Case 85 (OU Analyse), Case 86 (Gándara), Case 182 (Amazon hiring AI); whether audits reduce actual disparate impact remains under-evidenced",
+    "Local Law 144 set audit and notice requirements for covered hiring tools",
+    "Enforcement began on 5 July 2023",
+    "Research identified discoverability problems and uneven audit content",
+    "The state Comptroller and DCWP disagreed about aspects of enforcement",
+    "Hiring equity remains an open evaluation question",
   ),
   approaches: (
     during: (
-      [Specify the protected-attribute data the audit metrics will require before the audit is commissioned; the Andrus et al. critique names data availability as the precondition the regulatory theory does not provide for, and the data infrastructure has to be built in advance of the audit.],
-      [Choose an independent auditor whose methodology will produce a documentation-detailed audit rather than a single-paragraph summary; the thinness of the posted audits the Wright et al. study found is itself a deployment choice, and the choice of auditor is where it surfaces.],
-      [Build the candidate-notice and alternative-selection process as part of the deployment, not as a compliance afterthought; the candidate-side governance interaction is the seam at which the disclosure-and-audit structure becomes contestable for the affected person.],
+      [Define coverage, notice content and the minimum audit information users need.],
+      [Test candidates’ ability to find and interpret a published summary.],
     ),
     after: (
-      [Carry the hedges — disclosure-and-audit regime not substantive-standards regime; reduction of actual disparate impact under-evidenced; a 5% audit-posting rate, and non-compliance that cannot be established — into print without softening; the case's pedagogical value depends on the intervention's limits being preserved.],
-      [Pair in syllabi with Case 85 (OU Analyse) so the governance-objection-dissolved-by-design and governance-objection-surfaced-by-disclosure threads are taught together as complementary intervention forms.],
-      [Use the case as the change-control-and-disclosure-as-governance-artifacts anchor at the municipal-regulatory scale; the curricular target is the discipline of building the data infrastructure and the audit-quality criteria the disclosure regime presupposes.],
+      [Measure whether requests and complaints reach the people able to act.],
+      [Assess employment outcomes separately from notice publication and agency response.],
     ),
   ),
   references: (
-    [New York City Department of Consumer and Worker Protection, _Rules Implementing Local Law 144 of 2021 (Automated Employment Decision Tools)_, effective July 5, 2023.],
-    [Wright, L., Muenster, R. M., Vecchione, B., Qu, T., Cai, S., Smith, A., Metcalf, J., & Matias, J. N. (2024), "Null Compliance: NYC Local Law 144 and the Challenges of Algorithm Accountability," in _Proceedings of FAccT 2024_, doi:10.1145/3630106.3658998.],
-    [Office of the New York State Comptroller (2025), audit of the Department of Consumer and Worker Protection's enforcement of Local Law 144 — finding enforcement "ineffective" (December 2025).],
-    [Engler, A. (2023), "The EU and U.S. diverge on AI regulation: A transatlantic comparison and steps to alignment," _Brookings Institution_ commentary — regulatory-comparative frame for the municipal intervention.],
+    [#link("https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page")[NYC DCWP law, rules and enforcement timeline]],
+    [#link("https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page")[NYC DCWP law, rules and enforcement timeline]],
+    [#link("https://arxiv.org/abs/2406.01399")[Wright et al., Null Compliance] · #link("https://facctconference.org/static/docs/facct2025-206archivalpdfs/facct2025-final14-acmpaginated.pdf")[FAccT 2025, Auditing the Audits]],
+    [#link("https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf")[New York State Comptroller audit and DCWP response]],
+    [#link("https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page")[NYC DCWP law, rules and enforcement timeline] · #link("https://arxiv.org/abs/2406.01399")[Wright et al., Null Compliance] · #link("https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf")[New York State Comptroller audit and DCWP response]],
   ),
-  quote: [The audit-and-notice regime is a disclosure-and-audit instrument, not a substantive-standards instrument; whether it reduces actual disparate impact at the hiring level is an empirical question the published evidence does not yet resolve.],
-  quote-source: "Editors' synthesis of the Local Law 144 rule text and the Andrus et al. and Wright et al. academic critiques.",
+  quote: [A published audit is evidence of disclosure. Its practical value depends on what people can do with it.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    NYC Local Law 144 is the bias-audit-as-governance-artifact
-    intervention at municipal-regulatory scale. The audit-and-
-    notice regime is the first national municipal regulation of
-    algorithmic hiring tools at this scope; the Andrus et al. and
-    Wright et al. critiques name the data-availability and
-    audit-quality limitations the regulatory theory does not
-    provide for. The intervention is real; whether it reduces
-    actual disparate impact at the hiring level is under-
-    evidenced and is the open evaluation question the case
-    carries.
+    Disclosure creates an opportunity for scrutiny. Its effect depends on whether candidates and regulators can find it, interpret it and do something with it.
   ],
   lens-approach: [
-    NYC Local Law 144 is the change-control-and-disclosure-as-
-    governance-artifacts case at municipal-regulatory scale
-    (induced 5.4; LENS D5/PT5; LEO-4 and LEO-5). LENS uses it
-    in Domain 5 (Navigating Sociotechnical Constraints) for the
-    audit-as-governance-instrument discipline. Pair with Case
-    85 (OU Analyse governance-objection-dissolved-by-design),
-    Case 86 (Gándara community-college predictive equity), and
-    Case 182 (Amazon hiring AI). The intervention is real and
-    its limits are real; the disclosure-and-audit structure is
-    not a substantive-standards structure, and the reduction-
-    of-actual-disparate-impact evaluation question is at the
-    start of its evidence development.
+    Evaluate a sample disclosure with candidates and investigators. Measure whether candidates can find it, understand its limits and use a complaint or request channel. Test whether regulators can determine coverage and verify employer claims. Changes in hiring disparities require their own evaluation.
   ],
   literature-items: (
     [NYC DCWP rules implementing Local Law 144 (effective July 5 2023)],
     [Andrus, Spitzer, Brown & Xiang (2021), FAccT — "What We Can't Measure, We Can't Understand": demographic-data procurement for fairness audits, doi:10.1145/3442188.3445888],
     [Wright et al. (2024), FAccT — "Null Compliance," 391-employer compliance study, doi:10.1145/3630106.3658998],
   ),
-  reflection-list: (
-    [Identify a regulated decision domain in your setting in which a disclosure-and-audit regime has been proposed or adopted. What is the protected-attribute data infrastructure the audit metrics will require, and is the infrastructure in place before the regime's effective date?],
-    [Specify the audit-quality criteria you would apply when commissioning an independent audit. What is the format that distinguishes a documentation-detailed audit from a single-paragraph compliance summary, and what is the decision rule for accepting an auditor's methodology?],
-    [The Local Law 144 regime is at the start of its evidence development on whether disclosure-and-audit reduces actual disparate impact. Pick a regulatory intervention in your domain and ask: what is the empirical-evaluation arc that would surface the intervention's effect, and what evidence-development infrastructure would the arc require?],
-  ),
+  reflection-list: ([How would you distinguish low compliance from incomplete coverage or hard-to-find reports?],),
   courses: ("LEN 3", "LEN 5", "LEN 8"),
+  competing-readings: (
+    [The Comptroller identified potential compliance issues and complaint routing weaknesses. DCWP disputed aspects of that assessment and emphasized the difficulty of establishing which employers use covered tools.],
+  ),
+  scope-limit: [Published reports and observed complaints do not establish the size of the covered population or whether the law reduced disparate impact.],
 )
 
 // ---- Case 204 — cruise-robotaxi-pedestrian-drag ----

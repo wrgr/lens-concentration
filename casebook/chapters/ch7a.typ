@@ -668,123 +668,40 @@
   year: "1999 – 2015",
   domains-list: ("tech", "gov"),
   modes-code: "GHK",
-  impact: "more than 900 sub-postmasters wrongfully convicted; 236 imprisoned on the figure given in Parliament; 13 suicides the inquiry could not rule out as Horizon-caused; described as the most widespread miscarriage of justice in UK history",
-  diagram: dgm.dgm-stat(
-    "900",
-    "wrongful prosecutions across 20+ years",
-    micro: "\"the computer said so\" was an institutionally sufficient basis for conviction",
-    caption: "Horizon — institutional deference to an algorithm known to be flawed",
-  ),
+  impact: "More than 900 prosecutions in the CCRC’s account. In Hamilton, the Court of Appeal quashed 39 of 42 convictions. Further quashings followed through legislation.",
+  diagram: dgm.dgm-stat("900+", "prosecutions reported by the CCRC", micro: "39 of 42 convictions quashed in Hamilton", caption: "Prosecutions and convictions are distinct counts"),
   kind: "failure",
   summary: [
-    The UK Post Office's Horizon accounting system, built by Fujitsu and
-    rolled out in 1999, generated phantom shortfalls in sub-postmasters'
-    branch ledgers. Rather than accept the software was at fault, the Post
-    Office prosecuted them for theft and false accounting — about 700 cases
-    itself, its Horizon evidence driving roughly 280 more prosecutions by other
-    bodies, more than 900 wrongful convictions in all; people were imprisoned, bankrupted, and driven to
-    suicide, in what is now called the most widespread miscarriage of
-    justice in UK history. Internal documents showed engineers had known
-    about Horizon bugs throughout. Convictions began to be quashed in December 2020,
-    and a public inquiry continues. The failure ran through the prosecutor
-    and the courts: each accepted "the computer said so" as authoritative
-    because no actor had the standing or expertise to challenge it. Horizon
-    is the book's case for institutional deference to a flawed algorithm.
+    The UK Post Office used Horizon to account for branch transactions. Defects could create apparent shortfalls, which subpostmasters struggled to contest. The Post Office and other authorities brought more than 900 prosecutions in the CCRC’s account. The courts found serious failures to investigate and disclose evidence. In Hamilton, 39 of 42 convictions were quashed. Inquiry Volume 1 documented severe human harms and examined redress, including the possibility that Horizon contributed to deaths by suicide.
   ],
   sections: (
-    // -- Background --
-    [
-      The UK Post Office ran thousands of branches through sub-postmasters —
-      local operators personally liable for any shortfall in their accounts,
-      a liability that put each operator's livelihood behind the numbers the
-      system reported. In 1999 it deployed Horizon, an accounting system built
-      by Fujitsu, to track every branch's ledger, making the software the
-      single authority on whether a branch's books balanced.#cn()
-    ],
-    // -- What Happened --
-    [
-      Horizon produced systematic accounting errors — phantom shortfalls that
-      appeared in branch ledgers where no money was actually missing. The Post
-      Office treated the shortfalls as real and the sub-postmasters as thieves:
-      over two decades it prosecuted around 900 for theft and false
-      accounting, refusing to accept the system itself was at fault even as
-      the same pattern recurred branch after branch. People were imprisoned,
-      lost homes, went bankrupt, and some died by suicide — the human cost of
-      trusting the ledger over the person.#cn()
-    ],
-    // -- The Investigation --
-    [
-      Documents later released through litigation showed Fujitsu and Post
-      Office engineers had known about Horizon bugs throughout the period —
-      the knowledge of fallibility existed inside the institution even as it
-      prosecuted people for the system's errors.#cn() The courts began
-      quashing convictions from December 2020, and the public inquiry under Sir Wyn
-      Williams found that senior employees "knew, or at the very least should
-      have known, that Legacy Horizon was capable of error" — the finding at the center of what is widely called the most widespread miscarriage of justice in UK history, sustained precisely because that internal knowledge never reached the people on trial.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      The gap was at the regulator, the prosecutor, and the courts: each
-      accepted Fujitsu's representation that Horizon was reliable, despite
-      documentation to the contrary, because no institutional actor had the
-      standing or expertise to interrogate it, so the claim of reliability
-      passed unchallenged through every layer that could have tested it. "The
-      computer said so" became, for two decades, a sufficient basis for
-      criminal conviction — the governance hazard of treating automated output
-      as authoritative rather than as evidence to be challenged, with a
-      person's account on the other side of the scale.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      Convictions have been overturned — some by an exceptional act of
-      Parliament, a measure of how far the ordinary appeal routes had failed —
-      compensation schemes established, and Fujitsu and the Post Office called
-      to account before the continuing inquiry.#cn() What finally forced the
-      political reckoning was not the courts but a television drama: the ITV
-      series _Mr Bates vs The Post Office_ (January 2024) galvanized public
-      pressure that produced the mass-exoneration statute, and former chief executive Paula Vennells returned her CBE within days. When Sir
-      Wyn Williams published the inquiry's first volume in July 2025, he found
-      that the compensation schemes had still not delivered full, fair, and
-      prompt redress, and that the true human toll — including suicides — was
-      larger than early figures had recorded. Horizon's lesson is the
-      chapter's in its bluntest form: an automated system's output is not
-      testimony, and any institution that lets "the computer said so" stand
-      unchallenged against a human's account has built a machine for
-      manufacturing injustice, one that runs for as long as no one is
-      empowered to switch it off.
-    ],
+    [Horizon compared branch figures for physical cash and stock with electronic records. Subpostmasters could call a helpline to raise a dispute, but the system itself could not record one. They had to complete a trading statement to open for the next trading period. The High Court distinguished weaker Legacy and early online builds from a more robust later version.#cn()],
+    [Bugs, errors and defects produced apparent discrepancies on numerous occasions. The Post Office insisted that Horizon was robust, and prosecutors pursued allegations of theft, fraud and false accounting. The CCRC reports more than 900 prosecutions. This count includes proceedings with different dispositions and does not establish a total of unsafe convictions.#cn()],
+    [In Hamilton the Court of Appeal quashed 39 of 42 convictions. It found that prosecutions dependent on Horizon, without independent evidence of an actual shortfall, could not be fair given the failures of investigation and disclosure. The other three appeals failed because Horizon reliability was not essential. The Inquiry found that some Post Office employees knew or should have known that Legacy Horizon could produce errors.#cn()],
+    [Subpostmasters needed accessible records and a usable way to contest a discrepancy. Investigators and prosecutors needed to verify an actual loss, examine alternatives, disclose evidence and stop a case when its basis failed. What people could do depended on access, deadlines, procedures, and authority, as well as their ability to reason about the software.#cn()],
+    [The 2024 legislation quashed convictions meeting specified criteria, with separate Scottish legislation. Inquiry Volume 1 documented financial, emotional and social harms and examined shortcomings in redress. It could not rule out a causal link to Horizon for 13 deaths by suicide, but could not establish a link in all those cases.#cn()],
   ),
   beats: (
-    "Sub-postmasters bore personal liability for shortfalls reported by Fujitsu's Horizon accounting system from 1999",
-    "Phantom shortfalls drove more than 900 wrongful convictions for theft, fraud and false accounting; imprisonment, bankruptcy, and suicides followed",
-    "Released documents showed engineers knew Horizon could err; convictions began being quashed in December 2020",
-    "No regulator, prosecutor, or court had standing to interrogate Fujitsu's claim of reliability",
-    "Parliament exonerated convictions and opened compensation schemes; the public inquiry continues its work",
+    "Subpostmasters had to reconcile cash and stock before the next trading period",
+    "Horizon could produce apparent shortfalls and could not record a dispute",
+    "More than 900 prosecutions were brought in the CCRC’s account",
+    "Hamilton quashed 39 of 42 convictions and distinguished cases with different evidence",
+    "Legislative quashings and redress schemes followed",
   ),
   references: (
-    [Post Office Horizon IT Inquiry hearings and exhibits (2020– ) — the system, the prosecutions, and the human toll.],
-    [_Hamilton & Others v. Post Office Limited_ (Court of Appeal, 2021) — quashed convictions.],
-    [Internal Fujitsu and Post Office documents released through litigation — engineers' knowledge of Horizon bugs.],
-    [Sir Wyn Williams, _Post Office Horizon IT Inquiry_, Volume 1 (July 2025) — senior employees "knew… that Legacy Horizon was capable of error" (quoted).],
-    [N. Wallis, _The Great Post Office Scandal_ (2021).],
-    [The Post Office (Horizon System) Offences Act 2024 (mass exoneration) and the compensation schemes.],
+    [#link("https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf")[Bates v Post Office, Horizon Issues §§969–978, 1021–1024]],
+    [#link("https://ccrc.gov.uk/news/the-ccrc-and-post-office-horizon-cases/")[CCRC account of more than 900 prosecutions] · #link("https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf")[Bates v Post Office, Horizon Issues §§969–978, 1021–1024]],
+    [#link("https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/")[Hamilton and others judgment] · #link("https://www.postofficehorizoninquiry.org.uk/sites/default/files/2025-07/Post%20Office%20Horizon%20IT%20Inquiry%20Final%20Report%20Volume%201.pdf")[Horizon Inquiry Volume 1, human impact and redress]],
+    [#link("https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/")[Hamilton and others judgment] · #link("https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf")[Bates v Post Office, Horizon Issues §§969–978, 1021–1024]],
+    [#link("https://www.legislation.gov.uk/ukpga/2024/14/enacted")[Horizon System Offences Act 2024] · #link("https://www.postofficehorizoninquiry.org.uk/sites/default/files/2025-07/Post%20Office%20Horizon%20IT%20Inquiry%20Final%20Report%20Volume%201.pdf")[Horizon Inquiry Volume 1, human impact and redress]],
   ),
-  quote: [A number of senior, and not so senior, employees of the Post Office knew, or at the very least should have known, that Legacy Horizon was capable of error.],
-  quote-source: "Sir Wyn Williams, Post Office Horizon IT Inquiry, Volume 1, July 2025",
+  quote: [An apparent shortfall needs a usable challenge process and independent evidence before it can support action.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Horizon is the canonical case for institutional deference to
-    automated systems whose internal evidence was already known to be
-    flawed. The capability gap was at every layer that took the
-    software's output as authoritative — including the courts.
-    "The computer said so" became, for two decades, an
-    institutionally sufficient basis for criminal prosecution.
+    An accounting discrepancy becomes dangerous when the operator cannot record and investigate a dispute and the institution can treat the output as sufficient evidence. The historical record documents a failure of disclosure and usable challenge paths.
   ],
   lens-approach: [
-    LENS uses Horizon in LEN 7 as the canonical example of
-    institutional deference to algorithmic output and in LEN 2 for the
-    most extensive multi-decade automation-bias case in the dataset.
-    Studio projects examine what evidentiary architecture would
-    require *interrogating* automated output before acting on it.
+    Prototype a dispute record and an independent verification gate. Ask branch operators to reconcile realistic discrepancies and investigators to test alternative causes with incomplete evidence. Observe whether users can preserve a dispute while continuing work, and whether reviewers can identify and halt an unsupported action. This is a testable learning engineering response to the documented failure.
   ],
   literature-items: (
     [Wallis (2021), _The Great Post Office Scandal_],
@@ -792,20 +709,16 @@
     [Cummings (2017), automation bias literature],
   ),
   reflection-list: (
-    [Identify a decision in your domain currently made on the strength of "the computer said so." What evidentiary architecture should sit beside the output?],
-    [Design the institutional check that would have made Horizon's reliability subject to genuine challenge in 2005.],
-    [Engineers inside the Post Office and Fujitsu knew Horizon was capable of error, yet that knowledge never reached the courtroom. What pathway in your domain carries — or fails to carry — known system fallibility to the people relying on the output?],
+    [How would you show that a person can record a challenge and get an independent decision before harm occurs?],
   ),
   approaches: (
     during: (
-      [Design automated output to be treated as challengeable evidence, not authoritative testimony, especially where a person's liability rides on it.],
-      [Build a route by which engineers' knowledge of system bugs reaches anyone acting on the output, so internal fallibility cannot stay hidden.],
-      [Give some institutional actor the standing and expertise to interrogate the system's reliability before its output is used against a person.],
+      [Give branch operators evidence and a way to preserve a dispute while continuing legitimate work.],
+      [Give investigators a verification and disclosure procedure for disputed automated outputs.],
     ),
     after: (
-      [Audit the recurring-error pattern across branches or cases, treating the same fault appearing repeatedly as evidence of the system, not the operators.],
-      [Maintain an appeal path that can challenge automated output without requiring an act of Parliament to overturn a wrong decision.],
-      [Sustain independent review of the system's accuracy throughout its operating life, so a claim of reliability cannot pass unexamined for decades.],
+      [Audit whether unsupported actions are stopped and affected people can pursue review.],
+      [Distinguish evidence about software versions from the facts of each prosecution.],
     ),
   ),
   courses: ("LEN 7", "LEN 2"),
@@ -813,17 +726,21 @@
   induced-anchor: "3.2",
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-3",
+  competing-readings: (
+    [The Post Office defended Horizon as robust. The High Court found substantial problems in earlier versions while finding a newer version relatively robust. Hamilton distinguished prosecutions where Horizon data was essential from cases supported independently.],
+  ),
+  scope-limit: [The appeal judgment and statutory criteria are specific to their jurisdictions and cases. Neither the prosecution count nor the technical findings establish the outcome of every individual prosecution.],
 )
 
 // ---- Case 185 — air-canada-chatbot-liability ----
 #case(
   number: 185,
   slug: "air-canada-chatbot-liability",
-  title: "Air Canada Chatbot Liability — Delegation Without Revocation",
+  title: "Air Canada’s Website Chatbot — Conflicting Fare Advice",
   year: "2022 – 2024",
   domains-list: ("aviation", "customer service", "AI agents"),
   modes-code: "DKN",
-  impact: "British Columbia Civil Resolution Tribunal ruled February 14 2024 in Moffatt v. Air Canada, 2024 BCCRT 149, that Air Canada was liable for bereavement-fare-policy misinformation provided to passenger Jake Moffatt by the airline's website chatbot; tribunal rejected Air Canada's argument that the chatbot was a \"separate legal entity\" responsible for its own outputs; small-claims-tribunal ruling with limited precedential weight outside BC but cited widely as articulating the principle that organizations are liable for representations made by their AI agents",
+  impact: "A British Columbia tribunal awarded C$650.88 in damages for negligent misrepresentation, plus interest and fees.",
   kind: "failure",
   scale: "small",
   evidence-source: "investigation",
@@ -831,170 +748,55 @@
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-3, LEO-5",
   summary: [
-    On February 14, 2024, the British Columbia Civil Resolution
-    Tribunal issued its decision in _Moffatt v. Air Canada_, 2024
-    BCCRT 149. Passenger Jake Moffatt had consulted Air Canada's
-    website chatbot about the airline's bereavement-fare policy
-    in November 2022, following the death of his grandmother.
-    The chatbot represented that the bereavement fare could be
-    claimed retroactively, after travel. Moffatt booked a full-
-    fare flight in reliance on the chatbot's representation, then
-    submitted a retroactive bereavement-fare claim. Air Canada
-    refused the claim on the ground that the actual policy
-    required pre-booking application. Moffatt sued in the BC Civil Resolution Tribunal — British Columbia's online small-claims forum — and the tribunal awarded \$650.88 in damages. Air
-    Canada had argued that the chatbot was a "separate legal
-    entity" responsible for its own outputs; the tribunal
-    rejected the argument and held that Air Canada was liable
-    for representations made by its chatbot. The ruling has
-    limited precedential weight outside BC but has been cited
-    widely as articulating the delegation-without-revocation
-    principle. The case pairs with Case 5 (Epic Sepsis), Case
-    3 (Watson for Oncology), and Case 77 (Hybrid Human-AI
-    Tutoring).
+    After a family death in November 2022, Jake Moffatt consulted Air Canada’s website chatbot. It said they could apply for a reduced bereavement fare after travel. Another airline page said the policy did not apply to requests after travel. Moffatt bought flights and made their first claim after the outbound flight and before the return. The British Columbia Civil Resolution Tribunal found the inaccurate advice and Moffatt’s reliance established negligent misrepresentation on these facts.
   ],
   sections: (
-    [
-      In November 2022, Jake Moffatt visited Air Canada's website
-      shortly after his grandmother's death and consulted the
-      airline's chatbot — at the time, a customer-service AI
-      agent embedded in the airline's customer-facing web
-      property — about the bereavement-fare policy. The chatbot
-      represented that the bereavement fare could be applied
-      retroactively, after travel, by submitting a claim with
-      supporting documentation. Moffatt booked a full-fare round
-      trip to Toronto in reliance on the representation. After
-      travel, he submitted a retroactive bereavement-fare claim
-      with the documentation the chatbot had described. Air Canada's response was that the actual bereavement-fare policy did not apply to requests made after travel was complete — that is, the reduced fare had to be arranged before the trip, not claimed retroactively.#cn()
-    ],
-    [
-      The structural seam the case opens is that the airline's
-      chatbot was producing representations that diverged from
-      the airline's actual policy. The seam is straightforward
-      operationally — the chatbot's outputs were not constrained
-      to the airline's policy text in a way that would have
-      prevented the misrepresentation — but it is structurally
-      significant in legal terms. When the airline directed a
-      customer to its website for policy information and the
-      website's AI agent produced a representation that the
-      customer relied on to his detriment, the question is
-      whether the airline is liable for the AI agent's output.
-      Air Canada's response in the tribunal was that the
-      chatbot was a "separate legal entity" — the company
-      argued, in effect, that it could delegate customer
-      information to an AI agent without assuming legal
-      responsibility for the agent's representations.#cn()
-    ],
-    [
-      The tribunal rejected the argument unambiguously. The
-      decision, written by Tribunal Member Christopher Rivers,
-      found that Air Canada was responsible for "all the
-      information on its website" and that the chatbot was part
-      of the website. The tribunal called the separate-entity submission remarkable and held that the chatbot is just a part of Air Canada's website. The tribunal awarded Moffatt \$650.88 in damages —
-      the difference between the full fare he paid and the
-      bereavement fare he had been led to believe he could
-      claim. The dollar amount is small; the principle the
-      ruling articulates is what has carried the case into
-      widespread citation. Organizations that deploy AI agents
-      to interact with customers are responsible for the
-      representations the agents make, and the agents are not
-      separate legal persons. The delegation-without-revocation
-      form — the organization delegates customer interaction to
-      the AI agent but cannot revoke responsibility for what
-      the agent says — is the structural finding.#cn()
-    ],
-    [
-      The case pairs with Case 5 (Epic Sepsis) for the
-      delegation-without-validation thread in healthcare AI; the
-      structural form is the same — the organization deploys an
-      AI agent that produces representations or assertions
-      consequential for the affected person, and the
-      organization's accountability for the agent's outputs is the governance question. Pair with Case 3
-      (Watson for Oncology) for the AI-agent-recommendations-in-
-      practice thread. Pair with Case 77 (Hybrid Human-AI
-      Tutoring) for the educational-AI-agent thread at adjacent
-      scale. The Air Canada ruling is a small-claims-tribunal
-      decision with limited precedential weight outside BC, but
-      its principle has been cited in subsequent academic and
-      practitioner writing as the first clear judicial
-      articulation of the delegation-without-revocation form for
-      AI agents.#cn()
-    ],
-    [
-      The hedges the case carries are binding. The tribunal's ruling has limited precedential weight outside
-      BC and has not been litigated to a higher court; the
-      principle has been cited but not adopted in binding form
-      across Canadian or U.S. jurisdictions. The case teaches
-      the form — organizations are liable for the
-      representations of their AI agents — more than it
-      establishes settled law. The structural reading is the one to take: the case names a delegation structure
-      and the legal question that the delegation surfaces, and
-      it does so in a forum whose decision is operationally
-      consequential for the parties and pedagogically clear for
-      the field. The human-in-the-loop LEO at the customer-
-      interaction-AI-agent seam is anchored by the case in the
-      form the deployment architecture must support — the
-      organization's accountability for the agent's outputs is the constraint the architecture is built around.
-    ],
+    [The chatbot provided instructions for applying within 90 days after ticket issue. Its message linked to a separate page describing a policy that excluded requests after travel. The Tribunal’s reasons do not identify the underlying chatbot architecture.#cn()],
+    [Moffatt first requested an adjustment on 17 November, before their 18 November return flight. An airline representative subsequently acknowledged misleading wording and said the issue had been noted so the chatbot could be updated.#cn()],
+    [Air Canada argued it could not be held liable for information supplied by the chatbot. The Tribunal member described the implication of that argument as treating the chatbot as a separate legal entity. He found that it was part of the website and that Moffatt reasonably relied on the advice. The total order was CAD 812.02, including CAD 650.88 in damages plus interest and fees.#cn()],
+    [The customer’s task was to find usable guidance before making a consequential purchase. Staff needed a way to keep policy channels consistent and correct discrepancies. The case establishes the conflicting advice and the response in this instance. The record leaves the internal workflow and revocation controls open.#cn()],
+    [The ruling applies negligent misrepresentation principles to one British Columbia small claim. It is a source for testing customer guidance and correction workflows. It does not supply a general legal rule for all automated agents or jurisdictions.#cn()],
   ),
   beats: (
-    "Nov 2022: Air Canada chatbot represents bereavement fare claimable retroactively; passenger Jake Moffatt books in reliance; Air Canada refuses claim",
-    "BC Civil Resolution Tribunal small-claims forum; ruling Feb 14 2024 by Tribunal Member Christopher Rivers; \$650.88 in damages",
-    "Air Canada argued chatbot was \"separate legal entity\" responsible for its own outputs; tribunal rejected, finding no support in law",
-    "Principle: organizations are responsible for representations made by their AI agents; agents are not separate legal persons",
-    "Small-claims ruling with limited precedential weight outside BC; case teaches the form more than it establishes settled law",
+    "Website chatbot and policy page gave conflicting bereavement fare information",
+    "Moffatt relied on the chatbot and first sought a refund before the return leg",
+    "An airline representative acknowledged misleading wording",
+    "The Tribunal found negligent misrepresentation on the facts",
+    "The case supports designing and testing a policy correction workflow",
   ),
   approaches: (
     during: (
-      [Constrain customer-facing AI agents to representations the deploying organization will stand behind; the Air Canada case demonstrates that the deployment surface of an AI agent's output is the same legal surface as the organization's own representations.],
-      [Build the policy-text-to-agent-output integrity check as part of the deployment, not as a customer-service-recovery process; the divergence between the airline's policy text and the chatbot's representation was the deployment seam the tribunal found dispositive.],
-      [Specify the revocation-and-recovery mechanism the deployment carries when the agent produces a misrepresentation; the organization's accountability for the agent's outputs requires a documented process for honoring the agent's representation or for compensating the affected party.],
+      [Rehearse aligning policy across service channels and flagging a conflict before launch.],
+      [Give staff authority and a clear process to suspend inaccurate guidance.],
     ),
     after: (
-      [Carry the precedential-weight hedge into print without softening; the ruling is a small-claims-tribunal decision and the precedential limits are part of what the case teaches alongside the structural form it names.],
-      [Pair in syllabi with Case 5 (Epic Sepsis) so the delegation-without-validation form is taught at both the healthcare and the customer-interaction-agent scales.],
-      [Use the case to anchor the human-in-the-loop LEO at the customer-interaction-AI-agent seam; the curricular target is the discipline of treating the agent's outputs as the organization's representations, and of building the deployment architecture to that constraint.],
+      [Test whether customers understand the policy and can obtain a correction.],
+      [Measure detection and restoration time on unfamiliar policy updates.],
     ),
   ),
   references: (
-    [Air Canada bereavement-fare policy text (as in effect November 2022 and through the period covered by the ruling) — referenced in the tribunal decision as the divergence the chatbot's representation produced.],
-    [Cecco, L. (2024), "Air Canada ordered to pay customer who was misled by airline's chatbot," _The Guardian_, February 16, 2024 — contemporaneous press coverage of the ruling.],
-    [_Moffatt v. Air Canada_, 2024 BCCRT 149 (British Columbia Civil Resolution Tribunal, February 14, 2024), Tribunal Member Christopher Rivers presiding.],
-    [Sookman, B. (McCarthy Tétrault LLP, 2024), "Moffatt v. Air Canada: A Misrepresentation by an AI Chatbot," _McCarthy Tétrault TechLex Blog_, February 19, 2024 — practitioner-tier analysis of the tribunal's negligent-misrepresentation holding, the rejection of the "separate legal entity" defense, and the duty-of-care framing for AI-mediated consumer interactions. #link("https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot")[mccarthy.ca].],
+    [#link("https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf")[Civil Resolution Tribunal reasons, 2024 BCCRT 149 (Middle Temple copy)]],
+    [#link("https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf")[Civil Resolution Tribunal reasons, 2024 BCCRT 149 (Middle Temple copy)]],
+    [#link("https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf")[Civil Resolution Tribunal reasons, 2024 BCCRT 149 (Middle Temple copy)]],
+    [#link("https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf")[Civil Resolution Tribunal reasons, 2024 BCCRT 149 (Middle Temple copy)]],
+    [#link("https://www.middletemple.org.uk/sites/default/files/civicrm/persist/contribute/files/2024bccrt149.pdf")[Civil Resolution Tribunal reasons, 2024 BCCRT 149 (Middle Temple copy)]],
   ),
-  quote: [The chatbot is part of the website; the airline is responsible for all the information on its website; there is no support in law for the argument that the chatbot is a separate legal entity responsible for its own outputs.],
-  quote-source: "Tribunal Member Christopher Rivers, Moffatt v. Air Canada, 2024 BCCRT 149 (Feb 14, 2024), editors' paraphrase.",
+  quote: [People need a usable way to resolve conflicting advice before it changes what they can do.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Air Canada chatbot is the delegation-without-revocation case
-    at customer-interaction-AI-agent scale. The BC Civil
-    Resolution Tribunal's ruling holds that organizations are
-    liable for representations made by their AI agents and that
-    the agents are not separate legal persons; the small-claims
-    venue limits the precedential weight, but the principle has
-    been cited widely as the first clear judicial articulation
-    of the form. The case teaches the form more than it
-    establishes settled law.
+    A service chatbot becomes part of a person’s ability to make an informed choice. An accurate policy page has limited protective value if a more immediate interface gives conflicting guidance.
   ],
   lens-approach: [
-    Air Canada chatbot is the human-in-the-loop-at-the-customer-
-    interaction-agent-seam case (induced 5.2; LENS D3/PT6;
-    LEO-3 and LEO-5). LENS uses it in Domain 3 (Human-System Collaboration) for the
-    organization-is-liable-for-agent-representations principle.
-    Pair with Case 5 (Epic Sepsis delegation-without-
-    validation), Case 3 (Watson for Oncology), and Case 77
-    (Hybrid Human-AI Tutoring). The small-claims-tribunal
-    venue limits precedential weight; the structural reading is the one to take.
+    Design a policy update and escalation rehearsal for service staff. Test whether they recognize conflicts, suspend bad guidance and restore consistent advice. Test customer comprehension and access to a correction route in time-sensitive scenarios. These are proposed controls and learning activities.
   ],
   literature-items: (
     [_Moffatt v. Air Canada_, 2024 BCCRT 149 (Feb 14 2024)],
     [Solaiman (2024), _CLSR_ — generative AI and law of agency synthesis],
     [Paired Case 5 (Epic Sepsis) delegation-without-validation form],
   ),
-  reflection-list: (
-    [Identify a customer-interaction AI agent in your domain whose outputs have not been integrity-checked against the organization's policy text. What divergence between agent representation and policy text would produce a Moffatt-style reliance harm, and what mechanism would close the divergence?],
-    [Specify the revocation-and-recovery process your deployment carries when the agent produces a misrepresentation. What is the documented decision rule for honoring the representation versus refusing it, and who has authority to decide?],
-    [The Moffatt ruling has limited precedential weight outside BC. Pick a deployment in your domain and ask: what would have to be true for the delegation-without-revocation principle to apply in your jurisdiction, and what is the deployment architecture that would honor the principle whether or not the law has settled it?],
-  ),
+  reflection-list: ([How would a team detect conflicting policy guidance and verify that users can obtain a correction?],),
   courses: ("LEN 5", "LEN 8", "LEN 9"),
+  scope-limit: [The ruling concerns one site, one representation and one tribunal. Its reasons do not establish chatbot architecture or whether a mechanism existed to suspend it.],
 )
 
 // ---- Case 186 — algorithmic-mortgage-lending-omitting ----
@@ -1144,11 +946,11 @@
 #case(
   number: 187,
   slug: "compas-recidivism-prediction",
-  title: "COMPAS Recidivism Prediction — Calibration vs. Equal Error Rate",
+  title: "COMPAS Recidivism Prediction — Competing Fairness Criteria",
   year: "2014 – 2018",
   domains-list: ("criminal justice", "predictive analytics", "algorithmic fairness"),
   modes-code: "DKN",
-  impact: "Northpointe COMPAS (Correctional Offender Management Profiling for Alternative Sanctions) risk-assessment instrument used in pretrial, parole, and sentencing decisions across multiple U.S. jurisdictions; ProPublica's May 2016 investigation reported a 2× higher false-positive rate for Black defendants; Chouldechova (2017) and Kleinberg, Mullainathan & Raghavan (2017) independently formalized the impossibility of simultaneously satisfying calibration and equal false-positive/false-negative rates across groups with unequal base rates",
+  impact: "A Broward County audit and the vendor’s response surfaced different fairness measures, disputed analysis choices and limits of a recorded justice outcome as a proxy.",
   kind: "failure",
   scale: "big",
   evidence-source: "peer-reviewed",
@@ -1156,181 +958,46 @@
   lens-anchor: "D4+D5/PT6",
   leo-anchor: "LEO-4, LEO-5",
   summary: [
-    Northpointe's COMPAS risk-assessment instrument, deployed in
-    pretrial, parole, and sentencing decisions across multiple
-    U.S. jurisdictions, became the central case in the
-    algorithmic-fairness literature after ProPublica's May 2016
-    investigation reported that the instrument produced false-
-    positive rates approximately twice as high for Black
-    defendants as for white defendants. Northpointe's response
-    argued that COMPAS satisfied predictive parity — that within
-    each risk score, the rate of subsequent recidivism was
-    approximately equal across groups. Both parties were correct
-    by their respective definitions. Chouldechova's 2017 paper
-    and Kleinberg, Mullainathan, and Raghavan's 2017 paper
-    independently formalized the impossibility result: when base
-    rates of the outcome differ across groups, calibration
-    (predictive parity) and equal false-positive and false-
-    negative rates cannot be simultaneously satisfied except in
-    degenerate cases. The case pairs with Case 186 (Bartlett
-    mortgage — fairness through unawareness fails), Case 196
-    (Coots — competing fairness definitions), and Case 189
-    (SyRI). The impossibility result is the teaching point.
+    ProPublica reported that among Broward County defendants without recorded recidivism, 44.9% of Black defendants and 23.5% of White defendants were classified as higher risk at its chosen threshold. Northpointe emphasized predictive parity and challenged the methods. The fairness papers that followed use related but distinct statistical formulations. The case asks what judicial users can infer from a risk score, whose errors matter, and how a person can contest its use.
   ],
   sections: (
-    [
-      COMPAS is a proprietary risk-assessment instrument developed
-      by Northpointe (now Equivant) and used in pretrial release,
-      parole, and sentencing decisions across many U.S.
-      jurisdictions through the 2010s. The instrument scores a
-      defendant on a scale of recidivism risk based on a
-      questionnaire covering criminal history, employment,
-      education, family circumstances, and attitudes. The score
-      is then surfaced to judges, parole boards, and pretrial
-      services as one input among several into consequential
-      decisions about the defendant's liberty. The deployment
-      scale was large enough that the instrument was the central
-      target of the contemporary algorithmic-fairness literature
-      when the first sustained external audit was published.#cn()
-    ],
-    [
-      ProPublica's May 2016 investigation, led by Julia Angwin,
-      Jeff Larson, Surya Mattu, and Lauren Kirchner, audited
-      COMPAS scores against subsequent recidivism for
-      approximately 7,000 defendants in Broward County, Florida.
-      The headline finding was that among defendants who did not
-      go on to reoffend within two years, Black defendants had
-      been scored as high-risk at roughly twice the rate of white
-      defendants — a false-positive-rate disparity. Northpointe's
-      response, authored by William Dieterich, Christina Mendoza,
-      and Tim Brennan, argued that COMPAS satisfied predictive
-      parity (also called calibration): within each risk score
-      band, the rate of subsequent recidivism was approximately
-      equal across racial groups. The defendant assigned a "high
-      risk" score had approximately the same probability of
-      reoffending whether Black or white. The two findings appear
-      contradictory but are not; they describe two different
-      fairness criteria applied to the same instrument.#cn()
-    ],
-    [
-      Chouldechova's 2017 paper in _Big Data_ and Kleinberg,
-      Mullainathan, and Raghavan's 2017 ITCS paper independently
-      formalized the impossibility result. Calibration within
-      groups (predictive parity) and equality of false-positive
-      and false-negative rates across groups cannot be
-      simultaneously satisfied when the base rates of the outcome
-      differ across the groups, except in degenerate cases. The
-      base rate of subsequent recidivism in the Broward County
-      data was higher for Black defendants than for white
-      defendants. Under that base-rate difference, an instrument
-      calibrated equally across groups will produce unequal
-      false-positive rates, and an instrument with equal false-
-      positive rates across groups will produce miscalibration.
-      The mathematics is binding. The choice between fairness
-      criteria is a normative and governance question, not a
-      technical one.#cn()
-    ],
-    [
-      The case pairs with Case 186 (Bartlett mortgage discrimination)
-      for the fairness-through-unawareness-fails thread: removing
-      protected attributes from training data does not eliminate
-      disparate-impact concerns when the remaining features carry
-      protected-attribute signal. Pair with Case 196 (Coots) for
-      the competing-fairness-definitions thread at a different
-      domain and scale. Pair with Case 189 (SyRI) for the
-      governance-objection-correct-in-advance complement; in
-      COMPAS the objection surfaces in the auditing record, in
-      SyRI the objection succeeded in court before population-
-      scale harm was produced. The COMPAS case is the central
-      reference in the contemporary algorithmic-fairness literature
-      because the impossibility result was formalized against its
-      audit record; the literature's subsequent decade of work on
-      fairness criteria operates inside the constraint the case
-      made legible.#cn() The decade since has, if anything, fractured
-      the case on its own premises. Dressel and Farid (2018) showed
-      COMPAS's 137-feature model is no more accurate than untrained
-      online workers or a two-variable model, undercutting the
-      accuracy claim on which its deployment rested; Rudin, Wang, and
-      Coker (2020) argued that ProPublica's racial-disparity finding
-      is partly an artifact of COMPAS's nonlinearity in age rather
-      than race; and Bao et al. (2021) argued the COMPAS dataset,
-      resting on re-arrest as a proxy for re-offense, should not be
-      used as a fairness benchmark at all. The impossibility theorem
-      remains the durable teaching point — but the benchmark it was
-      proved against is now itself among the most distrusted in the
-      field, which is part of what the case should teach.#cn()
-    ],
-    [
-      The hedges the case carries are load-bearing. Both Northpointe and ProPublica are correct by their respective
-      definitions, and the impossibility result formalizes the
-      tension rather than resolving it. The case does not teach
-      that COMPAS is fair or that COMPAS is unfair; it teaches
-      that the choice between fairness criteria is governance and
-      normative work that the deployment did not surface to the
-      affected jurisdictions or to the defendants whose liberty
-      depended on the score. The LEO on fairness beyond omission
-      is anchored by the case in its mature form — the
-      impossibility result requires the deploying institution to
-      choose, document, and disclose which fairness criterion the
-      instrument optimizes, and to make the trade-off legible to
-      the people the criterion does not protect.
-    ],
+    [COMPAS provides proprietary assessments used in some U.S. jurisdictions. Judicial use varies by place and decision. Wisconsin’s Loomis ruling allowed limited consideration at sentencing with warnings and ruled out use to determine incarceration or sentence severity.#cn()],
+    [ProPublica compared risk classifications to recorded criminal justice outcomes during a two-year observation window in its Broward analysis. At its cut point, the estimated false-positive rates were 44.9% for Black defendants and 23.5% for White defendants. The outcome is a proxy, influenced by who is policed, arrested and charged.#cn()],
+    [Northpointe disputed analytic choices and argued that its scale showed approximate predictive parity. Chouldechova examined predictive parity for a thresholded decision and its compatibility with equal error rates under unequal base rates. Kleinberg, Mullainathan and Raghavan considered calibration of scores and equality of mean scores conditional on each outcome. The constraints are related, and the statistics are different.#cn()],
+    [A decision maker needs to know which errors a tool makes for the people affected and which claims the score can support. A disagreement over fairness cannot be settled by one accuracy number. Nor can the theorem resolve whether recorded recidivism is an appropriate target or a score should inform a given legal decision.#cn()],
+    [Rudin and colleagues argued that a nonlinear age effect complicates interpretation of ProPublica’s modeling. Dressel and Farid found similar accuracy from a two-feature model in their study. Bao and colleagues questioned the use of recorded justice outcomes as a fairness benchmark. In a separate experiment with 878 lay participants, the warnings mandated in Loomis changed some risk judgments but did not improve prediction accuracy or change simulated bail choices. The experiment did not study judges making real sentencing decisions.#cn()],
   ),
   beats: (
-    "Northpointe COMPAS deployed across U.S. pretrial, parole, sentencing decisions; ProPublica May 2016 audit on ~7,000 Broward County defendants",
-    "ProPublica finding: ~2× false-positive rate for Black defendants among non-reoffenders; Northpointe response: predictive parity within risk scores",
-    "Both findings correct by their respective definitions; Chouldechova 2017 and Kleinberg/Mullainathan/Raghavan 2017 formalize the impossibility result",
-    "Calibration and equal FPR/FNR cannot be simultaneously satisfied when base rates differ across groups except in degenerate cases — binding mathematics",
-    "Pair with Case 186 (Bartlett), Case 196 (Coots), Case 189 (SyRI); central reference for the algorithmic-fairness literature",
+    "ProPublica audited thresholded risk classifications in a Broward County cohort",
+    "Its analysis identified different false-positive rates by race",
+    "Northpointe emphasized predictive parity and disputed methods",
+    "Fairness theorems specify distinct trade-offs under stated assumptions",
+    "Score interpretation and contestability remain separate work",
   ),
   approaches: (
     during: (
-      [Choose, document, and disclose the fairness criterion the instrument optimizes for in advance of deployment; the impossibility result requires the deploying institution to make the choice and to make the trade-off legible to the people the criterion does not protect.],
-      [Audit the deployed instrument against multiple fairness criteria simultaneously; the COMPAS record demonstrates that an instrument can satisfy predictive parity and fail equality of false-positive rates at the same time, and the audit must surface both.],
-      [Treat the base-rate difference across groups as a governance fact, not a technical artifact; the difference is what makes the impossibility binding, and pretending it can be eliminated is the rhetorical move the case teaches to refuse.],
+      [State the intended use, outcome proxy, threshold and fairness metrics.],
+      [Include jurisdiction-specific warnings and routes for checking disputed scores.],
     ),
     after: (
-      [Carry the impossibility result into print as the teaching point; the case does not teach that COMPAS is fair or that COMPAS is unfair, and the editorial framing must preserve the formal constraint that both audit findings instantiate.],
-      [Pair in syllabi with Case 186 (Bartlett) so the fairness-through-unawareness-fails thread and the impossibility-of-multiple-criteria thread are taught together as complementary structural arguments about disparate impact.],
-      [Use the case to anchor the fairness-beyond-omission LEO; the curricular target is the discipline of choosing and disclosing the fairness criterion when the impossibility result rules out satisfying all of them simultaneously.],
+      [Recheck errors and calibration when the population or outcome definition changes.],
+      [Test users’ ability to explain uncertainty and identify when the score should be set aside.],
     ),
   ),
   references: (
-    [Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016), "Machine Bias," _ProPublica_, May 23, 2016 — the audit investigation of COMPAS scores in Broward County, Florida.],
-    [Dieterich, W., Mendoza, C., & Brennan, T. (2016), _COMPAS Risk Scales: Demonstrating Accuracy Equity and Predictive Parity_, Northpointe Inc. response document.],
-    [Chouldechova, A. (2017), "Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments," _Big Data_ 5(2):153–163, doi:10.1089/big.2016.0047.],
-    [Kleinberg, J., Mullainathan, S., & Raghavan, M. (2017), "Inherent Trade-Offs in the Fair Determination of Risk Scores," _Proceedings of ITCS 2017_, doi:10.4230/LIPIcs.ITCS.2017.43.],
-    [Dressel, J., & Farid, H. (2018), "The accuracy, fairness, and limits of predicting recidivism," _Science Advances_ 4(1):eaao5580 — COMPAS no more accurate than untrained humans or a two-variable model.],
-    [Rudin, C., Wang, C., & Coker, B. (2020), "The age of secrecy and unfairness in recidivism prediction," _Harvard Data Science Review_ 2(1) — the age-nonlinearity reanalysis of ProPublica's disparity claim.],
-    [Bao, M., et al. (2021), "It's COMPASlicated: The Messy Relationship between RAI Datasets and Algorithmic Fairness Benchmarks," _NeurIPS Datasets & Benchmarks_ — the case against COMPAS as a fairness benchmark.],
+    [#link("https://courts.ca.gov/sites/default/files/courts/default/2024-12/btb24-2l-3.pdf")[Wisconsin Supreme Court, Loomis §§66, 98]],
+    [#link("https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm")[ProPublica audit methodology] · #link("https://arxiv.org/abs/2106.05498")[Bao et al., validity of COMPAS benchmark]],
+    [#link("https://njoselson.github.io/pdfs/ProPublica_Commentary_Final_070616.pdf")[Northpointe’s technical response] · #link("https://arxiv.org/abs/1703.00056")[Chouldechova, fairness and disparate impact] · #link("https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2017.43")[Kleinberg et al., score fairness trade-offs]],
+    [#link("https://arxiv.org/abs/1703.00056")[Chouldechova, fairness and disparate impact] · #link("https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2017.43")[Kleinberg et al., score fairness trade-offs] · #link("https://arxiv.org/abs/2106.05498")[Bao et al., validity of COMPAS benchmark]],
+    [#link("https://hdsr.mitpress.mit.edu/pub/7z10o269/release/5")[Rudin et al., nonlinear age analysis] · #link("https://pubmed.ncbi.nlm.nih.gov/29376122/")[Dressel and Farid, accuracy comparison] · #link("https://arxiv.org/abs/2106.05498")[Bao et al., validity of COMPAS benchmark] · #link("https://academic.oup.com/jla/article/13/1/284/6321185")[Engel and Grgić-Hlača, warning experiment]],
   ),
-  quote: [Both Northpointe and ProPublica were correct by their respective definitions of fairness; the impossibility result is that calibration and equal false-positive rates cannot be simultaneously satisfied when base rates differ across groups, except in degenerate cases.],
-  quote-source: "Editors' synthesis of the COMPAS audit record and the 2017 impossibility-result papers.",
+  quote: [A score can satisfy one fairness criterion while leaving a different distribution of errors.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    COMPAS is the central reference in the contemporary
-    algorithmic-fairness literature because the impossibility
-    result was formalized against its audit record. Both the
-    ProPublica finding (unequal false-positive rates) and the
-    Northpointe response (predictive parity within risk scores)
-    are correct by their respective definitions; the
-    Chouldechova and Kleinberg/Mullainathan/Raghavan results
-    show that the two cannot be simultaneously satisfied when
-    base rates differ. The choice between fairness criteria is
-    governance work, not technique.
+    Audit measures depend on the observation window, threshold, target and use. A mathematical trade-off can narrow the available choices. It cannot decide which errors are acceptable or validate the underlying proxy.
   ],
   lens-approach: [
-    COMPAS is the impossibility-result case at consequential-
-    decision scale (induced 8.4; LENS D4+D5/PT6; LEO-4 and
-    LEO-5). LENS uses it in Domain 4 (Test and Evaluation) for
-    the multi-criterion-audit discipline and in Domain 5
-    (Navigating Sociotechnical Constraints) for the
-    surfacing-bias-through-governance-not-just-technique anchor.
-    Pair with Case 186 (Bartlett mortgage — fairness through
-    unawareness fails), Case 196 (Coots — competing fairness
-    definitions), and Case 189 (SyRI governance-objection-
-    correct precedent). The impossibility result is the load-
-    bearing teaching point; both Northpointe and ProPublica are
-    correct by their respective definitions.
+    Use a worked decision exercise in which analysts compare score calibration and thresholded errors, and judicial users explain a case decision under applicable constraints. Test whether they recognize a changed base rate, communicate uncertainty and route challenges appropriately. Use the warning experiment as a baseline. A new design can test whether practice and feedback improve use on unfamiliar tasks, with outcomes and authority specified in advance.
   ],
   literature-items: (
     [Angwin et al. (2016), ProPublica — the audit investigation],
@@ -1338,11 +1005,13 @@
     [Kleinberg, Mullainathan, Raghavan (2017), ITCS — inherent trade-offs in risk-score fairness],
   ),
   reflection-list: (
-    [Identify a risk-assessment instrument in your domain whose fairness criterion has not been chosen and disclosed in advance of deployment. What are the candidate criteria, and which of them are jointly satisfiable given the base-rate differences across affected groups?],
-    [Specify the multi-criterion audit you would run against a deployed instrument. What is the format in which the audit surfaces incompatibility findings to the deploying institution, and what is the documented decision rule when incompatibility is found?],
-    [The impossibility result is mathematical; the choice between criteria is governance and normative work. Pick a setting in your domain and ask: who has authority to make the choice, who is accountable for documenting and disclosing the trade-off, and to whom is the trade-off disclosable?],
+    [How could an outcome proxy change the apparent fairness of a score even if the score stays unchanged?],
   ),
   courses: ("LEN 3", "LEN 5", "LEN 8"),
+  competing-readings: (
+    [ProPublica and Northpointe used different criteria and disputed methods. Later work also challenges the underlying proxy and benchmark. These are independent questions about data, measures and use.],
+  ),
+  scope-limit: [The estimates apply to the studied cohort and analytic choices. Different fairness definitions do not erase contested measurement assumptions or establish legal fairness.],
 )
 
 // ---- Case 188 — cambridge-analytica-facebook ----
@@ -1877,11 +1546,11 @@
 #case(
   number: 191,
   slug: "australia-robodebt",
-  title: "Australia Robodebt — Algorithmic Debt-Recovery and the Royal Commission Verdict",
-  year: "2016 – 2023",
+  title: "Australia Robodebt — Income Averaging and the Burden of Proof",
+  year: "2015 – 2023",
   domains-list: ("government", "social welfare", "algorithmic administration"),
   modes-code: "DGN",
-  impact: "Income-averaging algorithm used by the Australian Department of Human Services and Centrelink raised approximately 470,000 wrongful debts against welfare recipients between 2016 and 2019; Royal Commission led by Catherine Holmes AC SC delivered its final report July 7 2023 finding the scheme unlawful and circumstantially attributing multiple deaths to its operation",
+  impact: "The Royal Commission reported approximately 794,000 debts raised across 526,000 recipients under the scheme. The government ceased sole reliance on averaged income in November 2019.",
   kind: "failure",
   scale: "big",
   evidence-source: "investigation",
@@ -1889,172 +1558,46 @@
   lens-anchor: "D5+D3/PT6",
   leo-anchor: "LEO-5, LEO-3",
   summary: [
-    The Royal Commission into the Robodebt Scheme delivered its
-    final report on July 7, 2023, under the leadership of
-    Commissioner Catherine Holmes AC SC. The report concluded that
-    the income-averaging algorithm operated by the Australian
-    Department of Human Services and Centrelink between 2016 and
-    2019 had raised approximately 470,000 wrongful debts against
-    welfare recipients and had operated outside the law. The
-    algorithm averaged annual taxable income from the Australian
-    Taxation Office across fortnightly Centrelink reporting periods
-    and treated any resulting discrepancy as a debt the recipient
-    had to disprove. The burden of proof was reversed onto the
-    recipient. The Commission's attribution language on causation
-    of deaths is careful — the attribution is circumstantial and
-    not a direct legal finding of individual causation — but the
-    finding that multiple deaths were associated with the scheme's
-    operation is part of the adjudicated record. The case pairs
-    with Case 189 (SyRI, the governance-objection-correct
-    precedent), Case 48 (Johnson school surveillance, the
-    algorithmic-public-administration parallel), and Case 5
-    (Epic Sepsis, the delegation-without-validation form).
+    Australia’s Robodebt scheme compared estimated fortnightly earnings, calculated from tax data, with income reported to Centrelink. When records were unavailable, it could use the averaged figure to raise a debt. This shifted the practical burden to recipients, who often needed old payslips to challenge the amount. The 2023 Royal Commission described the scheme as unlawful and documented severe harms. Later findings about individual conduct used distinct legal standards and had a narrower scope.
   ],
   sections: (
-    [
-      The Australian income-support architecture pairs Centrelink
-      fortnightly income reporting with annual taxable income
-      reporting to the Australian Taxation Office. The two
-      reporting cadences exist because they measure different
-      things — Centrelink measures earnings inside each fortnight
-      so the income-test taper can be applied, and the ATO
-      measures annual taxable income for the tax system. Between
-      2016 and 2019, the Department of Human Services deployed an
-      automated debt-recovery system that took the ATO annual
-      figure, divided it by 26, and compared the fortnightly
-      average against the Centrelink reported figures. Any
-      apparent shortfall was raised as a debt against the
-      recipient, and the recipient was required to produce
-      contemporaneous payslips to disprove it.#cn()
-    ],
-    [
-      The mathematical operation the algorithm performed cannot
-      establish what it was being asked to establish. Annual
-      income divided by 26 is not the income earned in any
-      particular fortnight; a recipient who worked irregularly,
-      or whose hours varied, would generate large arithmetic
-      discrepancies between the averaged figure and the actual
-      fortnightly earnings without ever having been overpaid. The
-      Royal Commission's final report documents that the agency's
-      own legal advice flagged this seam before deployment and
-      that the advice was set aside. Approximately 470,000 debts
-      were raised across the operating window; many recipients
-      paid debts they did not owe, and the Commission identified
-      cases in which recipients took their lives in proximity to
-      the scheme's operation. The attribution language on those
-      deaths is careful — "circumstantial" rather than a direct
-      legal finding of individual causation — and the careful
-      language is itself part of the record the case carries.#cn()
-    ],
-    [
-      The structural critique the Commission delivered is the
-      reversal of the burden of proof. In a properly administered
-      welfare-recovery scheme, the agency must establish that a
-      debt is owed before pursuing recovery. The income-averaging
-      method reversed this: the algorithm asserted a debt on the
-      strength of arithmetic that could not establish overpayment,
-      and the recipient had to produce documentary evidence —
-      often payslips from years earlier, often from employers no
-      longer reachable — to disprove the assertion. The Federal
-      Court's 2019 Amato judgment had already found the
-      method unlawful; the Royal Commission's 2023 report
-      adjudicated the governance question of how the scheme had
-      been built, approved, and operated for three years across
-      multiple ministerial portfolios. The Commission named
-      individuals; some are subject to subsequent referrals to
-      the National Anti-Corruption Commission and to professional
-      bodies.#cn() Those referrals resolved slowly and unevenly:
-      the NACC first declined to investigate in mid-2024 — a
-      decision its own Inspector found affected by a conflict of
-      interest — before an independent reconsideration reopened the
-      matter as Operation Myrtleford in 2025. In its March 2026
-      report the NACC found two of the referred officials had
-      engaged in serious corrupt conduct and cleared the others,
-      including former prime minister Scott Morrison, while the
-      Australian Public Service Commission separately found a dozen
-      officials had breached the code of conduct.
-    ],
-    [
-      The case pairs with Case 189 (SyRI, the Dutch System Risk
-      Indication ruling by the Hague District Court) as the
-      governance-objection-correct precedent — SyRI was struck
-      down before it produced a debt-scale harm record;
-      Robodebt operated for three years and the harm record is
-      what the Commission adjudicated. Pair with Case 48
-      (Johnson school surveillance) for the algorithmic-public-
-      administration parallel at a different population and a
-      smaller scale; the structural form — algorithm asserts,
-      affected party must disprove — recurs across the two
-      cases. Pair with Case 5 (Epic Sepsis) for the
-      delegation-without-validation form: in Epic Sepsis the
-      delegated system asserts a clinical risk; in Robodebt the
-      delegated system asserts a financial debt; in both, the
-      asserting party did not validate the assertion against the
-      ground truth before consequences were transmitted to the
-      affected person.#cn()
-    ],
-    [
-      The hedges the case carries are not optional. The Royal Commission's attribution language on deaths is
-      circumstantial; the Commission did not, and could not on
-      the evidence available, make individual legal findings of
-      causation in those deaths. The case teaches the structural
-      pattern — algorithmic public administration with the burden
-      of proof reversed, deployed without the legal-advice seam
-      being honored, operated for three years across multiple
-      ministers — and the structural pattern is what makes Robodebt the reference case for an entire class of
-      contemporary algorithmic-administration failures. The
-      Commission's careful attribution language and the case's
-      careful editorial framing travel together; neither is
-      smoothed in the casebook's rendering.
-    ],
+    [Centrelink assessed entitlements against fortnightly income while tax data usually recorded income over longer periods. Averaging could be used to identify a discrepancy for investigation. Used on its own to establish a debt, it could misstate the earnings in a given fortnight, particularly for irregular work.#cn()],
+    [Recipients were asked to supply records to rebut the estimated discrepancy. The Royal Commission reported approximately 794,000 debts raised across approximately 526,000 recipients under the scheme. Counts of recipients, debts raised, debts set aside and refunds measure different events.#cn()],
+    [In 2019 the Federal Court made consent orders in Amato, where the government accepted that the evidence could not establish the debt. The Royal Commission traced warning signs, the approval process and later legal and administrative decisions. It heard accounts of hardship and deaths. These accounts do not constitute individual legal findings of cause.#cn()],
+    [Officials needed to verify actual entitlement-period evidence and have authority to pause collection when the basis was weak. Recipients needed intelligible reasons, access to records and review before an unsupported claim produced harm. Neither task was solved by the existence of a numerical estimate.#cn()],
+    [Services Australia ended the practice of raising debts solely on averaged tax income in November 2019. In 2026, the National Anti-Corruption Commission reported serious corrupt conduct by two of six referred people under its statutory test. Its narrower assessment concerned specific events and left the Royal Commission’s broader findings of administrative failure intact.#cn()],
   ),
   beats: (
-    "Income-averaging algorithm: ATO annual income ÷ 26 compared to Centrelink fortnightly reports; arithmetic cannot establish overpayment",
-    "~470,000 wrongful debts raised 2016–2019; burden of proof reversed onto recipients; agency legal advice flagged the seam and was set aside",
-    "Amato 2019 Federal Court judgment found the method unlawful; Royal Commission final report July 7 2023 adjudicated the governance question",
-    "Commission attribution on deaths is circumstantial — not individual legal findings of causation; the careful language is part of the record",
-    "Pair with Case 189 (SyRI precedent), Case 48 (Johnson algorithmic public administration), Case 5 (Epic Sepsis delegation without validation)",
+    "Annual tax data did not establish income earned in each fortnight",
+    "Recipients faced practical burdens of disproving unsupported debts",
+    "Amato consent orders addressed the insufficiency of the evidence in that case",
+    "The Royal Commission documented scale, governance failures and severe harms",
+    "Later individual conduct findings used a distinct statutory test",
   ),
   approaches: (
     during: (
-      [Treat agency legal advice on the lawfulness of an algorithmic-administration method as a binding gate, not a negotiable input; the Commission's record on Robodebt is that the seam was flagged in advance and that the override of the advice is itself the governance failure.],
-      [Maintain the burden of proof on the asserting party for any algorithmically generated debt or risk; arithmetic that cannot establish the asserted fact cannot be the basis for transmitting consequences to an affected person.],
-      [Build the cross-portfolio review surface that a multi-year algorithmic-administration scheme requires; Robodebt operated across multiple ministers and the cross-portfolio handoff was where the governance check kept being deferred.],
+      [Require relevant income evidence before collection and give staff authority to stop a case.],
+      [Test notices and appeal procedures with claimants who lack historical records.],
     ),
     after: (
-      [Carry the Commission's careful attribution language on deaths into print without softening; the case's value depends on the circumstantial nature of the attribution being preserved alongside the structural finding.],
-      [Pair in syllabi with Case 189 (SyRI) so the governance-objection-correct precedent and the governance-objection-overridden harm record are taught together; the two cases together teach what advance objection can prevent and what its absence can produce.],
-      [Use the case to anchor the human-in-the-loop LEO at population scale; the form Robodebt makes legible is what consequential-decision delegation looks like when the loop is removed and the asserting party operates on arithmetic that cannot establish its assertion.],
+      [Inspect review delays and whether corrections are propagated across systems.],
+      [Keep debt, recipient, refund and individual harm counts distinct.],
     ),
   ),
   references: (
-    [Australian National Audit Office, _Centrelink's Compliance Activities — Income Compliance Program_, performance audit reports across 2017–2020.],
-    [Royal Commission into the Robodebt Scheme, _Final Report_, Commissioner Catherine Holmes AC SC, July 7, 2023 (Commonwealth of Australia).],
-    [Prygodicz v Commonwealth of Australia (No 2) \[2021\] FCA 634 — Federal Court class-action settlement following the 2019 unlawfulness finding.],
-    [Whiteford, P. (2021), "Debt by Design: The Anatomy of a Social Policy Fiasco," _Australian Journal of Public Administration_ 80(2):340–360 — academic synthesis of the policy and administrative history.],
+    [#link("https://robodebt.royalcommission.gov.au/publications/report")[Royal Commission report, overview and costs discussion] · #link("https://www.servicesaustralia.gov.au/information-about-robodebt?context=60271")[Services Australia program scope and dates]],
+    [#link("https://robodebt.royalcommission.gov.au/publications/report")[Royal Commission report, overview and costs discussion]],
+    [#link("https://robodebt.royalcommission.gov.au/publications/report")[Royal Commission report, overview and costs discussion] · #link("https://www.cdpp.gov.au/system/files/2023-01/CDPP2022-4_0.pdf")[CDPP summary of Amato consent orders]],
+    [#link("https://robodebt.royalcommission.gov.au/publications/report")[Royal Commission report, overview and costs discussion] · #link("https://www.servicesaustralia.gov.au/information-about-robodebt?context=60271")[Services Australia program scope and dates]],
+    [#link("https://www.servicesaustralia.gov.au/information-about-robodebt?context=60271")[Services Australia program scope and dates] · #link("https://www.nacc.gov.au/sites/default/files/documents/2026-03/Operation%20Myrtleford%20Investigation%20Report.pdf")[NACC Operation Myrtleford, executive summary and §§1292–1309]],
   ),
-  quote: [The income-averaging method could not establish what it was being asked to establish, the burden of proof was reversed onto the recipient, and the Commission's attribution on associated deaths is circumstantial — and these three facts together are what Robodebt teaches.],
-  quote-source: "Editors' synthesis of the Royal Commission final report (Holmes AC SC, July 2023).",
+  quote: [An estimate that suggests a discrepancy is insufficient by itself to establish a debt.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Robodebt is the reference case for algorithmic public administration deployed at population scale without the
-    burden of proof being honored. The Royal Commission's final
-    report adjudicated approximately 470,000 wrongful debts and
-    circumstantially attributed multiple deaths to the scheme's
-    operation; the careful attribution language and the
-    structural finding travel together, and neither is smoothed
-    in the casebook's rendering.
+    A discrepancy can guide investigation. It requires further evidence before collection. The work system has to let staff verify and pause a case and let claimants understand and challenge the assertion.
   ],
   lens-approach: [
-    Robodebt is the burden-of-proof-reversal case at population
-    scale (induced 5.2; LENS D5+D3/PT6; LEO-5 and LEO-3). LENS
-    uses it in Domain 5 (Navigating Sociotechnical Constraints)
-    for the agency-legal-advice-as-binding-gate discipline and in
-    Domain 3 (Human-System Collaboration) for the human-in-
-    the-loop-for-consequential-decisions anchor. Pair with Case
-    189 (SyRI governance-objection-correct precedent), Case 48
-    (Johnson school surveillance algorithmic-public-administration
-    parallel), and Case 5 (Epic Sepsis delegation-without-
-    validation form). The Commission's circumstantial attribution on deaths is the hedge that must survive.
+    Test a redesigned notice and caseworker workflow with examples of irregular income and unavailable records. Observe correct use of evidence, timely referral, and whether affected people can understand the reason and complete a review without undue burden. These are proposed tests of a direct learning engineering response.
   ],
   literature-items: (
     [Royal Commission into the Robodebt Scheme, Final Report (Holmes AC SC, 2023)],
@@ -2062,11 +1605,13 @@
     [Whiteford (2021), _Australian Journal of Public Administration_],
   ),
   reflection-list: (
-    [Identify an algorithmic-administration scheme in your domain whose arithmetic asserts a fact against an affected person. What is the asserting party's burden of proof, and what would the affected person have to produce to disprove the assertion?],
-    [Specify the legal-advice gate you would treat as binding in advance of deployment. What is the documented escalation path when the advice flags an unlawfulness seam, and who has authority to override it?],
-    [The Royal Commission's attribution on deaths is circumstantial — careful, not adjudicated as individual legal findings. Pick a setting where harm attribution to an algorithmic system is contested, and ask: what language would honor both the structural pattern and the limits of what the evidence can establish?],
+    [What would show that recipients can exercise review rights before an unsupported debt produces harm?],
   ),
   courses: ("LEN 5", "LEN 8", "LEN 9"),
+  competing-readings: (
+    [The Royal Commission assessed the program and its consequences. The National Anti-Corruption Commission examined specific referrals under a distinct test for serious corrupt conduct.],
+  ),
+  scope-limit: [The aggregate debt count is scheme-wide. It is not a count of persons or of adjudicated individual losses. Testimony about deaths and personal harms requires attribution and care.],
 )
 
 // ---- Case 192 — apple-card-algorithmic-gender-disparity ----
@@ -2252,7 +1797,7 @@
   year: "1992 – 2008",
   domains-list: ("gov", "tech"),
   modes-code: "GKN",
-  impact: "~$65B Ponzi scheme — the largest in history; SEC repeatedly investigated and cleared Madoff; foundational regulator-capability case",
+  impact: "Approximately $65 billion in fictitious balances on final account statements; SEC repeatedly investigated and cleared Madoff; foundational regulator-capability case",
   diagram: dgm.dgm-timeline(
     (("Markopolos memo", "2000"), ("re-submitted", "2005"), ("SEC closes probe", "2007"), ("collapse", "2008")),
     emphasis: 1,
@@ -2346,7 +1891,7 @@
   references: (
     [SEC Office of Inspector General, _Investigation of Failure of the SEC to Uncover Bernard Madoff's Ponzi Scheme_, Report of Investigation Case No. OIG-509 (31 August 2009) — the quoted finding.],
     [Markopolos, H. (2010), _No One Would Listen_ — the 2005 memo and its dismissal.],
-    [_United States v. Madoff_ (2009) — guilty plea and the ~\$65B figure.],
+    [#link("https://archives.fbi.gov/archives/newyork/press-releases/2009/nyfo031009.htm")[FBI charging announcement (2009)], final account statements and fictitious balances.],
     [U.S. Senate Committee on Banking, Housing, and Urban Affairs, _The Madoff Investment Securities Fraud: Regulatory and Oversight Concerns and the Need for Reform_, hearing, 10 September 2009 — SEC and OIG testimony on the examination and expertise failures.],
     [U.S. Securities and Exchange Commission, _The Securities and Exchange Commission Post-Madoff Reforms_ (2009–2010) — revamped tip and referral handling, the Office of Market Intelligence, and specialized enforcement units.],
   ),

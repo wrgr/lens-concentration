@@ -58,10 +58,9 @@
   holding the engineering, the learning, the measurement, the equity,
   and the operational context in one conversation. *Capability Focus* —
   keeping every artifact, measurement, and iteration accountable to what
-  the system can actually do. *Flywheel Iteration* — the Practice
-  Flywheel (*Identify → Activate → Prototype → Analyze → Transition*)
-  that turns each cohort, case, and pilot into the starting condition of
-  the next.
+  the system can actually do. *Iterative development* — the LENS approach moves from
+  understanding a challenge through evaluation, then returns to understanding.
+  *8. Refine* applies throughout the cycle as evidence changes what the team should do.
 ]
 
 #v(if condensed { 5pt } else { 8pt })

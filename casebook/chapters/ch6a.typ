@@ -517,7 +517,7 @@
   year: "2005",
   domains-list: ("energy", "industrial"),
   modes-code: "NTKG",
-  impact: "15 killed, 180 injured at BP's Texas City refinery; CSB found systemic safety-culture decay",
+  impact: "15 workers killed and about 180 injured. CSB identified failed process safeguards and organizational deficiencies.",
   diagram: dgm.dgm-compare(
     "personal\nsafety",
     "best in class",
@@ -528,132 +528,35 @@
   ),
   kind: "failure",
   summary: [
-    On 23 March 2005 a startup at BP's Texas City refinery overfilled a
-    distillation tower — operators were working from a miscalibrated level
-    transmitter and a redundant high-level alarm that never sounded — and
-    venting hydrocarbon vapor found an
-    ignition source and exploded, killing 15 workers in trailers parked
-    beside the unit and injuring 180. The Chemical Safety Board found
-    accumulated safety-culture decay, deferred maintenance, and a celebrated
-    cost-cutting program. Its central finding reshaped U.S. industrial
-    safety: BP's *personal*-safety metrics were among the best in the
-    industry, while its *process*-safety state — the integrity of the
-    hazardous process itself — had been drifting, unmeasured. Texas City is
-    the canonical evidence that the wrong measurement, reported as a win, is
-    worse than no measurement at all.
+    On 23 March 2005, a startup at BP’s Texas City refinery overfilled a distillation tower. The level transmitter misled operators, a high-level alarm failed to sound, and flammable hydrocarbons discharged through an atmospheric blowdown system. An explosion killed 15 workers and injured about 180. The U.S. Chemical Safety Board traced the event through defective safeguards, inadequate preparation and staffing, normalized startup deviations, and management emphasis on personal injury rates over process hazards.
   ],
   sections: (
-    // -- Background --
-    [
-      BP's Texas City refinery, one of the largest in the U.S., had absorbed
-      years of deferred maintenance and corporate cost-cutting, with
-      instruments and alarms tolerated in a degraded state. On the surface it
-      looked safe: its personal-injury rates were among the best in the
-      industry.#cn() The strong injury numbers actively reassured the
-      organization, because the metric the company trusted most was the one
-      that carried no information about the degrading instruments and alarms
-      on which a safe startup actually depended.
-    ],
-    // -- What Happened --
-    [
-      On 23 March 2005, during a unit startup, operators overfilled a
-      distillation tower far past its safe level, working from a miscalibrated level
-      transmitter that falsely showed the level declining while the tower
-      overfilled, a redundant high-level alarm that never sounded, and an
-      unreadable sight glass. Hydrocarbon vapor vented, drifted across the site, found an
-      ignition source — an idling truck — and exploded. Fifteen workers in
-      temporary trailers parked beside the unit were killed and about 180
-      injured.#cn() Every contributor had been tolerated as routine
-      — the faulty tower instruments, a high-level alarm reported broken
-      repeatedly in the prior two years, the trailers parked beside a
-      hazardous unit — so the startup was run blind to a danger the site had
-      long since stopped seeing.
-    ],
-    // -- The Investigation --
-    [
-      The U.S. Chemical Safety Board's investigation became the most
-      influential in the agency's history.#cn() It found accumulated
-      safety-culture decay, deferred maintenance, broken instruments
-      tolerated as routine, trailers sited dangerously close to a hazardous
-      unit, and cost cutting — corporate 25% budget-reduction targets after the
-      1999 Amoco merger and again for 2005, and a 2003 site "1,000 Day
-      Goals" program the CSB faulted for measuring personal safety and cost
-      over process safety — celebrated as a success while it consumed the
-      process-safety margin. The CSB drew the distinction that would reshape the field: personal safety metrics "are not a good indicator of process safety performance."#cn() The Board's force came from
-      naming the deeper error as one of measurement: the company had not
-      failed to measure but had measured the wrong dimension and then
-      trusted the reassuring number it produced. BP's recordable
-      personal-injury rate was excellent at the moment of the disaster,
-      the front-page metric on which management-incentive plans paid out;
-      the process-safety state of the unit that killed fifteen workers
-      had no comparable reporting line at all.
-    ],
-    // -- The Capability Gap --
-    [
-      Texas City is the clearest evidence that an organization can measure the wrong thing and report excellent performance while its real
-      capability gap widens. Personal-safety metrics — slips, trips,
-      recordable injuries — carried no information about the integrity of the
-      hazardous process, so the signal regime was blind in the very dimension
-      that killed people. The wrong measurement, trusted, is worse than
-      none.#cn() A blank dashboard at least invites suspicion; a confident
-      green reading on the wrong axis manufactures false assurance, which is
-      why the excellent injury record made the process-safety drift harder to
-      see rather than easier.
-    ],
-    // -- Aftermath & Reform --
-    [
-      The Baker Panel — chaired by former Secretary of State James Baker,
-      commissioned by BP at the CSB's recommendation — reported in 2007
-      that the failure was a corporate one, not a Texas City one: a
-      safety-culture decay extending across BP's five U.S. refineries,
-      driven by cost pressure and management-of-change failures that the
-      personal-safety metric system was structurally incapable of
-      surfacing. BP invested heavily in process safety afterward, and the
-      process-safety/personal-safety distinction — developed in the CCPS
-      literature and codified in OSHA's 1992 process-safety-management
-      standard — moved into mainstream U.S. industrial regulation after
-      2005, with API Recommended Practice 754 (2010) establishing
-      process-safety leading and lagging indicators as an industry
-      standard. The case's lasting contribution is a measurement lesson:
-      count the thing that can kill you, not the thing that is easy to
-      count.#cn() That the distinction had been available in the CCPS
-      literature and the OSHA standard before the explosion underscores
-      the point: the knowledge existed, but the refinery's reporting had
-      not been built to carry it upward where the hazard actually lived.
-    ],
+    [Starting the isomerization unit required operators to judge tower level, coordinate startup and stop if readings became unreliable. Abnormal levels and procedural departures had occurred on previous startups. CSB found inadequate training for abnormal situations, ineffective shift communication and a history of unresolved equipment problems.#cn()],
+    [The tower overfilled even as the transmitter showed a falling level. A second high-level alarm did not activate. Hydrocarbons discharged, forming a vapor cloud. CSB considered an idling diesel pickup the most likely ignition source among several possibilities. Workers in nearby trailers bore the heaviest consequences.#cn()],
+    [The CSB traced the event to physical design and maintenance failures, trailer siting, workload, training, and leadership. Managers emphasized personal injury rates and often failed to investigate warning events or complete corrective actions. A low injury rate conveyed little about the integrity of the process barriers needed during startup.#cn()],
+    [The capability gap was twofold. Operators needed reliable cues, enough practice and authority to interrupt a dangerous startup. Managers needed evidence about failing barriers and a way to act on it. A process dashboard can inform the second task. It cannot restore a failed instrument or make an unsafe equipment design tolerable.#cn()],
+    [The Baker Panel, commissioned by BP at CSB’s recommendation, reviewed process safety culture and management across five U.S. refineries. Its scope was wider than the Texas City event and excluded determining its root causes. It recommended strengthening process safety leadership, competencies and measurement.#cn()],
   ),
   beats: (
-    "Deferred maintenance and degraded instruments tolerated; personal-injury rates among the industry's best",
-    "Startup overfilled tower past safe level; vented vapor ignited, killing fifteen workers in trailers",
-    "CSB drew the distinction reshaping the field; personal-safety indicators are not process-safety indicators",
-    "Excellent injury record made process-safety drift harder to see; wrong measurement worse than none",
-    "Baker Panel followed; process-safety distinction entered mainstream regulation; count what can kill you",
+    "Prior abnormal startups and unresolved instrument problems gave opportunities to intervene",
+    "A misleading level reading and failed alarm concealed a tower overfill",
+    "Fifteen workers died after discharged hydrocarbons ignited",
+    "CSB traced interacting barrier, training, staffing and oversight failures",
+    "The Baker Panel examined process safety across five refineries",
   ),
   references: (
-    [CSB (2007) — accumulated safety-culture decay, deferred maintenance, and the siting of occupied trailers beside a hazardous unit.],
-    [U.S. Chemical Safety and Hazard Investigation Board, _Refinery Explosion and Fire_, Investigation Report 2005-04-I-TX (2007) — the startup, malfunctioning instruments, and 15 killed / 180 injured.],
-    [A. Hopkins, _Failure to Learn: The BP Texas City Refinery Disaster_ (CCH, 2008).],
-    [CSB (2007) — "indicators of personal safety are not indicators of process safety" (quoted).],
-    [OSHA Process Safety Management standard (29 CFR 1910.119, 1992) and the CCPS process-safety literature — the personal-vs-process-safety distinction.],
-    [_Report of the BP U.S. Refineries Independent Safety Review Panel_ (the Baker Panel, 2007).],
+    [#link("https://www.csb.gov/assets/1/20/csbfinalreportbp.pdf")[CSB final investigation, §§2.5.13, 3, 10]],
+    [#link("https://www.csb.gov/assets/1/20/csbfinalreportbp.pdf")[CSB final investigation, §§2.5.13, 3, 10]],
+    [#link("https://www.csb.gov/assets/1/20/csbfinalreportbp.pdf")[CSB final investigation, §§2.5.13, 3, 10]],
+    [#link("https://www.csb.gov/assets/1/20/csbfinalreportbp.pdf")[CSB final investigation, §§2.5.13, 3, 10]],
+    [#link("https://www.csb.gov/assets/1/20/Baker_panel_report1.pdf")[Baker Panel report, executive summary and charter]],
   ),
-  quote: [Personal safety metrics are not a good indicator of process safety performance.], quote-source: "U.S. Chemical Safety Board, BP Texas City Final Investigation Report, 2007",
+  quote: [A strong personal safety record cannot establish the integrity of hazardous process barriers.],
   le-insight: [
-    Texas City is the clearest evidence that organizations can be measuring the wrong thing and reporting excellent performance while
-    their actual capability gap widens. Personal-safety metrics had no
-    information about process-safety state. The signal regime was
-    blind in the dimension that killed people.
+    Treat startup as a coupled performance task. An operator must recognize conflicting evidence and stop or escalate, and the system must provide usable cues, independent protections and authority to act. The personal injury metric assessed a different risk.
   ],
   lens-approach: [
-    Texas City is the canonical "measuring the wrong failure mode"
-    case (induced 2.1; LENS D4/PT5), with cue/alert design
-    (induced 3.1) and change-control (induced 5.4) as alternate
-    anchors. LENS uses it in LEN 4 as the wrong-measurement case
-    and in LEN 7 for the governance failure that allowed years of
-    cost-cutting to be reported as wins. Studio projects design the
-    process-safety measurement deliverable BP's executives should
-    have been receiving in 2003. Adjacent to Wells Fargo (Case 148)
-    at the measurement-system-blind-to-the-real-failure-mode layer.
+    A proposed learning engineering response pairs simulator practice in abnormal startup with a defined stop procedure, working cues and supervisory support. Compare response time, diagnosis and safe stops on unfamiliar cue failures. Track barrier defects and corrective action separately. This exercise tests a response to the documented mechanism and cannot establish what would have happened in 2005.
   ],
   literature-items: (
     [CSB Texas City Report (2007)],
@@ -661,19 +564,16 @@
     [Reason (1997), _Managing the Risks of Organizational Accidents_],
   ),
   reflection-list: (
-    [Identify a "personal safety vs. process safety" equivalent in your domain. What capability gap is invisible to the metric your institution currently reports?],
-    [Design the process-safety dashboard that BP Texas City's executives should have been receiving in 2003.],
+    [What would distinguish a cue problem, a skill gap and a lack of stop authority in this case?],
   ),
   approaches: (
     during: (
-      [Instrument process-safety state directly — barrier integrity, alarm health, instrument validity — rather than inferring safety from personal-injury rates.],
-      [Treat degraded instruments and silent alarms as startup-blocking conditions, not routine items to defer past the next run.],
-      [Set facility-siting rules that keep occupied trailers away from hazardous units as a design constraint, not a tolerated exception.],
+      [Give startup crews ambiguous instrument readings and rehearse when to stop.],
+      [Give supervisors barrier health information and a documented escalation path.],
     ),
     after: (
-      [Audit whether the headline metric actually carries information about the hazard that can kill, and retire reassuring numbers that do not.],
-      [Track deferred maintenance and tolerated-defect counts as process-safety leading indicators reported to executives.],
-      [Verify that the process-vs-personal-safety distinction is wired into the reporting chain so it reaches the layer that funds maintenance.],
+      [Measure whether operators transfer the stop decision to unfamiliar faults.],
+      [Review whether corrective actions close before the next startup.],
     ),
   ),
   courses: ("LEN 4", "LEN 7", "LEN 3",),
@@ -682,6 +582,11 @@
   induced-anchor: "5.4",  // alternate framing adopted: change-control lens captures the 25% budget-cut targets (1999, 2005) and the 2003 "1,000 Day Goals" site program as program drivers; the personal-safety-vs-process-safety measurement insight (2.1) preserved as the canonical alternate,
   lens-anchor: "D5/PT4",
   leo-anchor: "LEO-5",
+  quote-source: "Editors’ synthesis",
+  competing-readings: (
+    [CSB investigated the incident’s causes. The Baker Panel examined corporate and refinery process safety practices under a different charter.],
+  ),
+  scope-limit: [Training can support safe intervention when the crew has reliable indications and authority. Independent physical barriers remain necessary.],
 )
 
 // ---- Case 162 — upper-big-branch-mine-explosion ----
@@ -841,8 +746,8 @@
   year: "2010",
   domains-list: ("energy",),
   modes-code: "TNK",
-  impact: "11 killed; largest marine oil spill in U.S. history; $65B+ in damages",
-  diagram: dgm.dgm-deepwater,
+  impact: "Eleven workers killed. The federal court found 3.19 million barrels discharged for civil-penalty purposes, below the federal government’s 4.19 million estimate and above BP’s 2.45 million estimate in litigation.",
+  diagram: none,
   kind: "failure",
   scale: "big",
   evidence-source: "investigation",
@@ -850,155 +755,31 @@
   lens-anchor: "D4/PT5",
   leo-anchor: "LEO-4, LEO-5",
   summary: [
-    On 20 April 2010 the Macondo well blew out beneath the Deepwater Horizon
-    rig in the Gulf of Mexico, killing 11 workers and releasing roughly 4.9
-    million barrels of oil on the federal estimate — the trial court later
-    found 4.0 million — the largest marine spill in U.S. history, and
-    more than \$65 billion in eventual costs to BP. The crew had misread the
-    negative-pressure test, the primary check of well integrity, and kept
-    working a well that was no longer sealed. The National Commission traced the blowout
-    to a series of identifiable mistakes by BP, Halliburton, and Transocean —
-    systematic failures in risk management that cast doubt on the safety
-    culture of the whole industry.
-    Every defense — procedure, training, supervision, contractor
-    coordination, equipment — had drifted independently until none caught the
-    others. It is the book's canonical multi-layer normalization failure.
-    Four major investigations — the National Commission, the joint Coast
-    Guard / BOEMRE inquiry, the Chemical Safety Board's process-safety
-    review, and the Deepwater Horizon Study Group at Berkeley — each
-    surfaced a distinct facet of the same drift; the disagreements among
-    them are themselves decisive for the case.
+    On April 20, 2010, the Macondo well blew out under the Deepwater Horizon rig. Crews accepted an ambiguous negative-pressure test as evidence of well integrity and proceeded with displacement. The National Commission’s Chief Counsel found that BP and Transocean lacked pre-established test procedures. The Chemical Safety Board separately identified drill-pipe buckling as the mechanism that prevented the blowout preventer from sealing. The early estimate of about 4.9 million barrels flowed from the well is distinct from the competing discharge estimates in litigation and the court’s 3.19 million barrel finding.
   ],
   sections: (
-    // -- Background --
-    [
-      The Deepwater Horizon was drilling BP's Macondo exploratory well in the
-      Gulf of Mexico when, on 20 April 2010, the well blew out. Eleven
-      workers were killed, the rig burned and sank, and roughly 4.9 million barrels of oil escaped the well over 87 days on the federal Flow Rate Technical Group's estimate — the trial court, weighing the same evidence in 2015, put the release at 4.0 million — of which about 810,000 barrels were captured at the wellhead — the largest marine
-      oil spill in U.S. history, eventually costing BP more than \$65
-      billion.#cn() The well sat at the end of a long chain of contractors and
-      schedules, each operating to its own tolerance, so that the 87 days of
-      uncontrolled flow stand as a measure not of one mistake but of how far
-      the accumulated drift had to be unwound before the Gulf was sealed
-      again.
-    ],
-    // -- What Happened --
-    [
-      The proximate trigger was a misread safety check. The crew ran a
-      negative-pressure test — the primary test of whether the well was
-      sealed — got anomalous readings, accepted an incorrect explanation for
-      them, and proceeded to displace the heavy drilling mud. The well was
-      not sealed; hydrocarbons surged up the riser to the rig and ignited.#cn()
-      The anomalous pressure was the well speaking plainly that it remained
-      live, but the explanation the crew accepted let the displacement proceed
-      on schedule, and once the heavy mud was gone nothing stood between the
-      reservoir and the rig but a barrier that had already failed.
-    ],
-    // -- The Investigation --
-    [
-      Four major investigations reached the wreck and pulled on different
-      threads. The National Commission called a series of identifiable mistakes across BP, Halliburton, and Transocean the blowout's immediate causes and a systemic failure of industry management its root cause, and found that the mistakes revealed
-      "such systematic failures in risk management that they place in doubt
-      the safety culture of the entire industry."#cn() The joint Coast
-      Guard / BOEMRE inquiry traced the blowout-preventer failure to a
-      buckled drill pipe and a maintenance backlog that the leasing-and-safety
-      regulator had not caught. The Chemical Safety Board's separately
-      published process-safety review made the decisive distinction
-      explicit: BP and Transocean both reported improving personal-injury rates in the year before the blowout, yet personal-safety metrics had no purchase on the catastrophic process-safety risks that produced it — the same inversion
-      the CSB had already documented at Texas City. Government and academic
-      reviews found training that had not covered the well-control situation
-      the crew faced, an unclear chain of command, and a cascade of failed
-      defenses that BP's own accident investigation report summed up as "a
-      complex and interlinked series of mechanical failures,
-      human judgments, engineering design, operational implementation and
-      team interfaces."#cn() That the Commission reached past the rig to the
-      whole industry's safety culture marked the failure as structural rather
-      than local: the same drift, it judged, was latent wherever the same
-      pressures and the same defenses operated unexamined.
-    ],
-    // -- The Capability Gap --
-    [
-      Deepwater Horizon is the canonical multi-layer failure: procedure,
-      training, supervision, contractor coordination, and equipment had each
-      drifted independently until none caught the others. The
-      negative-pressure test was the trigger, but the system had been carrying
-      accumulated procedural debt for years, and the capability to recognize
-      an unsafe well-state was simply not present at the moment it was
-      needed.#cn() Because each defense had degraded inside its own
-      tolerance, no single review of any one layer would have flagged a
-      crisis; the danger lived in the correlation between layers, which is
-      precisely the property no individual procedure was designed to watch.
-      The cement job, the blowout preventer's design and maintenance, the
-      well-control culture before the incident, and the regulator's split
-      mandate were each, on their own, a partial story; the failure was
-      the alignment among them, and no defense layer had been instrumented
-      to read that alignment in time.
-    ],
-    // -- Aftermath & Reform --
-    [
-      The blowout drove a restructuring of offshore regulation — the Minerals
-      Management Service was broken up and replaced by the Bureau of Safety
-      and Environmental Enforcement (BSEE) and the Bureau of Ocean Energy
-      Management (BOEM), separating the leasing function from the safety
-      function so revenue pressure could no longer erode well-integrity
-      enforcement — and drilling-safety and well-integrity rules were
-      tightened, while BP paid tens of billions in penalties and settlements.
-      The deeper lesson is the normalization one: no single layer failed
-      catastrophically on its own; each had quietly drifted within tolerance
-      until the day the tolerances lined up.#cn() Splitting the regulator
-      conceded that an agency both leasing acreage and policing safety
-      carried a built-in conflict, and tightening the well-integrity rules
-      conceded that the negative-pressure test had been a real barrier all
-      along — one the system had been quietly permitted to misread. The
-      hedges survive into the case: the process-safety / personal-safety
-      distinction the CSB names is decisive and easy to lose; the
-      OSHA-vs-EPA enforcement gap on offshore facilities was structural,
-      not incidental; and the four investigations did not converge on a
-      single cause precisely because the catastrophe had several, all of
-      which had been quietly tolerated.
-    ],
+    [On April 20, 2010, Macondo blew out under the Deepwater Horizon rig. Eleven workers died. The negative-pressure test was intended to determine whether the well would remain sealed when hydrostatic pressure was reduced.#cn()],
+    [Conflicting test readings were interpreted as a pass and the rig crew continued displacement. The National Commission Chief Counsel found no pre-established standard test procedure from BP or Transocean.#cn()],
+    [The Chemical Safety Board examined another barrier, the blowout preventer. The Board documented drill-pipe buckling that prevented the device from sealing the well. These findings concern different points in the incident sequence.#cn()],
+    [The early estimate of about 4.9 million barrels flowed from the well is distinct from the discharge estimates in litigation. The United States presented 4.19 million barrels, BP argued 2.45 million, and the court found 3.19 million for civil-penalty purposes.#cn()],
+    [A joint test-interpretation exercise should vary clarity of the acceptance criteria, access to indications and authority to suspend work. Evaluate the mechanical safeguards separately and do not attribute containment to training.],
   ),
-  beats: (
-    "Macondo blowout killed eleven and unleashed the largest U.S. marine oil spill",
-    "Crew misread the negative-pressure test, accepted a wrong explanation, and displaced the mud",
-    "Commission traced systematic risk-management failures across BP, Halliburton, and Transocean, indicting the whole industry's safety culture",
-    "Procedure, training, supervision, contractors, and equipment had drifted independently until none caught the others",
-    "Regulator was split, well-integrity rules tightened, and the multi-layer drift named as the deeper lesson",
-  ),
+  beats: ("Macondo blew out and eleven workers died.", "Crews treated conflicting pressure indications as a passed test.", "The Chief Counsel found no pre-established standard test procedure.", "The Chemical Safety Board identified a separate blowout-preventer failure.", "A credible intervention would test interpretation, stop authority and escalation together.",),
   references: (
-    [Spill-volume estimates — the Flow Rate Technical Group's ~4.9 million barrels against the 4.0 million barrels found by the district court in _In re Oil Spill by the Oil Rig "Deepwater Horizon"_ (E.D. La., January 2015), less ~810,000 barrels collected — and BP cost disclosures (>\$65 billion); the reorganization of the Minerals Management Service into BSEE/BOEM (Secretarial Order 3299, 2010); A. Lustgarten, _Run to Failure: BP and the Making of the Deepwater Horizon Disaster_ (W.W. Norton, 2012) — long-arc account of accumulated procedural debt.],
-    [National Commission (2011) — the well-control sequence and mud-displacement decision.],
-    [National Commission (2011) — "systematic failures in risk management… place in doubt the safety culture of the entire industry" (quoted); U.S. Chemical Safety Board, _Drilling Rig Explosion and Fire at the Macondo Well_ (final volumes, 2014–2016) — process-safety vs. personal-safety distinction and the improving personal-injury rates BP and Transocean reported as misleading indicators.],
-    [BOEMRE / U.S. Coast Guard Joint Investigation (2011) — blowout-preventer maintenance backlog and chain-of-command findings; National Academies, _Macondo Well Deepwater Horizon Blowout: Lessons for Improving Offshore Drilling Safety_ (2012) — training gaps and the interlinked cascade of failed defenses; BP, _Deepwater Horizon Accident Investigation Report_ (the Bly report, 8 September 2010) — BP's own summation, "a complex and interlinked series of mechanical failures, human judgments, engineering design, operational implementation and team interfaces" (quoted).],
-    [Deepwater Horizon Study Group (UC Berkeley, 2011) final report; N. Leveson, systems-theoretic analysis of Deepwater Horizon — the multi-layer drift and the limits of single-cause framings.],
-    [National Commission on the BP Deepwater Horizon Oil Spill, _Deep Water: The Gulf Oil Disaster and the Future of Offshore Drilling_ (Report to the President, 2011) — systematic management failures as root cause; the misread negative-pressure test.],
+    [#link("https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo4390/pdf/GOVPUB-PR-PURL-gpo4390.pdf")[National Commission Chief Counsel, ch. 4.6]],
+    [#link("https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo4390/pdf/GOVPUB-PR-PURL-gpo4390.pdf")[National Commission Chief Counsel, ch. 4.6]],
+    [#link("https://www.csb.gov/macondo-blowout-and-explosion/")[CSB Macondo investigation, volumes 1–2]],
+    [#link("https://www.justice.gov/archives/opa/speech/assistant-attorney-general-john-c-cruden-delivers-keynote-address-during-interactive")[DOJ summary of parties' and court's volumes]],
   ),
-  quote: [The immediate causes of the Macondo well blowout can be traced to a series of identifiable mistakes … that reveal such systematic failures in risk management that they place in doubt the safety culture of the entire industry.],
-  quote-source: "National Commission, Deep Water (Report to the President), 2011",
+  quote: [
+    Recognizing an unsafe well state depended on a defined test, interpretable indications and authority to suspend work. Improved personal injury rates did not measure the integrity of process barriers.
+  ],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Deepwater Horizon is the canonical multi-layer failure: training,
-    procedure, supervision, contractor-coordination, and equipment all
-    drifted independently until none caught the others. The
-    negative-pressure test was the proximate trigger, but the system as a whole
-    had been operating with accumulated procedural debt for years. The
-    capability to recognize an unsafe well-state simply was not present
-    at the moment it was needed. The CSB's process-safety / personal-safety
-    distinction is decisive: the improving personal-injury rates BP and Transocean reported were a measurement of the wrong construct, and reading them as safety was itself a normalization.
+    Recognizing an unsafe well state depended on a defined test, interpretable indications and authority to suspend work. Improved personal injury rates did not measure the integrity of process barriers.
   ],
   lens-approach: [
-    Deepwater Horizon anchors the cue-and-alert-design competency
-    (induced 3.1; LENS D4/PT5): the negative-pressure test was the
-    cue, and the cue's ambiguity at the moment of decision was the
-    capability gap. LENS uses it in Domain 4 (Test and Evaluation)
-    for the cue-design failure and the wrong-construct measurement;
-    in Domain 1 (Systems Analysis) for multi-layer drift across
-    procedure, training, supervision, contractor coordination, and
-    equipment; and in Domain 5 (Navigating Sociotechnical
-    Constraints) for the OSHA-vs-EPA enforcement gap and the
-    leasing-vs-safety regulator conflict the BSEE/BOEM split conceded.
-    Pair with Texas City (Case 161) on the
-    process-safety-vs-personal-safety inversion, and with Challenger /
-    Columbia (Case 111) on the multi-layer-drift form.
+    Give well-site leaders and rig crews conflicting pressure readings in a cross-contractor simulation. Compare stop and escalation performance with clear criteria, role authority and practice. Assess the mechanical barrier separately.
   ],
   literature-items: (
     [National Commission (2011), _Deep Water: The Gulf Oil Disaster_],
@@ -1007,25 +788,13 @@
     [Reason, _Human Error_ (1990) — swiss-cheese model],
     [Vaughan, _The Challenger Launch Decision_ (1996)],
   ),
-  reflection-list: (
-    [Identify a multi-defense process in your domain. For each layer, what is the procedural debt that has accumulated since it was designed?],
-    [The negative-pressure test was the proximate trigger. Design a capability check that would have caught the misinterpretation in real time — and specify what makes the cue unambiguous enough that an anomalous reading stops work rather than inviting a rationalizing explanation.],
-    [The Commission judged the drift industry-wide, not rig-specific. What measure in your domain would reveal whether a single failure is a local lapse or a sample from a systemic distribution?],
-    [The Deepwater Horizon had gone seven years without a single lost-time incident. Name the measurement in your domain that is most at risk of being the wrong construct — a personal-safety analog where the catastrophic process-safety risk lives elsewhere — and design the second instrument that would surface the harm the first one cannot see.],
-  ),
-  approaches: (
-    during: (
-      [Make the negative-pressure test a hard, instrumented gate: define the pass criteria so an anomalous reading stops work rather than inviting a rationalizing explanation.],
-      [Specify a single, unambiguous well-control chain of command across operator and contractors before drilling begins, so no decision falls between organizations.],
-      [Build well-control training around the ambiguous small-anomaly case the crew actually faced, not only the textbook blowout.],
-    ),
-    after: (
-      [Audit each defense layer for drift independently — and audit the correlation between them, since the danger lived where tolerances aligned.],
-      [Track accumulated procedural debt as a standing metric so silent degradation surfaces before tolerances coincide.],
-      [Structurally separate the regulator's leasing and safety roles so revenue pressure cannot erode well-integrity enforcement.],
-    ),
-  ),
+  reflection-list: ([Give well-site leaders and rig crews conflicting pressure readings in a cross-contractor simulation. Compare stop and escalation performance with clear criteria, role authority and practice. Assess the mechanical barrier separately.],),
+  approaches: none,
   courses: ("LEN 5", "LEN 8", "LEN 3",),
+  scope-limit: [
+    No investigation establishes that training or a redesigned pressure display alone would have prevented the blowout.
+  ],
+  competing-readings: ([The National Commission documented failures in test procedures, interpretation and management. The Chemical Safety Board examined how a separate mechanical barrier failed after loss of well control. Both matter, at different points in the sequence.], [For oil discharged into the Gulf, the United States presented 4.19 million barrels, BP argued 2.45 million, and the court found 3.19 million for civil-penalty purposes.],),
 )
 
 // ---- Case 164 — grenfell-tower ----
@@ -1036,110 +805,39 @@
   year: "2017",
   domains-list: ("industrial",),
   modes-code: "GTKN",
-  impact: "72 killed in a residential tower fire in London; decades of regulatory failure",
-  diagram: dgm.dgm-grenfell,
+  impact: "72 people died. The Inquiry documented failures in building safety and emergency preparedness.",
+  diagram: none,
   kind: "failure",
   summary: [
-    On 14 June 2017 a fire spread up the exterior of Grenfell Tower, a London
-    public-housing block, killing 72 people. It raced because the tower had
-    been wrapped in combustible aluminium-composite cladding during a
-    refurbishment. The public inquiry found the disaster the culmination of
-    decades of failure: cladding firms engaged in "systematic dishonesty,"
-    marketing combustible materials as safe; the council's building control surveyor was overworked, untrained in cladding, and visited less than he meant to; and the London
-    Fire Brigade, whose "stay put" advice proved fatal, was unprepared for a
-    cladding fire whose risks earlier incidents had already shown. The
-    failure spanned manufacturers, regulators, inspectors, and responders —
-    each contributing a piece, none owning the whole. Grenfell is the book's
-    case for capability failure distributed across many hands.
+    A kitchen fire at Grenfell Tower on 14 June 2017 spread rapidly through its exterior, killing 72 people. The Inquiry identified polyethylene-core cladding as the principal reason for rapid spread, with insulation also contributing. The operational response depended on compartmentation, but incident commanders lacked training and current building information for a fire in which that assumption failed. The Inquiry separately traced the refurbishment and regulatory failures that made such a fire possible.
   ],
   sections: (
-    // -- Background --
-    [
-      Grenfell Tower was a 1970s public-housing block in West London,
-      refurbished between 2012 and 2016 with new exterior cladding intended to improve
-      the building's appearance and efficiency. The cladding chosen used a
-      combustible aluminium-composite material — installed while the project's fire engineer never finished the fire safety strategy and never warned the design team, and while published guidance against combustible high-rise cladding sat unread by the people specifying the panels.#cn()
-    ],
-    // -- What Happened --
-    [
-      On 14 June 2017 a kitchen fire broke out and, instead of staying
-      contained as a tower's compartment design assumes, climbed the
-      building's exterior on the combustible cladding, wrapping the tower in
-      flame within minutes and defeating the very principle the building was
-      meant to rely on. Residents, following long-standing "stay put" advice
-      premised on that containment, remained in their flats as the route to
-      safety closed around them; 72 people died.#cn()
-    ],
-    // -- The Investigation --
-    [
-      The Grenfell Tower Inquiry found the fire the culmination of decades of
-      failure by central government and every body responsible. Cladding
-      companies had engaged in "systematic dishonesty," marketing combustible
-      products as safe and corrupting the very test data buyers relied on;
-      the council's building control surveyor visited far less often than the monthly schedule he intended, and never recognized that the panels and insulation in use were combustible.#cn() The London Fire Brigade was
-      unprepared: the risks of rapidly developing cladding fires were known
-      from prior incidents — Knowsley Heights, Garnock Court, Shepherd's Court
-      — but the commanders who attended "had received no training in the particular dangers associated with combustible cladding," so each near-miss taught no one.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      Grenfell is the book's strongest evidence that capability failure can
-      be distributed across many actors, each contributing a small piece and
-      none accountable for the whole. Manufacturer fraud, regulatory capture,
-      inspection incompetence, training gaps, and lost institutional memory
-      all converged on one building, and because each actor saw only its
-      fragment, each could regard its own part as tolerable. It was what one might call
-      a "grey elephant" — a danger known but ignored, hiding in plain sight — and the
-      missing capability was anyone owning the integrated risk that everyone
-      could see in part but no one held in full.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      The inquiry's Phase 2 report (2024) and the government response (2025)
-      drove an overhaul of building-safety regulation, cladding remediation,
-      and fire-service doctrine — reforms that, between them, tried to assign
-      the ownership the original system had left vacant.#cn() Grenfell's
-      lesson is the governance one this chapter turns on: when responsibility
-      for a known risk is split across dozens of actors, the risk has, in
-      effect, no owner — and a system with no owner for its gravest hazard
-      will eventually pay for it, in the currency of the people living
-      inside it.
-    ],
+    [Grenfell was refurbished with combustible aluminium composite rainscreen panels. Phase 2 traced the choice and use of dangerous products to failures across manufacturers, testing and certification, the project team and building control. It documented systematic dishonesty by manufacturers and a poorly supported building control function with inadequate records and quality management.#cn()],
+    [The fire escaped Flat 16 into the cladding. The exterior fire then entered other flats and defeated compartmentation. The Inquiry distinguished combustible panels, insulation, windows, doors and other routes of spread. A stay-put strategy assumed a fire could be contained within its compartment.#cn()],
+    [Phase 1 found that incident commanders lacked training in recognizing and organizing an evacuation. The building risk record was out of date and there was no evacuation contingency plan for the tower. The Inquiry concluded a decision to organize evacuation between 01:30 and 01:50 would likely have reduced fatalities. The control room changed advice at 02:35 and incident command revoked stay put at 02:47.#cn()],
+    [Control-room staff and commanders needed to share the scale and location of calls, recognize a change in conditions and coordinate an evacuation people could actually use. The Inquiry documented communications failures, limited staffing and deficient preparation for simultaneous calls. It also recognized that control-room staff and firefighters saved lives in an unprecedented situation.#cn()],
+    [The government accepted all 58 Phase 2 recommendations and set out a multi-year implementation plan. Acceptance is evidence of a policy commitment. Follow-up evidence is needed to establish what changed in building approvals and in the ability of residents and responders to act.#cn()],
   ),
   beats: (
-    "1970s tower refurbished with combustible aluminium-composite cladding while the fire engineer never warned the team",
-    "Kitchen fire climbed the exterior cladding; stay-put advice held residents inside; seventy-two died",
-    "Inquiry found systematic dishonesty by cladding firms; one overworked surveyor never recognized the combustible panels",
-    "Distributed capability failure; fraud, capture, incompetence, lost memory converged with no integrated owner",
-    "Phase 2 report and government response drove building-safety, cladding, and fire-service reforms",
+    "Refurbishment introduced dangerous external wall materials",
+    "Exterior fire spread defeated compartmentation",
+    "Incident commanders lacked evacuation training and current building risk information",
+    "Inquiry identified an earlier window for organizing evacuation",
+    "Government accepted the Phase 2 recommendations",
   ),
   references: (
-    [Grenfell Tower Inquiry, _Phase 2 Report_ (2024) — decades of failure and the combustible-cladding decision.],
-    [Grenfell Tower Inquiry, _Phase 1 Report_ (2019) — the fire's spread up the cladding and the failure of "stay put."],
-    [Phase 2 Report (2024) — cladding firms' "systematic dishonesty" and the RBKC building control failures (ch. 62).],
-    [Phase 1 Report (2019) — London Fire Brigade unpreparedness; preparation and planning "was gravely inadequate" (quoted).],
-    [B. Hutter & M. Power (eds.), _Organizational Encounters with Risk_ (2005) — distributed risk ownership.],
-    [UK Government response to the Grenfell Phase 2 report (2025) — building-safety and fire-service reform.],
+    [#link("https://www.gov.uk/government/publications/publication-of-the-grenfell-tower-inquiry-phase-2-report")[Grenfell Inquiry Phase 2, government publication] · #link("https://assets.publishing.service.gov.uk/media/66d817d9c52d5fb4c82dddf0/CCS0923434692-004_GTI_Phase_2_Volume_4_BOOKMARKED.pdf")[Grenfell Inquiry Phase 2, Volume 4, building control §§62.60–62.62]],
+    [#link("https://assets.publishing.service.gov.uk/media/66d82294a399e0dcf5200b2f/Grenfell_Tower_Inquiry_-_Phase_1_report_Executive_Summary.pdf")[Grenfell Inquiry Phase 1, executive summary §§2.11–2.20]],
+    [#link("https://assets.publishing.service.gov.uk/media/66d82294a399e0dcf5200b2f/Grenfell_Tower_Inquiry_-_Phase_1_report_Executive_Summary.pdf")[Grenfell Inquiry Phase 1, executive summary §§2.11–2.20]],
+    [#link("https://assets.publishing.service.gov.uk/media/66d82294a399e0dcf5200b2f/Grenfell_Tower_Inquiry_-_Phase_1_report_Executive_Summary.pdf")[Grenfell Inquiry Phase 1, executive summary §§2.11–2.20]],
+    [#link("https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html")[UK government response and implementation plans]],
   ),
-  quote: [The LFB's preparation and planning for a fire such as that at Grenfell Tower was gravely inadequate.], quote-source: "Grenfell Tower Inquiry, Phase 1, 2019",
+  quote: [A change in fire conditions requires a coordinated change in advice and action.],
   le-insight: [
-    Grenfell is the strongest evidence in the dataset that capability
-    failure can be distributed across many actors, each of whom contributes
-    a small piece, none of whom is accountable for the whole. The
-    "grey elephant" framing — a known danger no one owns — describes a
-    pattern that LENS treats as a primary governance problem in any
-    high-consequence domain.
+    Incident commanders and control-room staff had to revise their operating model as compartmentation failed. Exercising that decision requires a working information path, an evacuation plan and a way to account for residents who need assistance.
   ],
   lens-approach: [
-    LENS reads Grenfell through the institutional-memory-of-warnings
-    channel (induced 7.4, with a 6.2 secondary): prior cladding-fire
-    warnings existed — Lakanal House, the London Fire Brigade's own
-    knowledge from earlier incidents — but none ever reached the
-    refurbishment and cladding decision that could have acted on them.
-    The capability deliverable is the channel that carries a known
-    warning to the decision empowered to stop the work; the cladding
-    firms' systematic dishonesty was a real aggravator but is the
-    secondary thread, not the lesson.
+    Use the documented timeline to build a joint scenario for commanders and call handlers. Vary building information, call volume and mobility needs. Observe time to recognize untenable compartmentation, quality of the handoff, and whether residents can understand and act on instructions. The exercise is a proposed response. Building safety and evacuation feasibility require separate verification.
   ],
   literature-items: (
     [Grenfell Tower Inquiry, full reports],
@@ -1147,20 +845,16 @@
     [Hutter & Power (2005), _Organizational Encounters with Risk_],
   ),
   reflection-list: (
-    [What is the "grey elephant" — the well-known risk that nobody owns — in your domain?],
-    [Design the deliverable that forces a single actor to own the integration risk that Grenfell distributed across dozens.],
-    [Site inspections, prior cladding fires, and published guidance each touched a fragment of the Grenfell hazard, yet none assembled it. What mechanism in your domain could gather scattered partial warnings into one picture in front of someone empowered to stop the work?],
+    [What would show that a change to incident command practice transfers to a different building?],
   ),
   approaches: (
     during: (
-      [Assign one accountable actor to own the building's integrated fire risk end to end, so no hazard can fall into the gaps between manufacturers, inspectors, and responders.],
-      [Verify combustible-material claims against independent evidence rather than trusting vendor marketing, treating "systematic dishonesty" as a threat the process must defeat.],
-      [Preserve the containment principle the building relies on: gate any cladding choice on whether it keeps a compartment fire from climbing the exterior.],
+      [Practice coordinating evacuation when evidence of failed compartmentation arrives through several channels.],
+      [Include residents who need assistance and test communications under load.],
     ),
     after: (
-      [Route every site inspection and near-miss into a shared record so repeated visits cannot each miss the same banned material in isolation.],
-      [Feed prior-incident knowledge into firefighting policy, training, and "stay put" doctrine, so lessons from earlier cladding fires actually change practice.],
-      [Sustain a single line of accountability for the integrated hazard through the building's life, not only at refurbishment.],
+      [Inspect whether building risk records are accurate and available to responders.],
+      [Retest authority handoffs after changes in building conditions, staffing or procedure.],
     ),
   ),
   courses: ("LEN 10", "LEN 7", "LEN 8", "LEN 3",),
@@ -1168,6 +862,11 @@
   induced-anchor: "7.4",
   lens-anchor: "D5/PT4",
   leo-anchor: "LEO-2, LEO-5",
+  quote-source: "Editors’ synthesis",
+  competing-readings: (
+    [Phase 1 explains fire spread and operational response. Phase 2 examines the decisions and conditions that allowed dangerous materials into the building.],
+  ),
+  scope-limit: [The Inquiry’s earlier-evacuation finding is probabilistic. No training exercise can substitute for safe construction, accessible egress or adequate response resources.],
 )
 
 // ---- Case 165 — camp-fire-pg-and-e ----
@@ -1525,16 +1224,15 @@
 )
 
 // ---- Case 167 — hurricane-katrina-fema-response ----
-// VERIFY: revised death count 1,392 (Rappaport/NHC-linked revisions, AMS papers 2014/2016) vs. earlier official ~1,833; the "~1,400" framing below follows the revised counts and is hedged in text.
 // VERIFY: exact wording of the "Failure of Initiative" preface quote confirmed via secondary source (IPS, 2006); confirm against H. Rept. 109-377 preface before print.
 #case(
   number: 167,
   slug: "hurricane-katrina-fema-response",
-  title: "Hurricane Katrina — The FEMA/DHS Response Failure",
+  title: "Hurricane Katrina — What the Hurricane Pam Exercise Transferred",
   year: "2005",
   domains-list: ("emergency management", "disaster response", "government"),
   modes-code: "GK",
-  impact: "Approximately 1,400 deaths under revised counts (earlier official estimates near 1,800; attribution varies by study) and roughly $125 billion in damage after Katrina's August 29, 2005 landfall; the most-investigated disaster response failure in U.S. history — House Select Bipartisan Committee \"A Failure of Initiative\" (February 2006), Senate HSGAC \"Hurricane Katrina: A Nation Still Unprepared\" (May 2006), and the White House Townsend report (February 2006) converged on a response that failed against a scenario the July 2004 Hurricane Pam exercise had simulated in detail thirteen months earlier; reform arrived as the Post-Katrina Emergency Management Reform Act of 2006",
+  impact: "The NHC’s revised estimate is 1,392 deaths. Hurricane Pam improved contraflow planning, while other response capabilities remained unfinished.",
   kind: "failure",
   scale: "big",
   evidence-source: "investigation",
@@ -1542,219 +1240,46 @@
   lens-anchor: "D1/PT1",
   leo-anchor: "LEO-1",
   summary: [
-    Hurricane Katrina made landfall on the Gulf Coast on
-    29 August 2005; the levee system protecting New Orleans
-    failed, and the federal response failed with it. The
-    casebook's spine for the case is that the missing
-    capability was known before the event: in July 2004, the
-    FEMA-funded Hurricane Pam exercise gathered roughly 300
-    local, state, and federal officials around a simulated
-    slow-moving Category 3 hurricane whose storm surge
-    overtopped the New Orleans levees, flooded the city, and
-    stranded a population the plans could not move — almost
-    exactly the scenario that arrived thirteen months later.
-    Pam's action items were unfunded and unfinished when
-    Katrina hit. In the event, FEMA's logistics system could
-    not track or deliver commodities; the National Response
-    Plan's Incident of National Significance machinery was
-    invoked only after landfall; unified command across
-    local, state, and federal levels never formed;
-    communications interoperability collapsed; and the
-    Superdome and Convention Center were known to television
-    audiences before they were known to the federal
-    operations picture. Death-toll estimates range from
-    roughly 1,400 under revised counts to earlier official
-    figures near 1,800, with attribution varying by study.
-    Three major investigations followed, and the Post-Katrina
-    Emergency Management Reform Act of 2006 rebuilt FEMA's
-    authorities around a National Preparedness System.
+    In 2004 the FEMA-funded Hurricane Pam exercise brought local, state and federal officials together to plan for catastrophic flooding around New Orleans. Officials used Pam and earlier hurricane lessons to improve contraflow. Draft plans and subsequent workshops addressed other needs, but the planned second exercise did not occur and many actions remained incomplete at Katrina’s landfall. The disaster tested different parts of the preparation system with sharply different results.
   ],
   sections: (
-    [
-      New Orleans's vulnerability was not a discovery. The
-      city sits largely below sea level behind a federal levee
-      system, and the catastrophic-flood scenario had been
-      anticipated for years in emergency-management planning.
-      In July 2004 — thirteen months before Katrina — FEMA
-      funded the Hurricane Pam exercise in Baton Rouge,
-      bringing together roughly 300 local, state, and federal
-      emergency-response officials around a simulated
-      slow-moving Category 3 hurricane with 120-mile-per-hour
-      sustained winds, up to twenty inches of rain, and a
-      storm surge that overtopped the levees in the New
-      Orleans area. The scenario projected ten to twenty feet
-      of flooding across most of the city and surrounding
-      parishes, the destruction of hundreds of thousands of
-      buildings, 300,000 residents who would not evacuate in advance, and fatalities in the tens of thousands. Pam produced draft functional plans —
-      search-and-rescue, sheltering, temporary medical care,
-      debris — and a schedule of follow-on workshops to turn
-      the drafts into executable, resourced capability. When
-      Katrina made landfall, the follow-on work was partially
-      unfunded and unfinished: the exercise had specified the
-      capability requirement, and no institution had converted
-      the specification into built capability.#cn()
-    ],
-    [
-      Katrina made landfall on 29 August 2005; the levee
-      system was breached rather than merely overtopped, and
-      roughly eighty percent of New Orleans flooded. The
-      response then discovered, in production, each capability
-      the exercise had specified on paper. FEMA's logistics
-      system could not track commodities in transit or
-      confirm delivery — trucks of ice, water, and food moved
-      without visibility into where they were or whether they
-      arrived. The National Response Plan's machinery for a
-      catastrophic event — the Incident of National
-      Significance designation and the catastrophic-incident
-      annex intended to push resources without waiting for
-      state requests — was invoked only after landfall, in
-      its first operational use, rather than driving
-      pre-landfall mobilization. Unified command across city,
-      state, and federal authorities never formed, and senior
-      officials worked around the designed coordination
-      structures. Communications interoperability collapsed
-      as towers, switches, and emergency-operations centers
-      flooded. Tens of thousands of residents concentrated at
-      the Superdome and the Convention Center in deteriorating
-      conditions; the Convention Center's situation was
-      visible to television audiences before it entered the
-      federal operations picture, and senior officials
-      publicly disputed conditions that broadcast footage had
-      already established. Estimates of the death toll range
-      from roughly 1,400 under revised counts to earlier
-      official figures near 1,800 — attribution of individual
-      deaths to the storm varies by study — with damage of
-      roughly \$125 billion.#cn()
-    ],
-    // VERIFY: Incident of National Significance designation by Secretary Chertoff on August 30, 2005 (first operational use); confirm exact date/time against the Senate report timeline before print.
-    [
-      Three major investigations followed within a year, and
-      their convergence is the case's evidentiary backbone.
-      The House Select Bipartisan Committee's _A Failure of
-      Initiative_ (15 February 2006) found failures at every
-      level of government, documented the Hurricane Pam
-      exercise and its unconverted action items in detail, and
-      framed the response in deliberate contrast to the 9/11
-      Commission's "failure of imagination": the imagination
-      had been exercised, funded, and written down, and what
-      failed was the initiative to act on it. The Senate
-      Homeland Security and Governmental Affairs Committee's
-      _Hurricane Katrina: A Nation Still Unprepared_ (May
-      2006), built on more than 325 interviews and over
-      800,000 pages of documents, charged FEMA with failures
-      across personnel deployment, communications,
-      catastrophic planning, commodity pre-staging, medical
-      and search-and-rescue deployment, and evacuation — and
-      recommended dissolving FEMA and rebuilding its function
-      inside DHS. The White House's _The Federal Response to
-      Hurricane Katrina: Lessons Learned_ (the Townsend
-      report, 23 February 2006) issued 125 recommendations and 17 lessons, and found that officials from national leaders to responders on the ground lacked the situational awareness a prompt response required — the finding that formalized the television-before-operations problem.#cn()
-    ],
-    [
-      Reform arrived through statute. The Post-Katrina
-      Emergency Management Reform Act of 2006 (PKEMRA,
-      Public Law 109-295, signed 4 October 2006) rebuilt
-      FEMA's authorities inside DHS rather than dissolving
-      it: it restored preparedness functions to the agency,
-      set qualification requirements for the FEMA
-      Administrator and gave the office a direct line to the
-      President during catastrophes, authorized accelerated
-      federal assistance in advance of a state request for
-      precisely the catastrophic case Katrina represented,
-      and mandated the national preparedness architecture — a
-      national preparedness goal and system under which
-      exercise findings are tracked as corrective actions
-      rather than left as drafts. PKEMRA is the institutional
-      codification of the case's lesson: it converted the
-      discipline that Hurricane Pam lacked — a mechanism
-      obligating someone to fund and finish what an exercise
-      proves is missing — into statutory machinery. Whether
-      the machinery holds is a separate question the casebook
-      leaves open; what the statute establishes is that
-      Congress located the failure where the investigations
-      did, in the seam between demonstrated requirement and
-      built capability.#cn()
-    ],
-    [
-      The hedges the case carries are not decoration. The death toll is contested: revised counts place it near 1,400,
-      earlier official figures near 1,800, and the
-      attribution of individual deaths — direct drowning
-      versus indirect cardiovascular and displacement deaths —
-      varies by study and jurisdiction; the casebook reports
-      the range, not a number. The analytical spine is the
-      Hurricane Pam seam: an exercised, documented capability
-      requirement — levee overtopping, a flooded city, 300,000 residents who would not evacuate in advance — that no institution converted into
-      funded, staffed, rehearsed capability in the thirteen
-      months before the event. This is the
-      disaster-preparedness form of stated versus engineered
-      requirements: the stated requirement existed in
-      exercise documentation at a level of specificity the
-      investigations found almost eerie, and the engineered
-      capability did not exist at all. Response is the phase
-      in which the gap is discovered in production, at the
-      cost structure production imposes. The case asks the
-      reader to account not for why no one foresaw the
-      scenario — they did, in writing — but for why foresight
-      without a funded owner is indistinguishable, on the
-      day, from no foresight at all.
-    ],
+    [The Hurricane Pam scenario placed a slow-moving Category 3 hurricane near New Orleans and explored flooding, shelter, search and rescue, medical care and logistics. The House investigation describes workshops in November 2004 and August 2005. A second full exercise planned for summer 2005 apparently did not take place for lack of funds.#cn()],
+    [State transportation officials credited Pam and earlier experience with improvements to contraflow, including traffic controls and coordination. The House report calls the evacuation of more than 1.2 million people before landfall a success. That success coexisted with incomplete arrangements for people unable to evacuate themselves.#cn()],
+    [Katrina made Gulf Coast landfall on 29 August 2005. Levee breaches and widespread flooding were followed by serious problems in commodity tracking, communications and coordination. The DHS secretary designated an Incident of National Significance on August 30. The separate Catastrophic Incident Annex was never invoked. The House report concluded it should have been invoked, while also identifying limits in the annex as written.#cn()],
+    [The revised National Hurricane Center estimate totals 1,392 deaths: 520 direct, 565 indirect and 307 indeterminate, replacing earlier estimates over 1,800. Those are storm-related fatality categories. They cannot quantify the lives that any individual preparation or response action would have saved.#cn()],
+    [Congress retained FEMA in DHS and changed its preparedness and response authorities through the 2006 reform act. GAO’s early follow-up found preliminary implementation across many provisions and outstanding work. A legal mandate, an assigned exercise action and a tested operational capability are different milestones.#cn()],
   ),
   beats: (
-    "July 16 – 23, 2004: FEMA-funded Hurricane Pam exercise, ~300 local/state/federal officials — simulated Category 3 storm overtops New Orleans levees, floods the city, strands the 300,000 who do not evacuate; action items unfunded and unfinished at landfall thirteen months later",
-    "August 29, 2005: Katrina landfall; levee breaches flood ~80% of New Orleans; FEMA logistics cannot track or deliver commodities; Incident of National Significance machinery invoked only after landfall in its first operational use",
-    "Unified local/state/federal command never forms; communications interoperability collapses; Superdome and Convention Center conditions known to television audiences before the federal operations picture",
-    "Three investigations converge: House \"A Failure of Initiative\" (Feb 2006), Senate \"A Nation Still Unprepared\" (May 2006, recommends dissolving FEMA), White House Townsend report (Feb 2006, 125 recommendations)",
-    "Deaths ~1,400 under revised counts (earlier official figures near 1,800; attribution varies by study); ~$125B damage; PKEMRA (Pub. L. 109-295, Oct 2006) rebuilds FEMA's authorities and mandates the national preparedness architecture",
+    "Hurricane Pam rehearsed coordinated planning for catastrophic flooding",
+    "Pam and earlier experience helped improve Louisiana’s contraflow plan",
+    "A second full exercise did not occur and many actions remained incomplete",
+    "Katrina exposed response failures while evacuation had important successes",
+    "Congress changed preparedness and response authorities",
   ),
   approaches: (
     during: (
-      [Treat an exercise finding as an open capability requirement with a named owner, a funding line, and a completion date; Hurricane Pam's draft plans and follow-on workshop schedule specified the requirement, and the case's central observation is that specification without a funded owner produced no capability in thirteen months.],
-      [Verify the catastrophic-response machinery by operating it before the catastrophe; the Incident of National Significance designation and the push-resources-without-request annex had never been exercised end-to-end in anger, and their first operational use came after landfall of the event they were designed for.],
-      [Build the common operating picture as an engineered deliverable, not an aspiration; the test is concrete — the operations center should know what broadcast television knows, and a response organization that fails that test has a situational-awareness capability gap, not a communications inconvenience.],
+      [Assign each exercise finding an owner, resources and a representative retest.],
+      [Practice warning, transport and shelter coordination with communication failures.],
     ),
     after: (
-      [Convert investigation findings into statutory obligation where institutional memory alone will not hold; PKEMRA's corrective-action and national-preparedness mandates are the codified form of the discipline Pam lacked, and the case teaches the statute as the institutional response, not as the proof the gap is closed.],
-      [Preserve the contested death-toll attribution in any teaching use; the range and its methodological instability are themselves evidence about how poorly instrumented the response was, and smoothing to a single number discards that signal.],
-      [Pair the case in syllabi with the prevention-side cases in this part so the pre/post lifecycle reads as one arc: a prevention regime that thinned, a rehearsed requirement that went unbuilt, and a response phase that discovered the unbuilt capability in production.],
+      [Separate exercise performance from real-world response evidence.],
+      [Track who could self-evacuate and whether people needing assistance had access to transport.],
     ),
   ),
   references: (
-    [Select Bipartisan Committee to Investigate the Preparation for and Response to Hurricane Katrina (2006), _A Failure of Initiative_, H. Rept. 109-377, U.S. House of Representatives, February 15, 2006 — including the dedicated Hurricane Pam findings chapter.],
-    [U.S. Senate Committee on Homeland Security and Governmental Affairs (2006), _Hurricane Katrina: A Nation Still Unprepared_, S. Rept. 109-322, May 2006 — 325+ interviews, 838,000+ pages of documents reviewed.],
-    [The White House (2006), _The Federal Response to Hurricane Katrina: Lessons Learned_ (the Townsend report), February 23, 2006 — 17 lessons, 125 recommendations, including the situational-awareness finding.],
-    [Post-Katrina Emergency Management Reform Act of 2006, Title VI of Public Law 109-295, signed October 4, 2006 — rebuilt FEMA authorities, accelerated pre-request federal assistance, national preparedness goal and system.],
-    [U.S. Senate Committee on Homeland Security and Governmental Affairs (2006), _Preparing for a Catastrophe: The Hurricane Pam Exercise_, hearing, S. Hrg. 109-403, January 24, 2006 — testimony on the July 2004 exercise scope and unfinished follow-on work.],
+    [#link("https://www.govinfo.gov/content/pkg/CRPT-109hrpt377/pdf/CRPT-109hrpt377.pdf")[House report A Failure of Initiative, pp. 81–83 and federal response findings] · #link("https://www.govinfo.gov/content/pkg/CRPT-109srpt322/pdf/CRPT-109srpt322.pdf")[Senate report A Nation Still Unprepared]],
+    [#link("https://www.govinfo.gov/content/pkg/CRPT-109hrpt377/pdf/CRPT-109hrpt377.pdf")[House report A Failure of Initiative, pp. 81–83 and federal response findings]],
+    [#link("https://www.govinfo.gov/content/pkg/CRPT-109hrpt377/pdf/CRPT-109hrpt377.pdf")[House report A Failure of Initiative, pp. 81–83 and federal response findings] · #link("https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf")[NHC revised tropical cyclone report]],
+    [#link("https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf")[NHC revised tropical cyclone report]],
+    [#link("https://www.gao.gov/products/gao-09-433t")[GAO assessment of early PKEMRA implementation]],
   ),
-  quote: [It remains difficult to understand how government could respond so ineffectively to a disaster that was anticipated for years, and for which specific dire warnings had been issued for days.],
-  quote-source: "A Failure of Initiative, Select Bipartisan Committee, February 15, 2006.",
+  quote: [Practice improved some parts of the response and exposed unfinished work in others.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Katrina is the load-bearing case for a capability gap that
-    was specified, exercised, and documented before the event
-    and converted into built capability by no one. The
-    Hurricane Pam exercise stated the requirement thirteen
-    months in advance at near-exact fidelity; the response
-    phase then discovered the unbuilt capability in
-    production, at the cost structure production imposes.
-    Foresight without a funded owner is indistinguishable, on
-    the day, from no foresight at all.
+    Pam is a learning engineering effort with uneven operational transfer. An exercise can reveal gaps and improve specific plans. The benefits depend on who owns corrective actions, what resources they control and which residents the revised plan reaches.
   ],
   lens-approach: [
-    Katrina is the stated-versus-engineered-requirements case
-    at national scale (induced 1.1; LENS D1/PT1; LEO-1). The
-    induced anchor is 1.1 — engineered versus stated
-    requirements — because the case's spine is precisely that
-    seam: Hurricane Pam produced a stated requirement of
-    unusual fidelity, and nothing engineered it into funded,
-    staffed, rehearsed capability before the event; the
-    response failures are downstream expressions of the
-    unconverted requirement, not independent causes. LENS
-    uses it in Domain 1 (Systems Analysis) for the discipline
-    of tracing a documented requirement to the built
-    capability that does or does not exist behind it, with
-    the pre/post disaster lifecycle of this part as the
-    organizing frame. Pair with the prevention-thinning cases
-    earlier in the chapter and with the PKEMRA reform arc for
-    the institution-building sequel.
+    Use Pam to design a sequence of interagency exercises with an owner and retest for each corrective action. Measure coordination and evacuation under loss of communications, including transport for residents without cars. Compare the exercised tasks with operational evidence, and report remaining gaps alongside improvements.
   ],
   literature-items: (
     [Select Bipartisan Committee (2006), _A Failure of Initiative_ — House investigation, Hurricane Pam chapter],
@@ -1762,11 +1287,13 @@
     [The White House (2006), _Lessons Learned_ (Townsend report) — situational-awareness finding],
   ),
   reflection-list: (
-    [Identify an exercise, red-team, or audit finding in your organization that specified a missing capability and was closed as "documented" rather than "built." What would a funded owner, a completion date, and a re-verification event have looked like, and what converts a finding into an obligation in your setting?],
-    [The Incident of National Significance machinery saw its first operational use during the event it was designed for. Pick a rarely-invoked escalation mechanism in your domain and specify the rehearsal that would verify it end-to-end — including the authority handoffs — before it is needed in production.],
-    [The Convention Center was visible to television audiences before it entered the federal operations picture. What is the equivalent external signal in your domain that would outrun your operations picture, and what engineered channel would make your institution aware of what the public already knows?],
+    [What helped convert the contraflow finding into action, and which conditions were missing elsewhere?],
   ),
   courses: ("LEN 1", "LEN 5", "LEN 7"),
+  competing-readings: (
+    [Congressional investigations identified failures across government. Their evidence also records effective contraflow and search and rescue, and differing judgments about federal activation and the adequacy of the plan.],
+  ),
+  scope-limit: [Pam and earlier hurricanes informed the improved contraflow plan. The historical record does not isolate Pam’s causal contribution to evacuation or the storm’s death toll.],
 )
 
 // ---- Case 168 — sago-mine-disaster ----

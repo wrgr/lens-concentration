@@ -184,7 +184,7 @@
   year: "2018 – 2019",
   domains-list: ("aviation",),
   modes-code: "DTH",
-  impact: "346 killed across two crashes — Lion Air 610 and Ethiopian Airlines 302; 20-month worldwide grounding; ~\\$20B direct cost; FAA delegated-authority reform under the Aircraft Certification, Safety, and Accountability Act (2020)",
+  impact: "346 killed across two crashes, Lion Air 610 and Ethiopian Airlines 302; the FAA grounded the fleet for twenty months and later mandated changes to the flight controls and pilot preparation",
   diagram: dgm.dgm-737max,
   kind: "failure",
   scale: "big",
@@ -193,201 +193,64 @@
   lens-anchor: "D1+D5/PT4",
   leo-anchor: "LEO-1, LEO-5",
   summary: [
-    The Boeing 737 MAX was a re-engined 737 meant to fly without new pilot
-    training — the commercial promise that sold it against the Airbus
-    A320neo. Its bigger, forward-mounted engines changed the jet's pitch
-    behavior, so Boeing added software (MCAS) to mask the difference, then
-    kept it out of the manuals and training and let it fire repeatedly on a
-    single angle-of-attack sensor. When that sensor failed on Lion Air 610
-    (October 2018), MCAS forced the nose down against a crew never told it
-    existed; four months later, on Ethiopian 302, a crew warned of the symptom but not the system ran Boeing's cutout procedure and still could
-    not recover; 346 people died and the fleet was grounded for twenty
-    months. Five major
-    investigations — the NTSB-supported KNKT (Lion Air) and EAIB (Ethiopian)
-    reports, the U.S. House Transportation Committee final report, the DOT
-    Inspector General review, and the multinational Joint Authorities
-    Technical Review (JATR) — converged on the same mechanism: an MCAS
-    that could fire the nose down on a single failing sensor, waved through an
-    FAA delegated-authority regime in which Boeing reviewed much of its own
-    safety judgment. The House Transportation Committee's report went further,
-    documenting the training omission as a cost-driven commercial choice —
-    Boeing had promised Southwest a \$1-million-per-plane rebate if simulator
-    training proved necessary. The MAX is the book's inverse case: human capability
-    engineered out of a system to save the price of sustaining it, with
-    the elision underwritten by a certification process that did not have
-    the independence to catch it.
+    In 2018 and 2019, 346 people died aboard Lion Air 610 and Ethiopian Airlines 302. In both crashes a single erroneous angle-of-attack input could trigger repeated nose-down commands from the Maneuvering Characteristics Augmentation System (MCAS). Boeing sought to avoid simulator differences training, and original manuals and training did not explain MCAS. Lion Air's investigation identified nine contributing factors, including design assumptions, maintenance and crew workload. The Ethiopian investigation, the U.S. NTSB and France's BEA agreed on the contribution of MCAS but differed on aspects of the initiating sensor failure and the treatment of crew actions. Return to service required flight-control changes and pilot training. The case asks how manufacturers and regulators can test what crews can realistically diagnose and do under simultaneous failures.
   ],
   sections: (
     // -- Background --
     [
-      The 737 MAX was Boeing's answer to the Airbus A320neo: a re-engined
-      version of its best-seller that airlines could fly without retraining
-      pilots on a new type. But the MAX's larger, forward-mounted engines
-      changed how it pitched at high angles of attack, so Boeing added
-      software — the Maneuvering Characteristics Augmentation System,
-      MCAS — to make it handle like the older 737 NG, papering over an
-      aerodynamic change with a control law so the airframe would feel
-      identical from the cockpit. The whole commercial logic depended on
-      that software staying invisible: the less of a "new function" MCAS
-      seemed, the less the MAX would trigger costly new training, and the
-      lower the airline's switching cost away from the A320neo. Boeing
-      reportedly promised Southwest a rebate of about a million dollars per
-      jet if simulator training proved necessary — a clause that turned the
-      training requirement into a direct line on the program's ledger, and
-      one the House investigation later cited as a structural reason the
-      "no new training" promise behaved as a binding constraint on the
-      engineering rather than as an aspiration.#cn()
+      Boeing sought a common type rating and aimed to avoid simulator differences training for 737 NG crews moving to the MAX. The new aircraft's handling at elevated angles of attack prompted a flight-control change called MCAS. The House investigation documented commercial pressure to keep training requirements low, including a contract provision potentially costing Boeing about a million dollars per Southwest aircraft if the models could not be operated interchangeably. That pressure mattered because certification depended on assumptions about the crews' ability to recognize and respond to uncommanded trim.#cn()
     ],
     // -- What Happened --
     [
-      To keep MCAS in the background, it was left out of the manual and the
-      type-rating training, and allowed to fire on a single angle-of-attack
-      sensor with no second source to cross-check it. The system's
-      authority was also expanded late in development — the trim it could
-      command grew from 0.6° to 2.5° per cycle, and its firing was made
-      repeatable rather than one-shot — without the corresponding
-      reassessment of the failure modes that change implied. When the
-      sensor failed on Lion Air Flight 610 in October 2018, MCAS
-      repeatedly forced the nose down; the crew, never told the system
-      existed, fought it cycle after cycle until the jet dove into the
-      Java Sea, killing all 189. Four months later Ethiopian Airlines Flight 302 met the same sequence — sensor failure, repeated trim
-      commands, unrecoverable nose-down attitude — with the difference that
-      this crew had Boeing's post-Lion-Air bulletin and the FAA emergency
-      directive, ran the runaway-stabilizer cutout they prescribed, and still
-      lost the aircraft, killing 157, for 346 dead across the two crashes, and the entire MAX
-      fleet grounded worldwide for what would become twenty months.#cn()
+      On Lion Air 610, a miscalibrated angle-of-attack sensor fed an erroneous signal to MCAS, which repeatedly commanded nose-down stabilizer trim after the crew countered it. The Indonesian KNKT identified nine contributing factors spanning design, certification assumptions, sensor repair and installation, documentation, crew workload and handling. Four months later, Ethiopian 302 experienced erroneous sensor data and uncommanded nose-down trim. The crew moved the stabilizer trim cutout switches after the initial commands and later restored electric trim. The two sequences shared a hazardous design but differed in initiating conditions and crew response. All 189 aboard Lion Air 610 and 157 aboard Ethiopian 302 died.#cn()
     ],
     // -- The Investigation --
     [
-      The investigations made the decisions legible. The Indonesian KNKT
-      and Ethiopian EAIB accident reports, with NTSB participation,
-      established the accident sequences and the single-sensor design as
-      the proximate cause. The multinational Joint Authorities Technical
-      Review (JATR), convened by the FAA in 2019 with international
-      regulators, concluded that MCAS had not been evaluated as the novel
-      flight-control function it actually was. Internal 2013 Boeing
-      meeting minutes showed employees noting that calling MCAS a new
-      function would bring "greater certification and training impact" —
-      the cost the program was built to avoid, written down years before
-      either crash; a 2016 internal survey found 39% of certification
-      staff felt undue management pressure. The House Transportation
-      Committee's 2020 final report concluded Boeing's assumption that
-      simulator training was unnecessary "diminished safety, minimized the
-      value of pilot training, and inhibited technical design
-      improvements," naming the omission as a choice rather than an
-      oversight.#cn() The DOT Inspector General traced how the
-      single-sensor design and the training omission passed through a
-      certification process in which the FAA had delegated much of the
-      safety judgment back to Boeing itself under the Organization
-      Designation Authorization (ODA) program — so the company effectively
-      reviewed its own most consequential trade-offs, and the regulator
-      lacked both the technical depth and the institutional independence
-      to challenge the assessment.#cn()
+      The House report tied the simulator-training objective to safety and design decisions. The multinational Joint Authorities Technical Review examined the FAA's certification of the new control law. The NTSB recommended that safety assessments account for multiple concurrent alerts rather than assuming an immediate, correct response to a single failure.#cn() The DOT Inspector General documented weaknesses in FAA and Boeing communication and delegated oversight. The NTSB and BEA also published comments on the Ethiopian final report. The NTSB disputed the report's electrical-failure explanation for the erroneous angle-of-attack signal and judged foreign-object impact, likely a bird, the most likely trigger. Both agencies agreed that MCAS contributed and called for fuller analysis of crew performance, including response to the warnings before MCAS activation.#cn()
     ],
     // -- The Capability Gap --
     [
-      The MAX inverts this book's usual case. Human capability was not
-      overlooked by accident; it was deliberately engineered out to avoid
-      the cost of the training that would have created it. The pilots
-      were not undertrained by oversight but by design — the absence of
-      training was, in effect, a contract deliverable promised to
-      customers and protected by a rebate. The single-sensor architecture
-      was a second engineered-out capability: a redundant cross-check on
-      the angle-of-attack signal would have triggered the kind of design
-      and certification work the program was built to avoid, and was left
-      out for the same reason. Seen together, the crashes are not a
-      training failure that befell a good airplane but exactly what the
-      commercial and engineering decisions specified: a flight-control
-      system that depended on pilots reacting correctly, in seconds, to a
-      failure whose cause was withheld from them — unnamed in the manuals
-      before Lion Air, and unnamed in the emergency directive after it — with no
-      sensor cross-check that could keep the failure from arriving in the
-      first place.#cn()
+      Certification depended on what pilots would notice, understand and do under time pressure. A failed sensor could trigger multiple indications and repeated automatic trim, making the response assumed by the safety assessment harder to perform. MCAS was omitted from original manuals and training. The bulletin and directive after Lion Air addressed uncommanded trim, and Boeing also sent operators a message naming MCAS. A credible design review has to examine the interaction among sensor checks, trim authority, alerts, procedures and practiced crew response under realistic conditions.#cn()
     ],
     // -- Aftermath & Reform --
     [
-      The MAX was grounded for some twenty months — the longest grounding
-      of a U.S.-certified airliner in the jet era. MCAS was redesigned to
-      use both AOA sensors, to fire once rather than repeatedly, and with
-      limited authority bounded by airspeed — restoring the margins the
-      original had stripped away. The FAA's 2020 return-to-service
-      directive required the simulator training the airplane had been
-      built to avoid. The Aircraft Certification, Safety, and
-      Accountability Act of 2020 then tightened FAA oversight of the ODA
-      delegation regime, required disclosure to pilots of systems that move the flight controls without pilot input, and funded FAA engineering
-      capacity that the delegation system had let atrophy. Boeing entered
-      a Deferred Prosecution Agreement with the DOJ on a fraud charge
-      tied to its disclosures to the FAA's Aircraft Evaluation Group.#cn()
-      That agreement's oversight was tested when a door plug blew off a
-      separate 737 MAX 9 (Alaska Airlines 1282) in January 2024, days
-      before the DPA's probation period lapsed; the DOJ found Boeing had
-      breached the agreement, a 2024 guilty plea was rejected by the
-      court, and in May 2025 the parties settled on a non-prosecution
-      agreement worth more than \$1.1 billion — no criminal conviction,
-      over the objection of the crash victims' families.
-      The reform conceded the point the program had spent years
-      resisting: the training was a real requirement all along, the
-      sensor cross-check was a real requirement all along, and removing
-      them from the paperwork only deferred the cost — and then moved it
-      onto two airplanes full of people.
+      The FAA grounded the MAX from March 2019 to November 2020. Return-to-service changes included cross-checking angle-of-attack inputs, limits on MCAS activation and authority, revised procedures and simulator training. The 2020 Aircraft Certification, Safety, and Accountability Act also changed FAA oversight of delegated certification. Together these measures addressed distinct hazards and assumptions. The investigation record does not estimate what simulator training alone would have changed in either flight.#cn()
     ],
   ),
   beats: (
-    "Re-engined 737 sold on no new pilot training; MCAS hid the handling change",
-    "Single-sensor MCAS forced two jets down, killing 346 across both crashes",
-    "Internal records show training omission was deliberate; certification was largely delegated to Boeing itself",
-    "Training absence was a contract deliverable, not an oversight; pilots engineered out",
-    "Twenty-month grounding; MCAS redesigned, simulator training required, FAA oversight tightened",
+    "Boeing sought a common type rating without simulator differences training",
+    "Erroneous sensor input triggered repeated nose-down commands in two fatal crashes",
+    "Investigators agreed on MCAS but differed on trigger and crew response in ET302",
+    "Certification assumed timely crew diagnosis amid concurrent alerts and trim commands",
+    "FAA return to service combined flight-control changes, procedures and simulator training",
   ),
   references: (
-    [U.S. House Committee on Transportation and Infrastructure, _The Boeing 737 MAX Aircraft: Costs, Consequences, and Lessons from Its Design, Development, and Certification_ (Final Committee Report, Sept. 2020) — the MCAS omission, the 2013 minutes, the 2016 survey, and the "diminished safety" conclusion.],
-    [U.S. House report (2020) and #link("https://en.wikipedia.org/wiki/Maneuvering_Characteristics_Augmentation_System")[MCAS design summary] — MCAS firing on a single angle-of-attack sensor; the Lion Air 610 (189 killed) and Ethiopian 302 (157 killed) accident sequences.],
-    [U.S. House Transportation Committee report (2020) — Boeing internal communications and the certification-and-training-impact reasoning (quoted).],
-    [U.S. Department of Transportation, Office of Inspector General, correspondence and review of FAA oversight of MCAS and the angle-of-attack systems (2019–2020) — the delegated-certification process.],
-    [J. Herkert, J. Borenstein & K. Miller, "The Boeing 737 MAX: Lessons for Engineering Ethics," _Science and Engineering Ethics_ 26 (2020) — certification-by-omission as an engineering-ethics failure.],
-    [Federal Aviation Administration, _Summary of the FAA's Review of the Boeing 737 MAX_ (Return-to-Service, 2020) — the MCAS redesign and the simulator-training requirement; and the Aircraft Certification, Safety, and Accountability Act (2020).],
+    [#link("https://www.govinfo.gov/content/pkg/GOVPUB-Y4_T68_2-PURL-gpo144993/pdf/GOVPUB-Y4_T68_2-PURL-gpo144993.pdf")[House final report on the 737 MAX] (2020), simulator training and commercial commitments.],
+    [#link("https://knkt.go.id/Repo/Files/Laporan/Penerbangan/2018/KNKT.18.10.33.04-Final-Report.pdf")[KNKT Lion Air 610 final report] (2019), sequence and contributing factors.],
+    [#link("https://www-s.ntsb.gov/news/press-releases/Pages/NR20190926.aspx")[NTSB safety recommendations on assumptions about pilot response] (2019).],
+    [#link("https://www-s.ntsb.gov/investigations/Documents/Response%20to%20EAIB%20final%20report.pdf")[NTSB response to the EAIB final report] and #link("https://bea.aero/fileadmin/user_upload/BEA_Press_Release_03012023.pdf")[BEA statement] (2023).],
+    [#link("https://www-s.ntsb.gov/news/press-releases/Pages/NR20230124.aspx")[NTSB additional comments on the EAIB final report] (2023).],
+    [#link("https://www.transportation.gov/regulations/federal-register-documents/2020-25844")[FAA return-to-service airworthiness directive] (2020), and the Aircraft Certification, Safety, and Accountability Act.],
   ),
   quote: [Boeing's assumption that simulator training was unnecessary diminished safety, minimized the value of pilot training, and inhibited technical design improvements.],
   quote-source: "House Transportation Committee Report, 2020",
   le-insight: [
-    The 737 MAX is the documentary record of a design choice to remove human
-    capability to avoid the regulatory and commercial cost of sustaining it.
-    The pilots were not undertrained by accident — they were undertrained as
-    a *requirement*. The omission of training was a contract deliverable.
-    Once that is understood, the accident becomes legible as an engineering
-    decision rather than a training failure.
+    The capability question starts with a claim that can be tested: can representative crews recognize degraded flight control, choose an appropriate response and recover within the time available? The commercial commitment and delegated certification are part of the system that decided how much evidence that claim required.
   ],
   lens-approach: [
-    The 737 MAX is the canonical engineered-out-capability failure
-    (induced 1.1; LENS D1+D3/PT4). LENS uses it in Domain 1 (Systems
-    Analysis) for the LEO-1 work of decomposing system performance
-    requirements into measurable human-capability requirements:
-    the elided pilot-training requirement is the traceable artifact
-    a capability-requirements analysis would have surfaced before the
-    omission could become a contract deliverable. LENS uses it in
-    Domain 5 (Navigating Sociotechnical Constraints; LEO-5) for the
-    delegated-authority regulatory regime in which Boeing reviewed
-    its own most consequential safety judgments — the case is the
-    governance counterpart to Therac-25 (Case 1) at the
-    safeguard-removed-with-nothing-in-its-place layer, and pairs with
-    Patriot/Dhahran (Case 129) at the layer of design assumptions
-    that do not travel with a change of context.
+    Historical response: the FAA required changes to the aircraft and simulator training. LENS design exercise: compare crew performance under revised alert and control logic, procedures and practiced scenarios. Measure diagnosis, coordinated action and recovery margin under simultaneous cues, then use the results to justify the operating and certification decision.
   ],
   literature-items: (
     [Herkert, Borenstein & Miller (2020) on certification-by-omission ethics],
     [Leveson, _Engineering a Safer World_ (2011) — STAMP],
     [Casner & Hutchins (2019), "What Do We Tell the Drivers?"],
   ),
-  reflection-list: (
-    [If a customer contract required removing a training requirement you judged necessary, what artifact would you produce, who would you route it to, and what would you do if the routing failed?],
-    [Reconstruct the MAX accident as a *capability-requirements* failure: what was the elided requirement, at what life-cycle stage was it elided, and who had the authority to insert it?],
-    [MCAS was permitted to act on a single sensor with no cross-check. Identify a system you work on that takes a safety-critical action from one unverified input, and specify the redundancy or human confirmation it lacks.],
-  ),
+  reflection-list: ([What should a simulator assessment measure when flight controls and cockpit cues change together?], [Which findings support a design change, and which support a training change?]),
   approaches: (
     during: (
       [Treat any control law that masks a handling change as a new function in its own right — document it, surface it to pilots, and size its training as part of the design, not after it.],
       [Forbid safety-critical authority from resting on a single sensor; require an independent source or a cross-check before software can command the flight surfaces.],
-      [Quarantine commercial commitments — rebates, "no new training" promises — from the engineering judgment about what capability the airplane actually requires.],
+      [Quarantine commercial commitments — rebates, promises to avoid simulator differences training — from the engineering judgment about what capability the airplane actually requires.],
     ),
     after: (
       [Audit delegated certification so the party making a trade-off is never the same party that signs off on its safety, restoring independent review of the riskiest decisions.],
@@ -1020,7 +883,7 @@
     1 June 2009, killing all 228 aboard — the deadliest accident in the
     airline's history. At cruise altitude the pitot probes iced over, the
     airspeed readings failed, and the autopilot handed the jet to a crew
-    that had never trained to fly it by hand in that regime. The pilot
+    whose copilots had not trained in manual approach to stall and recovery at high altitude. The pilot
     flying held the nose up into a full aerodynamic stall and never
     recognized it; the upset ran four minutes and twenty-three seconds from autopilot disconnection to impact. The BEA traced the loss to the airspeed failure, the crew's
     inappropriate inputs, and a training system that taught stall
@@ -1067,38 +930,11 @@
     // -- The Investigation --
     [
       The BEA's three-year investigation, concluded in the 2012 final
-      report, named a chain: airspeed loss from pitot icing,
-      inappropriate crew inputs, and the crew's failure to recognize and
-      recover from the stall.#cn() The pilots were not incompetent —
-      they were outside anything their training had prepared them for,
-      and the BEA said so: "the conditions in which airline pilots are trained and exposed to stalls… does not generate the expected behaviour in any acceptable reliable way."#cn() The finding reframed
-      the loss from a question of individual airmanship to one of
-      training design: the crew had been drilled in a regime that never
-      produced the responses the emergency demanded. The BEA report
-      also surfaced the longer industry debate over fly-by-wire
-      philosophies — the Airbus convention of independent sidesticks and
-      protected envelopes versus the Boeing convention of linked yokes
-      and trim feedback — not to adjudicate which was safer in steady
-      state but to argue that whichever a manufacturer chose, the
-      training had to make the degraded-mode behavior of that choice
-      reflexive rather than novel.
+      report, identified interacting factors: airspeed inconsistencies following pitot icing, inappropriate control inputs, delayed diagnosis and no effective response to the stall.#cn() The BEA also identified training and interface issues. Its recommendations covered simulator fidelity, flight control modes, cockpit ergonomics and recurrent practice.#cn()
     ],
     // -- The Capability Gap --
     [
-      The gap was precise. Airlines trained stall recovery at low
-      altitude — the regime certification required and the one
-      simulators could reproduce — while the simulators of the era could
-      not faithfully reproduce a high-altitude stall, so crews never
-      practiced the situation that arrived. Years of reliable
-      automation had also let hand-flying skills atrophy, so when the
-      autopilot handed back control the crew met an unfamiliar regime
-      with rusty manual skills at the worst possible moment. The
-      trained envelope and the operational envelope had quietly
-      diverged, and AF447 fell into the gap between them — a gap no one
-      had been positioned to see widen, because the training record
-      showed full compliance and the operational record showed an
-      excellent safety performance, right up until the regime that
-      neither had covered arrived together with degraded control law.#cn()
+      The copilots' training records did not show manual practice of approach to stall and stall recovery at high altitude. Simulator fidelity constrained what could be rehearsed. The BEA also examined the cockpit's indications and the crew's ability to build a shared picture of the situation. Those factors shaped the conditions under which crew knowledge had to transfer to action.#cn()
     ],
     // -- Aftermath & Reform --
     [
@@ -1115,9 +951,8 @@
       discretion to a binding standard every airline had to meet.#cn()
       Simulator manufacturers were pushed to extend their aerodynamic
       models into the post-stall regime so the training could actually
-      take place. The crew performed exactly as trained; the training
-      was the wrong training, and only a system-wide mandate could keep
-      that mismatch from recurring elsewhere.
+      take place. The BEA also recommended changes to warning ergonomics, the fidelity of simulation and recurrent training in degraded flight modes.
+      In a separate criminal proceeding, the Paris Court of Appeal found Airbus and Air France guilty of involuntary manslaughter in May 2026, identifying shortcomings in training, hazard classification and communication.
     ],
   ),
   beats: (
@@ -1136,22 +971,16 @@
     [BEA, _Final Report AF447_ (2012), safety recommendations — pitot-probe replacement, manual high-altitude flying, approach-to-stall and stall recovery, unreliable-airspeed procedures, and angle-of-attack indication.],
     [European Union Aviation Safety Agency, Upset Prevention and Recovery Training (UPRT) requirements for airline pilots (phased in by 2019); ICAO, _Manual on Aeroplane Upset Prevention and Recovery Training_ (Doc 10011).],
     [Federal Aviation Administration, _Qualification, Service, and Use of Crewmembers and Aircraft Dispatchers_, final rule, 78 FR 67800 (2013, effective 2014) — Part 121 stall and upset recovery training, directed by the Airline Safety and FAA Extension Act of 2010; FAA Advisory Circular 120-109A, _Stall Prevention and Recovery Training_.],
+    [#link("https://www.cours-appel.justice.fr/sites/default/files/2026-05/20260521%20Rio%20Paris%20Fautes%20retenues.pdf")[Paris Court of Appeal findings on Air France and Airbus] (May 2026), separate from the BEA safety investigation.],
   ),
   quote: [The crew never understood that they were stalling and consequently never applied a recovery manoeuvre.],
   quote-source: "BEA, Final Report on Air France Flight 447, July 2012",
   le-insight: [
-    AF447 is the canonical case of training that matched one envelope of
-    operation perfectly and another not at all. Stall *prevention*
-    training was excellent. Stall *recovery from cruise altitude*
-    training did not exist because the simulators of the era could not
-    faithfully produce it. Layered on top was an automation-to-human
-    handoff that arrived in a degraded control law the crew had never
-    flown and a sidestick architecture that hid one pilot's inputs from
-    the other. The pilots performed exactly as trained. The training was
-    the wrong training, and the reform had to reach the regulator,
-    because no single airline could close the gap unilaterally.
+    The BEA documented a mismatch between the copilots' recorded preparation and the degraded-mode flying they encountered. Airspeed disagreement, warning behavior, crew coordination and control inputs all shaped the outcome. The learning engineering question is how to build and test the coupled capability under conditions that reproduce the surprise, cues and limited time of the event.
   ],
   lens-approach: [
+    Historical response: upset-prevention training and aircraft changes addressed different parts of the failure chain. LENS design exercise: use a representative simulator to compare warning changes and recurrent practice, assessing cue interpretation, reduction of angle of attack and coordinated recovery on an unfamiliar scenario.
+
     AF447 is the worked example of induced sub-competency 1.2
     (capability envelope at the edge of training) and the LENS D2/PT4
     pairing — Iterative Development applied to training-program updates
@@ -1175,7 +1004,7 @@
     [Sarter & Woods (1995), "How in the World Did We Ever Get into That Mode?"],
   ),
   reflection-list: (
-    [The simulators of 2009 could not produce high-altitude stall behavior. What is the equivalent gap in your domain — the operational regime your training environment cannot reproduce?],
+    [The BEA identified limitations in simulator fidelity for this recovery task. What is the equivalent gap in your domain — the operational regime your training environment cannot reproduce?],
     [Design the recurrent-training curriculum that would have caught the AF447 gap. Be specific about cost, evidence, and what makes the curriculum falsifiable against the operational record.],
     [The autopilot handed control to a crew at the one moment it was least prepared to take it. Identify an automation-to-human handoff in your domain that occurs precisely when the human is least ready, and design the trigger or warning that would change that.],
   ),
@@ -2630,130 +2459,66 @@
 #case(
   number: 112,
   slug: "nasa-saturn-v-documentation",
-  title: "NASA Saturn V Documentation",
-  year: "1972 – present",
+  title: "NASA Apollo Knowledge Recovery",
+  year: "2006 – 2013",
   domains-list: ("aviation",),
   modes-code: "K",
-  impact: "Foundational U.S. aerospace case for the cost of losing the institutional capability to build a system",
+  impact: "Constellation staff converted Apollo mission techniques into familiarization lessons; a Marshall team later disassembled an F-1 engine and hot-fired its gas generator",
   diagram: dgm.dgm-compare(
-    "1969",
-    "built it",
-    "2005",
-    "couldn't rebuild",
-    framing: "drawings persist; tacit institutional knowledge walks out with retirees",
-    caption: "Saturn V — documentation is not capability",
+    "2006", "Apollo lessons",
+    "2013", "F-1 hot-fire",
+    framing: "recover design reasoning from records, experienced people, and hardware",
+    caption: "Apollo knowledge recovery",
   ),
-  kind: "failure",
+  kind: "intervention",
   summary: [
-    When NASA returned to heavy-lift rockets in the 2000s, it confronted an
-    uncomfortable fact: the institutional capability to build a Saturn V —
-    the rocket that sent Apollo to the Moon — had been lost. The drawings
-    and documents survived; the practical knowledge of how the components
-    were manufactured, tested, and assembled, and why each choice was made,
-    had walked out with the workforce that retired by the 1990s. The vehicle
-    could be redesigned but not reproduced. Apollo was documented to an
-    unprecedented degree, yet the documentation was not the capability: when
-    the engineers who built the system left, the system left with them.
-    Saturn V is the book's strongest evidence that institutional capability
-    lives in people and sustaining practices, not in the artifacts an
-    institution leaves behind.
+    When Constellation planned another lunar program, much of its engineering and operations workforce had experience with the Shuttle and International Space Station but little working knowledge of Apollo mission techniques. In 2006 NASA's Johnson Space Center commissioned a team to turn Apollo records into familiarization lessons. Some team members brought firsthand Apollo experience. Separately, engineers at Marshall disassembled a retained Saturn-era F-1 engine and hot-fired its gas generator in 2013 to investigate earlier design and test decisions. The cases illustrate two ways to recover knowledge and make it usable in new work. The record does not describe an unsuccessful attempt to reproduce a complete Saturn V.
   ],
   sections: (
     // -- Background --
     [
-      The Saturn V that launched Apollo to the Moon was, by any measure, one
-      of the best-documented engineering programs in history — exhaustive
-      drawings, specifications, and test records.#cn() That thoroughness is
-      what makes the case bite: the program left behind close to everything a
-      successor could ask for on paper, so any later difficulty in rebuilding
-      it cannot be blamed on a thin archive but must lie in what the archive
-      could not hold.
+      Apollo and Saturn left extensive engineering histories, specifications and operations records. Constellation planned new vehicles rather than a production restart, but inherited related problems in propulsion, rendezvous and lunar mission operations. Former Apollo practitioners and the surviving record offered different kinds of evidence about those decisions.#cn()
     ],
     // -- What Happened --
     [
-      Yet by the mid-2000s, as NASA worked the Constellation program, it
-      had become apparent that the institutional capability to build a Saturn
-      V had been lost. The drawings existed; the practical knowledge of how
-      the components were manufactured, tested, and assembled — and why
-      particular choices had been made — had walked out with the workforce
-      that retired by the 1990s. The vehicle could be redesigned. It could
-      not be reproduced.#cn() The distinction is exact: redesign starts from
-      requirements and rebuilds the reasoning afresh, while reproduction needs
-      the original making-knowledge, and it was that knowledge — not the
-      paperwork describing it — that had left with the people who held it.
+      The Constellation program manager asked Johnson Space Center's Mission Operations Directorate in 2006 to develop spaceflight fundamentals, convert Apollo Mission Techniques material into lunar operations lessons and prepare engineers to work in the lunar environment. The project team included senior Shuttle instructors and flight controllers, including some Apollo veterans.#cn()
     ],
     // -- The Investigation --
     [
-      The case is canonical for the difference between documentation and
-      institutional capability. Apollo's documentation was exhaustive, but it captured the *what*, not the tacit *how* — the judgment, the
-      workarounds, the undocumented reasons — that lived in the people who
-      did the work. When they left, that knowledge was in no archive to
-      recover.#cn() A drawing records the decision but not the deliberation
-      behind it; the workaround that made a part manufacturable and the reason
-      a tolerance was set where it was lived in the doing, and once the doers
-      retired there was no document from which to reconstruct it.
+      Michael Grabois's 2009 account describes a familiarization resource accessible across NASA centers. Its emphasis was on what earlier teams did and why, helping a new generation decide what remained applicable. The account establishes what was built and how. It does not report a comparative assessment of learning or operational transfer.#cn()
     ],
     // -- The Capability Gap --
     [
-      Saturn V is the strongest available evidence that institutional
-      capability is not the same as the artifacts an institution produces.
-      Capability lives in people and in the practices that sustain them; a
-      library of drawings is a necessary record but not a transferable
-      ability. An institution that treats documentation as preservation of
-      capability is, quietly, letting the capability expire.#cn() The danger
-      is that the archive looks like insurance: its very completeness can
-      reassure managers that the capability is safe, so the people and
-      practices that actually carry it are allowed to disperse precisely
-      because the paperwork seems to stand in for them.
+      At Marshall, a separate engineering team disassembled a retained F-1 and brought its gas generator back to a test stand. A January 2013 hot-fire demonstrated a bounded technical result and gave engineers a way to compare their reconstruction with the hardware's behavior. The unit of evidence was a component test, not restoration of the vehicle's supplier and manufacturing system.#cn()
     ],
     // -- Aftermath & Reform --
     [
-      The lesson reshaped how serious programs think about knowledge
-      retention — apprenticeship, continuity of teams, deliberate capture of
-      tacit reasoning, and not letting a critical capability rest in a
-      handful of soon-to-retire heads.#cn() It pairs with the chapter's other
-      memory cases: knowledge, unlike a document, has to be actively kept
-      alive, or it is gone in a generation. Each of the retention practices
-      addresses the same root cause the Saturn V exposed — that tacit making-
-      knowledge transfers only person to person — so apprenticeship and team
-      continuity are not nice-to-haves but the actual mechanism by which a
-      capability outlives the people who first held it.
+      A knowledge recovery program can pair archived evidence with practitioner explanation, hands-on analysis and a test that successors can perform. An archive can preserve design decisions while leaving questions about why they were made and how to act on them. Retained hardware, accessible records and time with knowledgeable people affect which questions can be answered.#cn()
     ],
   ),
   beats: (
-    "Saturn V was one of history's best-documented engineering programs with exhaustive drawings and records",
-    "By the 2000s NASA could redesign Saturn V but no longer reproduce its making-knowledge",
-    "Documentation captured the what; the tacit how walked out with the retired workforce",
-    "Institutional capability lives in people and practices, not in the artifacts they leave behind",
-    "Serious programs now use apprenticeship and team continuity to keep tacit capability alive",
+    "Constellation staff needed to understand Apollo mission practices",
+    "Johnson Space Center commissioned an Apollo familiarization resource in 2006",
+    "Experienced instructors and some Apollo veterans translated records into lessons",
+    "A separate Marshall team disassembled a retained F-1 and tested its gas generator",
+    "The projects show recovery methods at different levels of evidence",
   ),
   references: (
-    [R. E. Bilstein, _Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles_ (NASA SP-4206, 1980) — the program and its workforce.],
-    [NASA Constellation Program documentation and reviews (2005–2010) — the difficulty of reproducing Saturn V capability.],
-    [The documentation-vs-capability distinction (editors' synthesis of the Saturn V record).],
-    [M. Polanyi, _The Tacit Dimension_ (1966); I. Nonaka & H. Takeuchi, _The Knowledge-Creating Company_ (1995).],
-    [J. S. Brown & P. Duguid, _The Social Life of Information_ (2000) — tacit and institutional knowledge.],
+    [R. E. Bilstein, _Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles_ (NASA SP-4206, 1980).],
+    [#link("https://ntrs.nasa.gov/api/citations/20090029988/downloads/20090029988.pdf")[Grabois, Apollo: Learning from the Past, for the Future] (2009), project origins.],
+    [#link("https://ntrs.nasa.gov/api/citations/20090029988/downloads/20090029988.pdf")[Apollo Mission Familiarization for Constellation Personnel] (2009), design and delivery.],
+    [#link("https://ecolloq.gsfc.nasa.gov/archive/2013-Fall/announce.betts.html")[NASA engineering colloquium on F-1 recovery] (2013).],
+    [#link("https://www.nasa.gov/image-article/saturn-v-f-1-gas-generator-hot-fire-test/")[NASA Saturn V F-1 gas-generator hot-fire] (2013).],
   ),
-  quote: [The Saturn V drawings exist. The Saturn V does not.],
-  quote-source: "Paraphrasing the NASA Constellation-era capability discussion, c. 2005",
+  quote: [
+    Two NASA teams recovered different kinds of knowledge: one built lessons from mission records and the other tested an engine component.
+  ],
+  quote-source: "Editors’ synthesis of the Constellation and Marshall project records",
   le-insight: [
-    The Saturn V case is the canonical evidence that institutional
-    knowledge is not equivalent to documentation. The documents
-    persist; the capability does not. Capability engineering must
-    treat the people who hold tacit knowledge as a primary
-    institutional asset.
+    The Apollo familiarization project documents a designed learning intervention. The F-1 project documents hands-on engineering and a component performance check. Neither source tests whether access to the material or participation in the work improved later operational decisions.
   ],
   lens-approach: [
-    LENS uses the Saturn V case in LEN 8 to teach that retaining and
-    overlapping the expert personnel who hold tacit making-knowledge
-    is itself an engineered deliverable (induced 6.3) — not a
-    by-product of writing better documents. The capability to rebuild
-    a Saturn V was lost because workforce overlap and retention were
-    never treated as a designed retention deliverable, and
-    documentation alone cannot carry tacit process knowledge across a
-    generation. The teaching point in LEN 1 is therefore not
-    "document more thoroughly" but "engineer the personnel continuity
-    that the archive can never substitute for."
+    Ask engineers unfamiliar with a legacy system to explain a design trade-off and use it on a new task. Compare performance after different combinations of records, practitioner coaching and practical rehearsal. Use an independent work product or test of the engineered system to check whether the recovered reasoning transfers.
   ],
   literature-items: (
     [Polanyi (1966), _The Tacit Dimension_],
@@ -2763,7 +2528,7 @@
   reflection-list: (
     [Identify a capability in your domain that is currently held in the tacit knowledge of a small number of senior practitioners. What is your institution's capacity to reproduce it after they retire?],
     [Design the institutional practice that would preserve a capability against the retirement of its holders.],
-    [Saturn V was exhaustively documented yet could not be reproduced, because the archive captured the *what* and not the tacit *how*. Identify a capability in your institution whose documentation might be giving false reassurance — and describe what the paperwork is failing to capture.],
+    [Which part of a legacy design could be understood from records, and which part would require a demonstration or test? Define what a successor would need to do to demonstrate the distinction.],
   ),
   approaches: (
     during: (
