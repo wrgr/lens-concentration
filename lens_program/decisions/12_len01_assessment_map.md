@@ -4,7 +4,7 @@
 
 The [syllabus](../syllabi/LEN01_Principles_Syllabus.docx) lists the seven course learning objectives (CLOs) and the assignments that assess them directly. This record connects those objectives to the 27 module learning outcomes (MLOs) in the seven module hubs. The [October module sequence](10_len01_seven_module_authoring.md) is unchanged. The December gradebook replaces the earlier A1/A2 labels and point allocations.
 
-Each MLO has one primary assignment. Seven projects assess 25 MLOs. The Lee annotation assesses MLO 1.2 and the final reflection assesses MLO 7.4. The other 14 assignments reinforce the indicated outcomes. One assignment may address several outcomes, but its points count once. Discussions and case practice carry no separate grade.
+Each MLO has one primary assignment. Seven projects assess 24 MLOs. The Week 1 reflection assesses MLO 1.4. The Lee annotation assesses MLO 1.2 and the final reflection assesses MLO 7.4. The other 13 assignments reinforce the indicated outcomes. One assignment may address several outcomes, but its points count once. Discussions and case practice carry no separate grade.
 
 ## Course objectives
 
@@ -40,33 +40,33 @@ PLO 2.2; PLO 2.3
 
 ## Assessment schedule
 
-Projects contribute 68 points, reflections 14, annotations 14 and check-ins 4. The check-in windows overlap modules. Each meeting appears once under the module whose decision it reinforces.
+Projects contribute 68 points, reflections 14, annotations 14 and check-ins 4. The Week 2 project combines both parts of the inventory and application. Reflections are due the first Sunday of each module. Both notes and the reply are due the second Wednesday, except Sunday of Week 8 in Module 4. The check-in windows overlap modules. Each meeting appears once under the module whose decision it reinforces.
 
 | Week(s) | Graded assignment | Points | MLO → CLO | Evidence |
 | --- | --- | ---: | --- | --- |
-| 1 | Module 1 Annotation — Defining Learning Engineering | 2 | 1.2 → 1 | Primary |
-| 2 | Module 1 Project — How Learning Engineering Succeeds or Fails | 8 | 1.1 → 1, 1.3 → 1, 1.4 → 1 | Primary |
-| 2 | Module 1 Reflection — What Should Be Engineered? | 2 | 1.1 → 1, 1.3 → 1 | Reinforcement |
-| 3 | Module 2 Annotation — Cognitive Load and Feedback | 2 | 2.1 → 4 | Reinforcement |
+| 1 | Module 1 Reflection — How Learning Engineering Succeeds or Fails | 2 | 1.4 → 1 | Primary |
+| 2 | Module 1 Project — Domain Expertise Inventory and Problem Application | 8 | 1.1 → 1, 1.3 → 1 | Primary |
+| 2 | Module 1 Annotation — Defining Learning Engineering | 2 | 1.2 → 1 | Primary |
+| 3 | Module 2 Reflection — Learning Barrier or Work Condition? | 2 | 2.2 → 4 | Reinforcement |
 | 4 | Module 2 Project — Design the Learning Engineering Task | 10 | 2.1 → 4, 2.2 → 4, 2.3 → 4, 2.4 → 4 | Primary |
-| 4 | Module 2 Reflection — Learning Barrier or Work Condition? | 2 | 2.2 → 4 | Reinforcement |
-| 5 | Module 3 Annotation — Sociotechnical Interfaces | 2 | 3.1 → 2 | Reinforcement |
+| 4 | Module 2 Annotation — Cognitive Load and Feedback | 2 | 2.1 → 4 | Reinforcement |
+| 5 | Module 3 Reflection — Make a Handoff Visible | 2 | 3.1 → 2 | Reinforcement |
 | 6 | Module 3 Project — Map the System and Decisions | 10 | 3.1 → 2, 3.2 → 2, 3.3 → 3, 3.4 → 3 | Primary |
-| 6 | Module 3 Reflection — Make a Handoff Visible | 2 | 3.1 → 2 | Reinforcement |
+| 6 | Module 3 Annotation — Sociotechnical Interfaces | 2 | 3.1 → 2 | Reinforcement |
 | 4–6 | Individual Check-in 1 — Locate the Decision Before the Build | 2 | 3.3 → 3 | Reinforcement |
-| 7 | Module 4 Annotation — Evidence for Automated Scoring | 2 | 4.1 → 5 | Reinforcement |
+| 7 | Module 4 Reflection — When a Measure Misses Capability | 2 | 4.3 → 5 | Reinforcement |
+| 8 | Module 4 Annotation — Evidence for Automated Scoring | 2 | 4.1 → 5 | Reinforcement |
 | 9 | Module 4 Project — Plan the Evidence and Evaluation | 10 | 4.1 → 5, 4.2 → 5, 4.3 → 5, 4.4 → 5 | Primary |
-| 9 | Module 4 Reflection — When a Measure Misses Capability | 2 | 4.3 → 5 | Reinforcement |
-| 10 | Module 5 Annotation — Learning from Design | 2 | 5.3 → 5 | Reinforcement |
+| 10 | Module 5 Reflection — What Would Change the Design? | 2 | 5.3 → 5 | Reinforcement |
 | 11 | Module 5 Project — Build and Revise the Prototype | 10 | 5.1 → 5, 5.2 → 4, 5.3 → 5 | Primary |
-| 11 | Module 5 Reflection — What Would Change the Design? | 2 | 5.3 → 5 | Reinforcement |
-| 12 | Module 6 Annotation — Human Review and Overreliance | 2 | 6.3 → 7 | Reinforcement |
+| 11 | Module 5 Annotation — Learning from Design | 2 | 5.3 → 5 | Reinforcement |
+| 12 | Module 6 Reflection — Observation, Inference, and the Next Test | 2 | 6.1 → 5 | Reinforcement |
 | 10–12 | Individual Check-in 2 — Check the Evidence Before Evaluation | 2 | 5.3 → 5 | Reinforcement |
 | 13 | Module 6 Project — Evaluate and Refine the Solution | 10 | 6.1 → 5, 6.2 → 5, 6.3 → 7, 6.4 → 5 | Primary |
-| 13 | Module 6 Reflection — Observation, Inference, and the Next Test | 2 | 6.1 → 5 | Reinforcement |
-| 14 | Module 7 Annotation — Tracing Design Decisions | 2 | 7.2 → 7 | Reinforcement |
+| 13 | Module 6 Annotation — Human Review and Overreliance | 2 | 6.3 → 7 | Reinforcement |
+| 14 | Module 7 Reflection — Revisit Your Week 1 Reflection | 2 | 7.4 → 5 | Primary |
 | 15 | Module 7 Project — Brief the Decision Makers | 10 | 7.1 → 6, 7.2 → 7, 7.3 → 5 | Primary |
-| 15 | Module 7 Reflection — Revisit the Opening Essay | 2 | 7.4 → 5 | Primary |
+| 15 | Module 7 Annotation — Tracing Design Decisions | 2 | 7.2 → 7 | Reinforcement |
 
 ## Primary evidence by module
 
@@ -76,10 +76,10 @@ Module 3 separates the system model (CLO 2) from the lifecycle analysis (CLO 3).
 
 | MLO → CLO | Module learning outcome | Primary assessment | Rubric criterion |
 | --- | --- | --- | --- |
-| MLO 1.1 → CLO 1 | Explain how the distinction between a capability problem and an instructional problem determines what gets engineered. | Module 1 Project | Analysis of the successful case · Analysis of the unsuccessful case |
+| MLO 1.1 → CLO 1 | Explain how the distinction between a capability problem and an instructional problem determines what gets engineered. | Module 1 Project | Domain and problem · Application and next decision |
 | MLO 1.2 → CLO 1 | Distinguish learning engineering from neighboring fields using its practices, disciplinary sources, and iterative approach. | Module 1 Annotation | Overall Module Contribution |
-| MLO 1.3 → CLO 1 | Apply the LENS definition of capability to a documented case by deriving measurable requirements for human action, system performance, their interface and the overall result. | Module 1 Project | Analysis of the successful case · Analysis of the unsuccessful case |
-| MLO 1.4 → CLO 1 | Compare the conditions supporting capability development in a successful case with those in a contrasting failure. | Module 1 Project | Conditions synthesis |
+| MLO 1.3 → CLO 1 | Apply the LENS definition of capability to a documented case by deriving measurable requirements for human action, system performance, their interface and the overall result. | Module 1 Project | Measurable requirements · Application and next decision |
+| MLO 1.4 → CLO 1 | Compare the conditions supporting capability development in a successful case with those in a contrasting failure. | Module 1 Reflection | Reflection on evidence and practice |
 
 ### Module 2 · What the Science of Learning Contributes · Weeks 3–4
 
