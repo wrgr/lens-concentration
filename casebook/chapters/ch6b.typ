@@ -24,17 +24,17 @@
   epigraph-source: "An observation recurring across the chapter's cases.",
 )
 
-#phase-mark("Before the event — prevention")
+// The chapter divider introduces prevention. Start directly with the first case.
 
 // ---- Case 173 — navy-subsafe-requirements-as-a-non ----
 #case(
   number: 173,
   slug: "navy-subsafe-requirements-as-a-non",
-  title: "Navy SUBSAFE — Requirements as a Non-Negotiable Sustainment Deliverable",
+  title: "Navy SUBSAFE — Training and Assurance Across the Fleet Lifecycle",
   year: "1963 – present",
   domains-list: ("naval engineering", "defense", "safety certification"),
   modes-code: "GKH",
-  impact: "From 1915 to 1963 the U.S. Navy lost 16 submarines to non-combat causes; since 1963 it has lost one — USS Scorpion — which was not SUBSAFE-certified. The Columbia Accident Investigation Board cited SUBSAFE as a model NASA could emulate",
+  impact: "The Navy coupled recurring training with evidence-based certification. It reported one submarine loss after 1963, USS Scorpion, which was outside SUBSAFE certification.",
   kind: "intervention",
   scale: "big",
   evidence-source: "investigation",
@@ -42,146 +42,46 @@
   lens-anchor: "D1/PT3",
   leo-anchor: "LEO-1, LEO-4",
   summary: [
-    USS Thresher was lost with 129 aboard on April 10, 1963. Within
-    fifty-four days the U.S. Navy created SUBSAFE — a program that
-    certifies design, material, fabrication, and testing for every
-    component inside the submarine's watertight-integrity boundary and
-    its safe-recovery systems. The requirements were issued by
-    December 20 of that same year. The program demands what it calls
-    "Objective Quality Evidence" for every step — verifiable fact, not
-    probabilistic assessment — and pairs that with annual training and
-    recurring audits across the entire fleet lifecycle. The documented
-    result is a step-change in non-combat submarine loss rates: 16
-    losses across the 48 years before SUBSAFE; one loss (USS Scorpion,
-    not SUBSAFE-certified) across the 63 years since. The Columbia
-    Accident Investigation Board cited SUBSAFE in 2003 as one of three programs
-    that could be models for NASA. The honest hedge survives: the zero-loss
-    record is correlational across decades with many co-varying
-    factors — submarine design, reactor maturity, operating procedures,
-    intelligence environment — and SUBSAFE's own program literature
-    notes that the requirements can look "excessive." The case is the
-    archetype of treating capability requirements as a recurring,
-    auditable, non-waiverable deliverable across the entire system
-    lifecycle, with the hedges that decades-long
-    capability-engineering claims have to carry.
+    After losing USS Thresher and all 129 people aboard in 1963, the U.S. Navy created SUBSAFE to certify submarine watertight integrity and recovery from flooding. Personnel review procedures and study past mishaps annually, and recurring audits check the work, records and corrective actions needed for continued certification. The Navy reported 16 non-combat losses between 1915 and 1963 and one subsequent loss, USS Scorpion, which was uncertified. This aggregate historical comparison does not isolate the effects of training or certification.
   ],
   sections: (
-    [
-      USS Thresher, the lead boat of a new class of U.S. nuclear attack
-      submarines, was lost on April 10, 1963 during post-overhaul
-      sea trials off Cape Cod. All 129 aboard died. The investigation
-      identified a likely sequence — silver-brazed piping joint
-      failure, flooding, electrical fault that scrammed the reactor,
-      inability to blow ballast tanks fast enough to recover — that
-      pointed not to a single defective component but to a gap in the
-      whole way the fleet certified the watertight-integrity
-      boundary and the systems for recovering from a flooding casualty.#cn()
-    ],
-    [
-      The Navy's response was institutional speed of an unusual
-      order. SUBSAFE was created within fifty-four days of the loss;
-      formal requirements were issued by December 20, 1963. The
-      program scopes itself to two things: the watertight-integrity
-      boundary (every component that holds back seawater at depth),
-      and the safe-recovery systems (the ballast-blow and propulsion
-      systems that get a boat to the surface if flooding starts).
-      Inside that scope it demands certification of design,
-      material, fabrication, testing, and configuration control —
-      with what the program calls "Objective Quality Evidence"
-      attached at every step. That phrase is the cultural artifact the program rests on: verifiable fact, not
-      probabilistic assessment, is what the certification rests on.#cn()
-    ],
-    [
-      What makes SUBSAFE a sustainment intervention rather than a
-      design intervention is the lifecycle discipline. Annual
-      training across the fleet, recurring audits at shipyards and
-      tenders, change-control on every modification, and a culture
-      that treats requirements as non-waiverable artifacts the
-      program-management chain cannot trade away under schedule
-      pressure. The certification is not done at launch; it is the
-      condition of being allowed to dive. Each overhaul re-engages
-      the certification process. The cost is real — the program's
-      own histories concede the requirements can look "excessive" —
-      and the program treats that cost as the price of the
-      capability the certification produces.#cn()
-    ],
-    [
-      The documented outcome is one of the cleanest before/after
-      records in the safety-engineering literature. From 1915 to
-      1963 the Navy lost 16 submarines to non-combat causes
-      (collision, flooding, equipment failure, fire). Since 1963 it
-      has lost one — USS Scorpion in 1968, the only post-1963 loss
-      that was not SUBSAFE-certified. In 2003 the Columbia Accident
-      Investigation Board, examining the loss of the Space Shuttle
-      Columbia, cited SUBSAFE in its final report as one of three independent safety programs whose practices yielded lessons NASA should weigh in redesigning its own organization. The endorsement comes from a board examining a different catastrophic-system domain — and one chaired by a Navy admiral, with the commander of the Naval Safety Center among its members.#cn()
-    ],
-    [
-      The hedge has to survive into the case. The zero-loss record
-      since 1963 is correlational across more than six decades and
-      many co-varying factors: submarine design generations, reactor
-      maturity, training systems, operating procedures, intelligence
-      environment, the absence of certain operational stressors that
-      the Cold War sometimes produced. Attributing the entire
-      outcome to SUBSAFE alone overstates what the evidence can
-      support. What the evidence does support is that the
-      *program* — the requirements discipline, the Objective Quality
-      Evidence standard, the lifecycle audit cycle, the
-      non-waiverable culture — has been a defining feature of the
-      capability since 1963, and has survived endorsement by an
-      independent investigation in a different domain. The case
-      teaches the requirements-as-sustainment-deliverable form at
-      its strongest, with the honest hedge that decades-long
-      capability claims have to carry.#cn()
-    ],
+    [USS Thresher was lost on 10 April 1963 during post-overhaul sea trials. The loss exposed a need for systematic assurance of watertight integrity and the ability to recover from flooding. SUBSAFE’s initial requirements were issued that year.#cn()],
+    [Personnel document the design, material, fabrication, testing and configuration controls within the certified boundary. Objective Quality Evidence records what was done and verified. This documentation supports a decision about unrestricted operation, with controls for maintaining certification after alterations or maintenance.#cn()],
+    [Annual training for people working on SUBSAFE combines procedure review with cases of past failure, including the loss of Thresher. Recurring audits surface gaps in execution and documentation. Program managers cannot alter requirements unilaterally. The independent technical authority and compliance organization must approve tailoring.#cn()],
+    [In 2003, Rear Adm. Paul Sullivan reported 16 non-combat submarine losses from 1915 to 1963 and one after SUBSAFE began. Scorpion was uncertified, and Sullivan judged its apparent loss mechanism outside the program’s scope. NAVSEA later reported that no certified submarine had been lost. The comparison lacks operational exposure denominators and spans changes in vessels, procedures and operating conditions.#cn()],
+    [The Columbia Accident Investigation Board examined SUBSAFE as one of three examples of managing high-risk operations. Its comparison highlighted independent technical authority, verification and safety culture. The report also identified differences between the submarine and spaceflight settings, which matter for transfer.#cn()],
   ),
   beats: (
-    "USS Thresher lost April 1963 with 129 aboard; investigation traces the gap to certification of the watertight-integrity boundary",
-    "SUBSAFE created within 54 days; formal requirements issued by December 20 1963",
-    "'Objective Quality Evidence' — verifiable fact, not probabilistic assessment — at every certification step; annual training and recurring audits",
-    "Non-combat losses: 16 in the 48 years before; one (Scorpion, uncertified) in the 63 years since; Columbia Accident Investigation Board endorsement",
-    "Zero-loss record is correlational across many co-varying factors over decades; hedge preserved",
+    "Thresher’s loss prompted formal assurance of watertight integrity and flood recovery",
+    "Certification depends on traceable objective quality evidence",
+    "Annual procedure and mishap training reinforces recurring audits",
+    "Historical loss counts cannot isolate effects of SUBSAFE",
+    "The Columbia board examined independent technical authority as a possible model",
   ),
   approaches: (
     during: (
-      [Scope the certification boundary tightly — for SUBSAFE, the watertight-integrity boundary and the safe-recovery systems — so the discipline is enforceable, not aspirational across an undifferentiated whole.],
-      [Make "Objective Quality Evidence" the cultural standard: verifiable fact at every certification step, not probabilistic assessment, and not signature-without-evidence.],
-      [Treat the requirements as non-waiverable artifacts the program-management chain cannot trade away under schedule pressure; the program's resistance to waivers is the program.],
+      [Define the safety boundary and the evidence reviewers need for each decision.],
+      [Use procedure review and past mishaps to practice detecting configuration errors.],
     ),
     after: (
-      [Operate the lifecycle discipline as the program: annual training, recurring audits, change-control on every modification, certification re-engaged at each overhaul.],
-      [Carry the correlational hedge in any communication of the outcome record; a decades-long zero-loss record across co-varying factors is the strongest available evidence the program works, not closed proof.],
-      [Treat external endorsement (Columbia Accident Investigation Board) as a teaching artifact about the *form* of the program, transferable to other catastrophic-system domains under their own scope discipline.],
+      [Audit work and records, then track closure of identified deficiencies.],
+      [Evaluate personnel’s response to novel discrepancies and report fleet loss counts separately.],
     ),
   ),
   references: (
-    [NASA SMA (2006), "USS Thresher Lessons Learned" briefing — safety-message archive.],
-    [Rear Admiral Paul E. Sullivan, statement to House Science Committee (2003), NASA/Columbia archive — primary congressional record on SUBSAFE.],
-    [U.S. Navy NAVSEA, SUBSAFE program documentation — operating program publications.],
-    [Columbia Accident Investigation Board (2003), final report — Volume I, endorsement of SUBSAFE as a model for NASA.],
-    [MIT Press, "SUBSAFE: An Example of a Successful Safety Program" — book chapter (open access).],
+    [#link("https://www.govinfo.gov/content/pkg/CHRG-108hhrg90160/html/CHRG-108hhrg90160.htm")[Sullivan testimony, House Science hearing]],
+    [#link("https://www.govinfo.gov/content/pkg/CHRG-108hhrg90160/html/CHRG-108hhrg90160.htm")[Sullivan testimony, House Science hearing] · #link("https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20030066167.pdf")[Columbia Accident Investigation Board, Vol. I §7.3]],
+    [#link("https://www.govinfo.gov/content/pkg/CHRG-108hhrg90160/html/CHRG-108hhrg90160.htm")[Sullivan testimony, House Science hearing] · #link("https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20030066167.pdf")[Columbia Accident Investigation Board, Vol. I §7.3] · #link("https://www.navsea.navy.mil/Media/News/Article-View/Article/2417728/trfb-aces-audit/")[NAVSEA SUBSAFE audit report]],
+    [#link("https://www.govinfo.gov/content/pkg/CHRG-108hhrg90160/html/CHRG-108hhrg90160.htm")[Sullivan testimony, House Science hearing] · #link("https://www.navsea.navy.mil/Media/News/Article-View/Article/2417728/trfb-aces-audit/")[NAVSEA SUBSAFE audit report]],
+    [#link("https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20030066167.pdf")[Columbia Accident Investigation Board, Vol. I §7.3]],
   ),
-  quote: [Objective Quality Evidence — verifiable fact, not probabilistic assessment — is the cultural artifact the program is built on.],
-  quote-source: "Editors' synthesis of the SUBSAFE program literature.",
+  quote: [Safety evidence has to survive changes in people, equipment and configuration.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    SUBSAFE is the archetype of treating capability requirements
-    as a recurring, auditable, non-waiverable deliverable across
-    the entire system lifecycle. The before/after non-combat-loss
-    record is one of the cleanest in safety engineering — and
-    correlational across many co-varying factors over six decades.
-    The hedge is part of the case.
+    SUBSAFE deliberately sustains a workforce’s ability to produce and judge safety evidence. Training reinforces the procedures and reasons for them. Audits and technical authority give personnel a way to turn that judgment into corrective action.
   ],
   lens-approach: [
-    SUBSAFE is the canonical sustainment-engineering case
-    (induced 1.4; LENS D1/PT3). LENS uses it in Domain 1
-    (Systems Analysis) for the requirements-as-deliverable
-    discipline; in Domain 4 (Test and Evaluation) for the
-    Objective-Quality-Evidence standard and the
-    recurring-audit cycle; and in Domain 5 (Navigating
-    Sociotechnical Constraints) for the non-waiverable
-    culture that resists schedule pressure. Adjacent to the
-    nurse-ratios case (Case 11) at the requirements-becomes-
-    engineered layer, and to the WHO Surgical Checklist
-    (Case 23) at the mandatory-mechanism layer.
+    Ask technicians and reviewers to detect a realistic configuration mismatch and document a stop or correction. Check the trace from training through field performance, audit findings and closure. Treat those observations as closer evidence of workforce capability than the fleet’s historical loss count.
   ],
   literature-items: (
     [Sullivan (2003), House Science Committee statement],
@@ -189,11 +89,10 @@
     [Columbia Accident Investigation Board (2003), final report],
   ),
   reflection-list: (
-    [Identify a capability in your domain where the certification is done at launch and not re-engaged across the lifecycle. What is the analog of SUBSAFE's annual training and recurring audit — and what is the resistance to it?],
-    [Specify what "Objective Quality Evidence" would mean in your context: verifiable fact at every step rather than signature-without-evidence. Which steps in your current process would not survive that standard?],
-    [SUBSAFE's outcome record is correlational across many co-varying factors. What is the minimum additional evidence you would require before treating a similar long-run record in your domain as evidence the program is what produced the outcome?],
+    [What evidence would show a technician can challenge a flawed certification under schedule pressure?],
   ),
   courses: ("LEN 1", "LEN 5", "LEN 7"),
+  scope-limit: [The evidence documents the program’s training and assurance design. The fleet record cannot separate their effects from other changes, and the program applies to defined safety boundaries.],
 )
 
 // ---- Case 174 — y2k-remediation-the-aging-system ----
@@ -521,112 +420,40 @@
   year: "1982",
   domains-list: ("healthcare", "industrial"),
   modes-code: "GN",
-  impact: "The founding U.S. corporate crisis-management case; produced tamper-evident packaging regulation and modern recall practice",
-  diagram: dgm.dgm-stat(
-    "31M",
-    "bottles recalled · ~$100M cost",
-    micro: "the pre-committed institutional credo became operational under stress",
-    caption: "Tylenol — values pre-committed in writing, executed under crisis",
-  ),
+  impact: "Seven people died. A nationwide capsule recall and new FDA packaging requirements followed.",
+  diagram: dgm.dgm-stat("31M", "bottles of capsules recalled nationwide", micro: "tablets remained available", caption: "The nationwide capsule recall"),
   kind: "intervention",
   summary: [
-    In 1982, seven people in the Chicago area died after taking Tylenol
-    capsules laced with potassium cyanide. Not knowing who was responsible
-    or how widespread the tampering was, Johnson & Johnson recalled every bottle of Tylenol capsules nationwide — 31 million bottles, at a cost of roughly \$100 million — suspended advertising, and engaged openly with the FBI
-    and FDA. The response was unprecedented in U.S. corporate practice, and
-    it was a direct application of the J&J Credo, written in 1943, which
-    had pre-specified that the company's first responsibility was to its
-    customers. The reform that followed reshaped consumer packaging
-    worldwide — tamper-evident seals and blister packs — and the FDA issued
-    tamper-resistant-packaging rules within months. Tylenol climbed back to a 30 percent share by mid-1983 and to its pre-crisis 35 percent by year's end.
+    Seven Chicago-area residents died in 1982 after taking cyanide-laced Extra-Strength Tylenol capsules. The initial withdrawal targeted implicated lots and widened to capsules nationwide. Tablets remained available as a substitute. Johnson & Johnson CEO James Burke credited the company’s Credo with helping him make the case for a costly response. FDA’s subsequent packaging rules created a visible signal of potential tampering, which consumers could act on.
   ],
   sections: (
-    // -- Background --
-    [
-      Johnson & Johnson's corporate Credo, written in 1943, pre-specified
-      that the company's first responsibility was to the patients and
-      consumers who used its products, ahead of shareholders. For four
-      decades it was a statement of values; in 1982 it became an
-      operational decision rule under extreme pressure. The ordering was
-      explicit — customers ahead of shareholders — which is precisely the
-      ranking that crisis pressure inverts, so committing to it in advance
-      pre-decided the hardest trade-off before it had to be faced.#cn()
-    ],
-    // -- The Intervention --
-    [
-      After seven people in the Chicago area died from Tylenol capsules
-      laced with potassium cyanide, and with the source and scope of the
-      tampering unknown, Johnson & Johnson recalled every bottle of Tylenol capsules nationwide — about 31 million bottles, at a cost near \$100 million —
-      suspended all advertising, and engaged publicly with the FBI and FDA
-      rather than minimizing exposure. Recalling nationwide despite the
-      tampering being known only in Chicago was the decisive choice — it
-      treated the unknown scope as a reason to protect every customer rather
-      than as room to limit the company's own exposure.#cn()
-    ],
-    // -- How It Worked --
-    [
-      The decisive element was a commitment made in writing beforehand.
-      Because the Credo had already decided, decades earlier, that the
-      customer came first, the 1982 leadership did not have to improvise an
-      ethical calculus under crisis — it executed a pre-made decision. CEO
-      James Burke later credited the Credo with making clear "exactly what
-      we were all about" the moment the deaths occurred. Pre-commitment
-      worked because it moved the decision out of the moment of maximum
-      pressure — when fear and legal caution push hardest toward
-      minimization — and into a calmer time when the right ordering could be
-      set down without that distortion.#cn()
-    ],
-    // -- The Evidence --
-    [
-      The response, without precedent in U.S. corporate practice, preserved public trust: Tylenol climbed from an 8 percent share back to 30 percent by mid-1983 and to its pre-crisis 35 percent by year's end, despite the enormous short-term cost. The case became the canonical
-      positive example in business education of crisis response driven by
-      capability commitment rather than legal minimization. The market
-      recovery is what makes the case persuasive rather than merely
-      admirable — the \$100 million spent protecting customers was repaid in
-      the trust that brought them back, so the pre-committed choice proved
-      sound on its own terms.#cn()
-    ],
-    // -- What Transferred --
-    [
-      The reform reshaped consumer-product packaging worldwide —
-      tamper-evident seals, blister packs, and caplet forms became standard
-      — and the FDA promulgated tamper-resistant-packaging regulations
-      within months. The deeper transfer is the principle that values must
-      be pre-committed in writing to be operational under stress, not
-      invented in the moment. The packaging reform and the decision-rule
-      principle are the two layers of the transfer — one a physical
-      safeguard against the specific threat, the other an institutional
-      safeguard against the improvisation that crisis invites.#cn()
-    ],
+    [Johnson & Johnson’s Credo puts responsibility to users ahead of shareholders. This statement of priorities was available to executives as they confronted an uncertain threat. Burke’s retrospective account is evidence of how he understood its role.#cn()],
+    [McNeil’s contemporary notice describes the initial lot recall and tells capsule users to switch to tablets until tamper-resistant packaging is available. By 5 October the recall had expanded nationwide to roughly 31 million bottles of capsules. The recall did not remove every Tylenol formulation.#cn()],
+    [The response combined product withdrawal, public communication, an exchange for tablets and redesigned packaging. Burke later described the Credo as support for committing resources. The record supports a leadership account and an observable sequence of actions. It does not separate the Credo’s contribution from the other actions.#cn()],
+    [FDA’s rulemaking history connects the November 1982 requirements to the Chicago poisoning. Its goal was visible evidence of a breach. FDA also records later deaths and stronger rules, showing why the initial packaging change cannot be treated as eliminating tampering risk.#cn()],
+    [The case gives a basis for designing a crisis exercise. A decision team can rehearse escalation and withdrawal under incomplete evidence, while distribution partners and consumers test whether warnings clearly distinguish affected products and what to do. Those exercises would be new evidence about readiness, separate from the historical recall.#cn()],
   ),
   beats: (
-    "The 1943 Credo pre-specified customers ahead of shareholders, ranking the trade-off crisis pressure inverts",
-    "J&J recalled 31 million bottles nationwide and engaged openly with regulators despite localized tampering",
-    "Pre-committed values moved the hardest decision out of the moment of maximum pressure",
-    "Market share back to 30 percent by mid-1983 and to 35 percent by year's end; trust repaid the hundred million spent protecting customers",
-    "Tamper-evident packaging became standard and pre-committed values emerged as the deeper institutional principle",
+    "Seven Chicago-area deaths followed ingestion of contaminated capsules",
+    "McNeil expanded a lot withdrawal to a national capsule recall",
+    "Tablets remained available as an alternative",
+    "FDA issued tamper-resistant packaging requirements in November 1982",
+    "Later tampering exposed remaining weaknesses",
   ),
   references: (
-    [Edmondson, A. (2018), _The Fearless Organization_ — pre-committed values under stress.],
-    [Kaplan, T. (2014), _The Tylenol Crisis_ — the recall and corporate response.],
-    [James Burke (J&J CEO), in _Lasting Leadership_ (Wharton) — the Credo quote.],
-    [Greyser, S., _Johnson & Johnson: The Tylenol Tragedy_ (HBS case, 1992) — market recovery and crisis management.],
-    [FDA Final Rule on Tamper-Resistant Packaging (1982) — the packaging reform.],
+    [#link("https://www.jnj.com/our-credo")[Johnson & Johnson, Our Credo]],
+    [#link("https://www.fbi.gov/history/field-office-histories/chicago")[FBI Chicago history, Tylenol murders] · #link("https://copywritinginstitute.info/products/hodson/greatest/GSLAT.pdf")[McNeil October 8, 1982 notice, reproduced] · #link("https://media.defense.gov/2019/Apr/11/2002115516/-1/-1/0/52PUBLICRES.PDF")[U.S. Air Force case study, Public Response to Terrorism]],
+    [#link("https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/")[Burke’s account, reported in Lasting Leadership]],
+    [#link("https://www.govinfo.gov/content/pkg/FR-1998-11-04/pdf/98-29363.pdf")[FDA Federal Register, tamper-evident packaging rule history]],
+    [#link("https://copywritinginstitute.info/products/hodson/greatest/GSLAT.pdf")[McNeil October 8, 1982 notice, reproduced] · #link("https://www.govinfo.gov/content/pkg/FR-1998-11-04/pdf/98-29363.pdf")[FDA Federal Register, tamper-evident packaging rule history]],
   ),
-  quote: [The credo made it very clear at that point exactly what we were all about. It gave me the ammunition I needed to persuade shareholders and others to spend the \$100 million on the recall.],
-  quote-source: "James Burke (Johnson & Johnson CEO) — closing sentence quoted in Lasting Leadership (Wharton); opening lead is the editors' paraphrase",
+  quote: [A recall depends on people knowing which product is affected and what to do next.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Tylenol is the canonical positive case for institutional response
-    to crisis. The capability that mattered was the pre-specified institutional commitment in the Credo. The crisis
-    decision had been made decades earlier; in 1982 it was executed.
-    The case is the strongest evidence in the business-ethics dataset
-    that values must be pre-committed in writing to be operational
-    under stress.
+    The observable intervention was a combination of recall, communication and packaging. Burke’s account supplies a plausible decision mechanism. Performance evidence would ask whether a team could use that commitment to coordinate a safe response under new conditions.
   ],
   lens-approach: [
-    LENS uses Tylenol in LEN 7 as the primary positive case for institutional governance under crisis and in LEN 10 (capstone) as a
-    worked example of pre-committed capability that executed under
-    operational pressure.
+    As a prospective learning engineering exercise, rehearse recall decisions with incomplete information. Measure escalation speed, correct product identification and response coverage. Check consumer comprehension and access to safer alternatives. Compare performance across scenarios with and without a practiced decision protocol.
   ],
   literature-items: (
     [Kaplan (2014), _The Tylenol Crisis_],
@@ -634,20 +461,16 @@
     [Greyser, HBS case studies],
   ),
   reflection-list: (
-    [What is your institution's equivalent of the J&J Credo, and is it operational under crisis or aspirational?],
-    [Pre-commitment is hard to enforce later. Design the institutional architecture that makes a Tylenol-style response the only available option in the worst case.],
-    [J&J recalled nationwide while the tampering was known only in Chicago, treating unknown scope as a reason to protect everyone. Identify a decision in your domain where uncertainty currently licenses minimizing exposure, and write the pre-committed rule that would flip it toward protection instead.],
+    [Which observations would distinguish the influence of written values from the effect of practical recall procedures?],
   ),
   approaches: (
     during: (
-      [Pre-commit the hardest trade-off in writing before the crisis — rank customer safety ahead of shareholder exposure — so leadership executes a pre-made decision rather than improvising under pressure.],
-      [Set the rule in a calm period when fear and legal caution cannot distort the ordering, since those forces push hardest exactly when the decision must be made.],
-      [Make the commitment concrete enough to act on — a nationwide recall, open engagement with regulators — so unknown scope becomes a reason to protect everyone rather than room to limit exposure.],
+      [Rehearse recall and escalation decisions with uncertain scope.],
+      [Test instructions for distinguishing products and exchanging affected stock.],
     ),
     after: (
-      [Pair the institutional decision rule with a physical safeguard against the specific threat (tamper-evident packaging) so the response addresses both the improvisation problem and the vulnerability.],
-      [Treat the preserved trust and market recovery as the measure that the pre-committed choice was sound, not merely admirable, and document it to defend the principle internally.],
-      [Embed the commitment durably enough that it survives leadership turnover, so the next crisis meets the same pre-decided rule rather than a fresh improvisation.],
+      [Measure public comprehension, timeliness and distribution coverage.],
+      [Investigate whether a visible packaging breach is recognizable across users and conditions.],
     ),
   ),
   courses: ("LEN 10", "LEN 7", "LEN 6",),
@@ -655,6 +478,10 @@
   induced-anchor: "4.4",
   lens-anchor: "D5/PT3",
   leo-anchor: "LEO-5",
+  competing-readings: (
+    [Burke emphasized the Credo. The contemporaneous record also documents agency warnings, product substitution and practical distribution actions.],
+  ),
+  scope-limit: [Market recovery, where cited, is a commercial outcome influenced by multiple changes. It does not establish the effect of the Credo or document workforce learning.],
 )
 
 // ---- Case 177 — ciras-confidential-incident-reporting ----
@@ -1066,7 +893,7 @@
   year: "2020 – 2023",
   domains-list: ("public health", "pandemic response", "data infrastructure"),
   modes-code: "GK",
-  impact: "Launched 22 January 2020 by two researchers and became the world's de facto epidemiological reference for the COVID-19 pandemic: peak single-day usage above 4.6 billion data requests (29 March 2020), over 226 billion feature-layer requests and 3.6 billion page views by June 2022 per the peer-reviewed record; governments, newsrooms, and researchers built directly on its openly published data; 2022 Lasker-Bloomberg Public Service Award; ceased data collection 10 March 2023",
+  impact: "The dashboard made reported COVID-19 data available worldwide from January 2020 through March 2023. Its creators report 226 billion feature-layer requests by June 2022.",
   kind: "intervention",
   scale: "big",
   evidence-source: "peer-reviewed",
@@ -1075,169 +902,46 @@
   leo-anchor: "LEO-4",
   coi: "Contribution: an editor leads the Johns Hopkins APL group that contributed engineering support to this system; the editor was not personally involved in the build. Included on the published peer-reviewed record and independent recognition.",
   summary: [
-    On 22 January 2020 — one day after the United States reported
-    its first COVID-19 case — Lauren Gardner's Center for Systems
-    Science and Engineering (CSSE) at the Johns Hopkins Whiting
-    School, with graduate student Ensheng Dong, launched a public
-    dashboard tracking reported COVID-19 cases in near-real time
-    (Dong, Du & Gardner, _The Lancet Infectious Diseases_, published
-    online February 2020). What began as a manually curated map
-    became within weeks the world's de facto epidemiological
-    reference: billions of data requests per day at peak, an
-    underlying GitHub repository that by press accounts became one
-    of the most-forked data repositories on the platform, and
-    governments, newsrooms, and researchers building directly on
-    its openly published data. The engineering story is the case:
-    manual curation was replaced by a semi-automated pipeline with
-    anomaly detection; the Johns Hopkins Applied Physics Laboratory
-    (APL) partnered with CSSE on pipeline scaling, validation, and
-    anomaly-detection engineering; and the university stood up the
-    Coronavirus Resource Center (CRC, March 2020), joining medicine,
-    public health, and engineering to add testing, hospitalization,
-    vaccine, and equity data layers. The hedge is preserved throughout: the dashboard is simultaneously a success
-    case and evidence of the system gap it filled — for much of
-    2020 no government source operated at its speed or completeness,
-    and its sustainment was never structural. Independent
-    recognition: the 2022 Lasker-Bloomberg Public Service Award to
-    Gardner. The CRC ceased data collection on 10 March 2023.
-    The COI render under the title (an editor leads an APL group
-    that contributed engineering support) is binding.
+    Johns Hopkins researchers launched a public COVID-19 dashboard on 22 January 2020. A manually updated prototype became a semi-automated data pipeline with source selection, anomaly flags and human review. The project offers a case in building tools and workflows for human data curation at scale. Published usage and recognition document reach. They cannot tell us what users understood or whether their decisions improved.
   ],
   sections: (
-    [
-      When a novel pathogen emerges, the first institutional
-      casualty is measurement: case counts scattered across
-      national health ministries, provincial bulletins, and press
-      briefings, in inconsistent formats, on inconsistent cadences,
-      with no single place a decision-maker could look to see the
-      outbreak as it unfolded. On 22 January 2020, a day after the
-      first reported U.S. case, Gardner and Dong at JHU CSSE launched
-      what the team's own peer-reviewed retrospective calls the
-      first global real-time coronavirus surveillance system: an
-      interactive web dashboard, initially fed by hand from a
-      shared spreadsheet, publishing every number it displayed as
-      freely available open data.#cn()
-    ],
-    [
-      The engineering trajectory is the case's first contribution.
-      Manual curation could not survive the pandemic's growth
-      curve, and the team replaced it deliberately: trusted-source
-      identification and validation, autonomous web-scraping
-      collection, a curation layer built around an in-house
-      anomaly-detection service that flagged variations exceeding
-      configured thresholds for human review before publication,
-      and open data sharing through GitHub and hosted feature
-      layers. The Johns Hopkins Applied Physics Laboratory
-      partnered with CSSE on this build-out — the published
-      record credits APL with engineering support to pipeline
-      scaling, near-real-time processing, and anomaly detection,
-      with APL data scientists among the reviewers of flagged
-      discrepancies. The editors record here, with the adjacent
-      conflict disclosed under the title, their direct knowledge
-      that the Laboratory's engineering role in this transition
-      was substantially larger than the public record conveys —
-      closer to being responsible for the production pipeline
-      than "support." That assessment is editorial testimony,
-      not a published finding; the citations carry only what is
-      published. The system held under extraordinary load: a
-      peak of more than 4.6 billion requests in a single day
-      (29 March 2020), and over 226 billion feature-layer
-      requests by June 2022.#cn()
-    ],
-    [
-      The institutional trajectory is the second contribution. In
-      March 2020 the university stood up the Coronavirus Resource
-      Center, joining the engineering school's dashboard with the
-      schools of medicine and public health to add the data layers
-      the raw case map could not carry: testing rates,
-      hospitalization, vaccination, and — through its racial-data-
-      transparency work — a public accounting of which U.S. states
-      did and did not report race- and ethnicity-stratified data,
-      turning the absence of equity data into a visible,
-      trackable fact rather than a silent gap.#cn()
-    ],
-    [
-      The capability gap the dashboard exposed matters as much as the artifact itself. For much of 2020, a professor, her
-      graduate students, and a volunteer-plus-institutional
-      support network were faster and more complete than any
-      government source; the world's newsrooms and health agencies
-      cited a university web map because no national public-health
-      data infrastructure operated at decision speed. The 2022
-      Lasker-Bloomberg Public Service Award to Gardner is the
-      independent recognition of the intervention — and, read
-      carefully, an indictment of the vacuum that made a two-person
-      launch the global system of record.#cn()
-    ],
-    [
-      The ending preserves the hedge. The CRC ceased data
-      collection on 10 March 2023, as states slowed their
-      reporting cadences and federal tracking improved enough to
-      warrant the exit; the full data record from 22 January 2020
-      to 10 March 2023 remains freely available. The team's own
-      retrospectives name the fragility: heroic effort — students,
-      volunteers, and institutional partners substituting for
-      public infrastructure — was never a structural solution, and
-      the dashboard's success does not demonstrate that the next
-      pandemic will find its equivalent standing ready. The case
-      is a success case and evidence of the system gap it filled;
-      both readings are binding.
-    ],
+    [Different reporting agencies published confirmed cases on different schedules and at different geographical levels. The initial Johns Hopkins dashboard brought selected sources together and published the data openly. A contemporaneous paper compared the counts reported by the dashboard, WHO and China CDC.#cn()],
+    [The project team described automatic collection, a curation layer to flag anomalies and human review before publishing. Johns Hopkins’ Applied Physics Laboratory participated in this engineering effort. The documented capability was the curators’ ability to resolve reporting anomalies under sustained operational demand.#cn()],
+    [The Coronavirus Resource Center joined public health, medicine and engineering and expanded the scope of reporting. Users could view information and retrieve data. To use reported counts responsibly, they needed to understand changing case definitions, reporting delays and missing observations.#cn()],
+    [The creators’ retrospective reports 226 billion feature-layer requests and 3.6 billion page views by June 2022. These are different units. The Lasker Foundation honored Gardner in 2022 for the dashboard’s public service contribution. Reach and recognition are useful evidence about uptake and contribution. They do not measure comprehension or decision quality.#cn()],
+    [Johns Hopkins ended data collection on 10 March 2023 and maintains the archives. The transition shows why a successful crisis response still needs a plan for provenance, handoff and access after data collection stops.#cn()],
   ),
   beats: (
-    "Launched 22 January 2020 by Gardner and Dong at JHU CSSE, one day after the first reported U.S. case; every displayed number published as open data",
-    "Manual curation replaced by a semi-automated pipeline — scraping, validation, in-house anomaly detection with human review — built with APL engineering (a role the editors, conflict disclosed, record as larger than the public record conveys)",
-    "Coronavirus Resource Center (March 2020) joined medicine, public health, and engineering; added testing, hospitalization, vaccine, and race/ethnicity-transparency data layers",
-    "Peak single-day load above 4.6 billion requests; 226+ billion feature-layer requests by June 2022; 2022 Lasker-Bloomberg Public Service Award to Gardner",
-    "Ceased data collection 10 March 2023; hedge preserved — a success case that is simultaneously evidence of the public-infrastructure gap it filled; sustainment was never structural",
+    "The prototype compiled reports from sources with different formats and schedules",
+    "Automated collection and anomaly flags supported human curation",
+    "The Coronavirus Resource Center expanded reporting and public access",
+    "Usage and recognition document reach at scale",
+    "Data collection ended in March 2023 and archives remain available",
   ),
   approaches: (
     during: (
-      [Publish the evidence base itself, not just the visualization — open data with transparent sourcing let governments, newsrooms, and researchers build on the pipeline instead of duplicating it.],
-      [Engineer the transition off heroics early: replace manual curation with automated collection plus anomaly detection and human review before the growth curve makes the manual process fail publicly.],
-      [Instrument the gaps as deliberately as the counts — tracking which states reported race/ethnicity-stratified data made missing equity data a visible fact that could be pushed on, not a silent omission.],
+      [Record sources and revisions for each published data field.],
+      [Teach curators how to investigate flagged anomalies and escalate unresolved discrepancies.],
     ),
     after: (
-      [Name the vacuum in the retrospective: the peer-reviewed lessons-learned record states plainly what the system substituted for, so the success cannot be read as evidence the gap is closed.],
-      [Archive the full data record openly at shutdown so the three-year evidence base remains auditable and reusable after collection ends.],
-      [Convert the demonstrated capability into a structural requirement — the case's unresolved question is whether public-health data infrastructure at decision speed gets built and funded as infrastructure, or waits for the next volunteer build.],
-      [Commission the first-person account: the APL-CSSE production-pipeline build is a natural Practice Flywheel narrative for a future edition — the inside view of an iteration the public record undersells, told by the people who ran it and published under the same disclosure that governs this case.],
+      [Check whether users understand missing data and changes in reporting cadence.],
+      [Maintain a documented archive and a clear handoff plan.],
     ),
   ),
   references: (
-    [Dong, Du, & Gardner (2020), "An interactive web-based dashboard to track COVID-19 in real time," _The Lancet Infectious Diseases_ 20(5), 533 – 534, doi:10.1016/S1473-3099(20)30120-1.],
-    [Dong et al. (2022), "The Johns Hopkins University Center for Systems Science and Engineering COVID-19 Dashboard: data collection process, challenges faced, and lessons learned," _The Lancet Infectious Diseases_ 22(12), e370 – e376, doi:10.1016/S1473-3099(22)00434-0.],
-    [Johns Hopkins University Hub (10 March 2023), "Johns Hopkins COVID-19 data hub ends after three years" — Coronavirus Resource Center closure announcement.],
-    [Lasker Foundation (2022), Lasker-Bloomberg Public Service Award citation — "The COVID-19 Dashboard" (Lauren Gardner); companion award essay in _JAMA_.],
-    [NPR (10 February 2023), "As the pandemic ebbs, an influential COVID tracker shuts down."],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/32087114/")[Dong et al. 2020 launch and source comparison]],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/36057267/")[Dong et al. 2022 project retrospective]],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/36057267/")[Dong et al. 2022 project retrospective] · #link("https://coronavirus.jhu.edu/")[Johns Hopkins Coronavirus Resource Center archive]],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/36057267/")[Dong et al. 2022 project retrospective] · #link("https://laskerfoundation.org/winners/covid-19-dashboard/")[Lasker Foundation award citation]],
+    [#link("https://coronavirus.jhu.edu/")[Johns Hopkins Coronavirus Resource Center archive]],
   ),
-  quote: [All data collected and displayed are made freely available, initially through Google Sheets and now through a GitHub repository, along with the feature layers of the dashboard.],
-  quote-source: "Dong, Du & Gardner (2020), The Lancet Infectious Diseases.",
+  quote: [Publication at scale depends on judgment about when incoming data require review.],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    The JHU COVID-19 dashboard is the evidence-infrastructure
-    intervention case: a two-person launch that became the world's
-    epidemiological reference because it measured the thing
-    everyone needed measured, published the data openly, and
-    engineered its way off manual curation before scale broke it.
-    The binding hedge: it is simultaneously a success case and
-    proof of the public-infrastructure gap it filled — sustainment
-    was never structural, and the capability wound down in March
-    2023 with the gap's permanent closure still an open question.
-    COI under the title (editor leads an APL group that
-    contributed engineering support) is binding.
+    A public data product depends on a team able to interpret and reconcile reports under pressure. A second capability belongs to users, who must decide what a reported value supports. Evidence about the pipeline does not establish that second capability.
   ],
   lens-approach: [
-    The JHU COVID-19 dashboard is the evidence-infrastructure-at-
-    decision-speed case (induced 2.1; LENS D4/PT2). LENS uses it
-    in Domain 4 (Test and Evaluation) for building the measurement
-    the institution actually needs — trusted sourcing, anomaly
-    detection, human review, open publication — under real-time
-    load; in Domain 1 (Systems Analysis) for reading the
-    intervention as a diagnosis of the missing national data
-    infrastructure; and in Domain 5 (Navigating Sociotechnical
-    Constraints) for the racial-data-transparency layer that made
-    absent equity data a public, trackable fact. Pair with
-    failure-mode cases where institutions measured what was
-    convenient rather than what mattered. COI render is binding.
+    Give curators anomalies involving duplicate records and changed reporting definitions, and compare accuracy, correction time and escalation under different supports. Ask public-health users to interpret delayed or missing figures with and without provenance cues. These evaluations would test human capabilities that the dashboard traffic figures leave open.
   ],
   literature-items: (
     [Dong, Du & Gardner (2020), _The Lancet Infectious Diseases_, doi:10.1016/S1473-3099(20)30120-1],
@@ -1245,9 +949,8 @@
     [Lasker Foundation (2022), Lasker-Bloomberg Public Service Award citation],
   ),
   reflection-list: (
-    [Identify the measurement your institution would need on day one of a fast-moving crisis. Does it exist at decision speed today, or would a volunteer build have to substitute? What would the JHU-equivalent stopgap look like in your domain — and who would staff it?],
-    [The dashboard's pipeline paired automation with an anomaly-detection-plus-human-review gate before publication. Specify that gate for a data product you own: what thresholds flag an anomaly, who reviews, and what is the cost of publishing a wrong number at global scale?],
-    [The CRC tracked which states failed to report race/ethnicity-stratified data, making the gap itself a published metric. Choose a dataset in your domain with a known equity gap: what would it take to measure and publish the gap's extent, rather than footnoting its existence?],
+    [How would you test whether a dashboard user can distinguish zero from data that have not been reported?],
   ),
   courses: ("LEN 4", "LEN 9", "LEN 10"),
+  scope-limit: [Project-team reports substantiate the pipeline and reported usage. Independent comparative evidence is needed for claims about all government sources or effects on public learning and decisions.],
 )

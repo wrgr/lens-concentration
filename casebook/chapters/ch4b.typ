@@ -199,118 +199,55 @@
   year: "1954 – present",
   domains-list: ("defense",),
   modes-code: "TKN",
-  impact: "Zero reactor accidents in 60+ years of U.S. Naval nuclear operations; the most demanding nuclear operator training program in the world",
+  impact: "The Naval Nuclear Propulsion Program reports zero reactor accidents over more than 7,600 reactor-years as of 2025",
   diagram: dgm.dgm-rickover,
   kind: "intervention",
   summary: [
-    Admiral Hyman Rickover built a training and qualification culture for
-    the Naval Nuclear Propulsion Program that has produced zero reactor
-    accidents across more than 60 years and thousands of reactor-years of
-    operation, often in extreme conditions. Every nuclear-trained sailor
-    must pass rigorous qualification to zero-defect standards and
-    demonstrate competence in oral examination by senior nuclear-qualified
-    officers; the culture demands personal accountability, deep technical
-    mastery, and a questioning attitude that obliges operators to challenge
-    assumptions, including superiors'. The sharpest contrast in this book
-    is internal: the same Navy that ran the nuclear program to this
-    standard let surface-warfare training decay to CD-ROMs and paid for it
-    at Fitzgerald and McCain (Case 124). Same institution, two philosophies —
-    and the choice shows up in the casualty columns.
+    The U.S. Naval Nuclear Propulsion Program requires operators to demonstrate performance through formal education, practice in a land-based prototype or moored training ship, and qualification for assigned duties. Navy and Department of Energy documents describe written, practical and oral examinations for specified roles. In 2025, the program reported no reactor accidents over more than 7,600 reactor-years. The record documents a substantial qualification system alongside a long safety record. Selection, reactor design, maintenance, oversight and operating procedures also contributed to the conditions under which the program operated.
   ],
   sections: (
     // -- Background --
     [
-      In the early 1950s the U.S. Navy set out to put nuclear reactors
-      aboard ships and submarines — machines whose failure could be
-      catastrophic and irreversible, operated by young sailors far from any
-      help. The capability problem was absolute: there was no acceptable
-      accident rate, so the human operating system had to be engineered to
-      an extraordinary standard from inception. Because a reactor at sea
-      could not be evacuated or handed to outside experts, the operators
-      themselves had to be the entire margin of safety — a constraint that
-      forced training to a level no ordinary program would justify.#cn()
+      Naval nuclear propulsion requires personnel to operate, monitor and maintain reactors while at sea. Selection, plant design, procedural controls, oversight and preparation all form part of the safety system. Rickover helped establish the qualification system that prepares personnel for their assigned roles.#cn()
     ],
     // -- The Intervention --
     [
-      Admiral Hyman Rickover established a training and qualification regime
-      requiring every nuclear-trained officer and enlisted sailor to pass
-      demanding programs held to zero-defect standards. Operators must
-      demonstrate competence through oral examination by senior
-      nuclear-qualified officers, and the program embeds continuous
-      re-qualification rather than one-time certification. The oral board
-      tested understanding rather than recall, and the continuous
-      re-qualification meant competence had to be sustained rather than
-      banked once — so the standard governed the operator's whole career,
-      not just entry to it.#cn()
+      DOE describes six months at Nuclear Power School and six months of qualification at a land-based prototype or moored training ship for operators of naval propulsion plants. Navy requirements distinguish qualifications by role. Written, practical and oral examinations assess radiological controls and other required competencies as specified for a given duty.#cn()
     ],
     // -- How It Worked --
     [
-      The culture pairs technical mastery with a deliberately engineered
-      attitude: personal accountability and a mandatory questioning posture
-      in which operators are trained to challenge assumptions, including
-      those of superiors. Rickover's premise — that people, not
-      organizations or management systems, get things done — made the
-      qualification ladder, not paperwork, the load-bearing element of safety. The questioning posture is the cultural half of the pair: deep
-      technical mastery alone could still defer to a mistaken superior, so
-      the obligation to challenge assumptions is what keeps competence from
-      being silenced by rank.#cn()
+      The qualification architecture connects concepts to action. Personnel practice procedures and demonstrate that they can apply them before performing designated work. Radiological controls procedures include continuing examinations and drills for specified duties. Rickover also emphasized individual accountability and the responsibility to question assumptions.#cn()
     ],
     // -- The Evidence --
     [
-      The result is the longest-running continuous capability-engineering
-      record in any high-consequence domain: zero reactor accidents across
-      more than six decades and thousands of reactor-years. The cost — the
-      qualification ladder, the zero-defect oral boards, the continuous
-      re-qualification — is the visible budget-line price of that record.
-      The duration is the key evidence: a record sustained across six
-      decades and many generations of sailors shows the safety came from the
-      engineered system rather than from any one cohort's talent or luck.#cn()
+      The program's 2025 report records more than 7,600 reactor-years and no reactor accidents in its operations. That is a program-reported system outcome. The qualification requirements document what operators are prepared and checked to do, while the accident count alone cannot estimate the contribution of training or any other single safeguard.#cn()
     ],
     // -- What Transferred --
     [
-      The internal comparison is the instructive one. The same Navy that
-      engineered the nuclear program to this standard let surface-warfare
-      training decay to CD-ROM self-study and paid the price at Fitzgerald
-      and McCain (Cases 124 and 140). Same institution, same era, opposite
-      philosophies, radically different outcomes — the strongest available
-      demonstration of capability treated as a system parameter versus
-      deferred as a cost. The internal comparison controls for nearly
-      everything that usually confounds such claims — one service, one
-      manpower system, one budget process — leaving the training philosophy
-      itself as the variable that diverged.#cn()
+      Case 124 documents a different qualification and readiness problem in surface warfare. The contrast helps readers examine differences in what each program requires people to demonstrate. Different missions, hazards, equipment and oversight mean the two safety histories cannot isolate a training effect.#cn()
     ],
   ),
   beats: (
-    "Reactors at sea allowed no accident rate, forcing the human operating system to extreme standards",
-    "Rickover required every nuclear sailor to pass zero-defect qualification and continuous re-examination",
-    "Technical mastery paired with a mandatory questioning posture that obliges challenging superiors' assumptions",
-    "Zero reactor accidents across sixty years and thousands of reactor-years; duration is the key evidence",
-    "Same Navy let surface training decay; internal contrast isolates training philosophy as the variable",
+    "Naval propulsion requires operators to perform reliably far from shore",
+    "Qualification combines classroom instruction with prototype or training-ship practice",
+    "Specified roles require practical, written or oral demonstration and requalification",
+    "The program reports zero reactor accidents over 7,600-plus reactor-years",
+    "Compare qualification systems without attributing safety to training alone",
   ),
   references: (
-    [Polmar, N. & Allen, T. (2007), _Rickover: Father of the Nuclear Navy_ — the program and Rickover's philosophy (paraphrased).],
-    [Naval Nuclear Propulsion Program documentation (NRC/DOE) — qualification standards and the accident record.],
-    [Admiral Hyman G. Rickover, "Doing a Job" (Columbia University, Egleston Medal address, 5 November 1982) — "people, not organizations… get things done" (quoted).],
-    [Duncan, F. (1990), _Rickover and the Nuclear Navy_ — the qualification culture.],
-    [GAO-21-168 (2021), _Navy Readiness: Actions Needed to Evaluate and Improve Surface Warfare Officer Career Path_ — the surface community's career path set against the submarine, aviation and EOD communities.],
+    [Polmar, N. & Allen, T. (2007), _Rickover: Father of the Nuclear Navy_.],
+    [#link("https://www.energy.gov/sites/default/files/2025-09/NT-25-2%20Final.pdf")[DOE radiological controls and training requirements] and #link("https://www.mynavyhr.navy.mil/Portals/55/Reference/Instructions/BUPERS/BUPERSINST%201540.41F%20-%20SIGNED.pdf")[Navy BUPERSINST 1540.41F].],
+    [Rickover, "Doing a Job" (1982), and DOE radiological controls and training requirements (2025).],
+    [#link("https://www.energy.gov/documents/2025-united-states-naval-nuclear-propulsion-program")[DOE, United States Naval Nuclear Propulsion Program] (2025).],
+    [#link("https://www.gao.gov/assets/gao-20-154.pdf")[GAO-20-154, Surface Warfare Officer training] (2019).],
   ),
   quote: [Human experience shows that people, not organizations or management systems, get things done.],
   quote-source: "Admiral Hyman G. Rickover, \"Doing a Job,\" Columbia University Egleston Medal address, 5 November 1982",
   le-insight: [
-    The Nuclear Navy is the longest-running continuous capability-
-    engineering program in any high-consequence domain. The choice to
-    treat training as a system parameter rather than as a cost center
-    has produced sixty-plus years of zero reactor accidents. The
-    contrast with the Surface Navy shows what happens when capability is
-    engineered versus when it is deferred — and the price of that engineering (the qualification ladder,
-    the zero-defect oral boards, the continuous re-qualification) is visible
-    on the budget line.
+    This is a documented learning engineering intervention: qualification defines what people must do, provides supervised practice and uses demonstration to govern entry to a role. The safety history belongs to the coupled system.
   ],
   lens-approach: [
-    LENS treats the Rickover model in LEN 8 as the anchor organizational-learning case and in LEN 5 as a worked example of
-    capability requirements traceable from operational analysis through
-    qualification standards. The internal Navy comparison anchors the
-    program's core argument about capability as a system parameter.
+    Choose a critical duty and specify the conceptual, practical and team performance needed to qualify. Design a representative demonstration and a requalification schedule. Evaluate the assessments against later work and track plant outcomes alongside the other safeguards.
   ],
   literature-items: (
     [Polmar & Allen (2007), _Rickover_],
@@ -324,7 +261,7 @@
   ),
   approaches: (
     during: (
-      [Engineer the human operating system to the standard the consequences demand from inception — where there is no acceptable failure rate, make the operators themselves the margin of safety.],
+      [Engineer the human operating system to the standard the consequences demand from inception — include qualification alongside equipment, procedures and independent oversight.],
       [Gate qualification on demonstrated understanding through oral examination by senior qualified people, testing comprehension rather than recall.],
       [Pair technical mastery with a mandatory questioning posture so competence is obliged to challenge assumptions, including superiors', rather than be silenced by rank.],
     ),
@@ -675,157 +612,56 @@
   number: 140,
   slug: "navy-surface-warfare-readiness-reform",
   title: "Navy Surface Warfare Readiness Reform",
-  year: "2018 – present",
+  year: "2018 – 2024 follow-up",
   domains-list: ("defense",),
   modes-code: "TKN",
-  impact: "Threefold increase in initial ship-driving training hours planned by 2021; 10 pass-or-fail career assessments, 4 of them go/no-go; Ready-for-Sea Assessments — 3 of 18 forward-deployed ships immediately sidelined",
-  diagram: dgm.dgm-navy-reform,
+  impact: "The Navy reported that ten career assessments and checks were in place by 2022. GAO closed all four recommendations as implemented after reviewing follow-up through 2024.",
+  diagram: none,
   kind: "intervention",
-  summary: [
-    After the fatal 2017 Fitzgerald and McCain collisions (Case 124) exposed
-    gutted seamanship training, the U.S. Navy overhauled how it builds
-    surface-warfare competence. It restored the Surface Warfare Officers
-    School from CD-ROM self-study to classroom and simulator instruction,
-    stood up Mariner Skills Training Centers on both coasts, created ten
-    pass-or-fail career assessments — four of them no-go gates — and
-    adopted aviation-style debriefing. New Ready-for-Sea Assessments
-    evaluated forward-deployed ships against a deliverable standard; three
-    of the first eighteen were immediately sidelined. The structural change
-    is real and the investment substantial. What is missing is the third
-    half: GAO found in 2019 that the Navy had not put key processes and assessments in place to evaluate the effectiveness of its changes to ship-driving training — a live success in structure, with evidence
-    of effect still outstanding.
-  ],
+  summary: [After the 2017 destroyer collisions, the Navy expanded ship-driving preparation and standardized assessment. Initial classroom and simulator instruction had already resumed in 2010. In 2019 GAO found gaps in evaluation. Its follow-up documents career assessments, fleet feedback, common qualification criteria, and analysis of experience logs. Those changes give the Navy ways to examine whether practice transfers to work at sea.],
   sections: (
-    // -- Background --
-    [
-      In 2017, the destroyers USS Fitzgerald and USS John S. McCain
-      suffered fatal collisions (Case 124) that investigations traced in part
-      to seamanship and navigation training degraded to CD-ROM self-study.
-      The Navy faced a clear capability gap: officers were going to sea
-      without the hands-on ship-driving competence the job required. The
-      diagnosis was unusually unambiguous — two avoidable collisions in one
-      year pointing at the same eroded fundamentals — which is what
-      converted a long-tolerated shortfall into a mandate for structural
-      change.#cn()
-    ],
-    // -- The Intervention --
-    [
-      Beginning in 2018, the Navy restored the Surface Warfare Officers
-      School from self-study to classroom-plus-simulator instruction,
-      established Mariner Skills Training Centers on both coasts, set out a threefold increase in initial ship-driving training hours by 2021, and created ten pass-or-fail
-      assessments across an officer's career path — four of them no-go
-      gates, at the division-officer, department-head, command and
-      major-command milestones, that can halt advancement. The no-go gates were the structural
-      teeth: by tying advancement to demonstrated competence rather than
-      time served, they made the qualification something the system would
-      stop on, not merely something it recorded.#cn()
-    ],
-    // -- How It Worked --
-    [
-      The reform paired technical investment — simulators, restored
-      curricula, qualification gates — with a cultural change borrowed from
-      aviation: structured debriefing and explicit gate ownership. New
-      Ready-for-Sea Assessments evaluated forward-deployed ships against a
-      deliverable standard rather than a paper one; three of the first
-      eighteen ships assessed were immediately sidelined as not ready. That
-      a sixth of the first cohort failed against the new standard showed the
-      assessment had teeth — it measured demonstrated readiness rather than
-      accepting the paper certifications that had masked the pre-collision gap.#cn()
-    ],
-    // -- The Evidence --
-    [
-      Here the case turns instructive. The Government Accountability Office found in November 2019 that "the Navy has not put key processes and assessments in place to evaluate comprehensively the effectiveness of its changes to ship-driving training." The structural intervention
-      happened and the investment was large, but decision-grade evidence on
-      outcomes is incomplete — the measurement to confirm the effect has
-      lagged the change itself. Without an outcome time-series, the Navy
-      cannot yet distinguish a real capability gain from activity that looks
-      like one, which is the same blindness, in milder form, that let the
-      pre-collision gap go unseen.#cn()
-    ],
-    // -- What Transferred --
-    [
-      The reform is a live, in-progress success: structural change real,
-      evidence of effect outstanding. As a teaching case it argues that
-      mature capability engineering must build the measurement
-      infrastructure from the start — the time-series that lets an
-      institution know whether the capability it bought is materializing —
-      rather than treating evaluation as an afterthought. The two halves the
-      reform did deliver, technical investment and a cultural change, are
-      necessary but not sufficient; the missing third half is the evidence
-      regime that would let the Navy prove, not assume, the gap has closed.#cn()
-    ],
+    [The 2017 collisions exposed distinct operational and training problems. Classroom and simulator instruction had resumed in 2010, so the reform addressed the quality and evaluation of existing preparation as well as expanding it.#cn()],
+    [The Navy developed career assessments, including simulator assessments that officers must pass at four milestones. Navy officials reported in 2022 that ten planned assessments and checks were in place.#cn()],
+    [The Navy introduced recurring surveys and standardized criteria for Officer of the Deck qualification. The follow-up also describes the use of logbook data to examine relationships between experience and assessment performance.#cn()],
+    [GAO closed all four recommendations as implemented. This documents the Navy's response to the recommendations. It does not establish the effect of the reforms on fleet proficiency or safety.#cn()],
+    [Pair with Case 124. Ask what evidence of retained proficiency and transfer would justify another change to practice or qualification.],
   ),
-  beats: (
-    "Two fatal 2017 collisions exposed seamanship training degraded to CD-ROM self-study",
-    "Navy restored SWOS classroom instruction, tripled training hours, and created ten career assessments",
-    "Reform paired simulators and restored curricula with aviation-style debriefing and explicit gate ownership",
-    "GAO found the Navy had not put processes in place to evaluate the effectiveness of its ship-driving training changes",
-    "Live in-progress reform shows mature capability engineering must build measurement infrastructure from the start",
-  ),
+  beats: ("Collisions exposed gaps in preparation and oversight", "The Navy expanded practice and career assessments", "GAO identified weaknesses in evaluation", "Follow-up documents surveys, criteria and logbook analysis", "Operational transfer remains a separate evaluation question"),
   references: (
-    [Navy and NTSB reports on the Fitzgerald and McCain collisions (2017–2019) — the training-degradation antecedent.],
-    [Readiness Reform Oversight Council, _One-Year Report_ (2019) — restored training, assessments, and gates.],
-    [USNI News reform coverage (2020, 2022) — Ready-for-Sea Assessments (15 of 18 FDNF-Japan ships assessed ready for sea, the remaining three sidelined) and the surface community's accounting of ten milestone assessments with four go/no-go gates.],
-    [GAO-20-154, _Navy Readiness: Actions Needed to Evaluate the Effectiveness of Changes to Surface Warfare Officer Training_ (November 2019) — the absent evaluation processes and the planned threefold increase in ship-driving training hours.],
-    [SWOS Norfolk and San Diego Mariner Skills Training Center documentation — simulators and curriculum.],
+    [#link("https://www.gao.gov/assets/gao-20-154.pdf")[GAO-20-154 (2019), p. 9 and note 14], training history and evaluation gaps.],
+    [#link("https://www.gao.gov/products/gao-20-154")[GAO follow-up, recommendation 2], assessment implementation.],
+    [GAO follow-up, recommendations 1, 3 and 4, fleet feedback, qualification criteria and logbook analysis.],
+    [GAO-20-154, status of the four recommendations.],
   ),
-  quote: [The Navy has not put key processes and assessments in place to evaluate comprehensively the effectiveness of its changes to ship-driving training.],
-  quote-source: "GAO-20-154, Navy Readiness: Actions Needed to Evaluate the Effectiveness of Changes to Surface Warfare Officer Training, November 2019",
-  le-insight: [
-    The Navy reform is a paired intervention in progress: technical
-    (training restored, simulators procured, assessments created) plus
-    cultural (debriefing, gate ownership). What it lacks is the third
-    half: evidence that the intervention has worked. LENS treats this
-    as a teachable case for what mature capability engineering should
-    include from the start — the measurement infrastructure that lets
-    the institution know whether its investment is producing the
-    capability it bought.
-  ],
-  lens-approach: [
-    LENS uses Navy SWO reform in LEN 10 (capstone) as a worked exercise in
-    capability intervention at scale, and in LEN 4 as a case where the
-    measurement infrastructure has lagged the intervention. Students
-    design the evidence regime that should accompany the reform.
-  ],
+  quote: none,
+  quote-source: "",
+  le-insight: [A qualification system can make performance visible across a career. Use common criteria and connect assessment results to opportunities for practice and supervised work.],
+  lens-approach: [Define representative tasks and consistent scoring. Collect feedback and connect practice histories to assessment results. Check whether assessed performance persists and transfers to supervised work at sea.],
   literature-items: (
     [GAO Navy readiness series],
     [Naval Postgraduate School theses on SWO training reform],
     [Edmondson, _Teaming_ (2012)],
   ),
-  reflection-list: (
-    [Navy SWO reform happened without an evidence regime to confirm it worked. Identify a current reform in your domain and the evidence regime that should accompany it.],
-    [Design the dashboard the Chief of Naval Operations should have to know whether SWO capability is improving in time-series.],
-    [The Ready-for-Sea Assessment sidelined three of the first eighteen ships because it measured readiness against a deliverable standard. Identify a certification in your domain that ratifies rather than tests, and design the gate that would be willing to fail a sixth of its first cohort.],
-  ),
-  approaches: (
-    during: (
-      [Pair the technical investment — restored curricula, simulators, training hours — with a cultural change such as structured debriefing and explicit gate ownership, rather than buying tools alone.],
-      [Install no-go gates that tie advancement to demonstrated competence, so qualification is something the system will stop on, not merely something it records.],
-      [Assess units against a deliverable standard from the first cohort, accepting that a real test will sideline some — that failure rate is the evidence the gate has teeth.],
-    ),
-    after: (
-      [Build the measurement infrastructure from the start — the outcome time-series that lets the institution distinguish a real capability gain from activity that merely looks like one.],
-      [Give the senior commander a readiness dashboard that reports demonstrated capability over time, so the same blindness that masked the pre-collision gap cannot recur.],
-      [Treat evidence of effect as the third half of the intervention, not an afterthought, so the reform can be proven rather than assumed to have closed the gap.],
-    ),
-  ),
+  reflection-list: ([What would distinguish a passing simulator score from durable proficiency at sea?], [What would prompt you to revise the training or the qualification criteria?]),
+  approaches: none,
   courses: ("LEN 4", "LEN 10", "LEN 5"),
   scale: "big",
   induced-anchor: "2.3",
   lens-anchor: "D2+D4/PT4",
   leo-anchor: "LEO-4",
   evidence-source: "investigation",
+  scope-limit: [Recommendation closure verifies implementation. It does not measure the reform’s causal effect on proficiency or safety.],
 )
 
 // ---- Case 141 — darpa-digital-tutor-compressing-years ----
 #case(
   number: 141,
   slug: "darpa-digital-tutor-compressing-years",
-  title: "DARPA Digital Tutor — Compressing Years of IT Expertise into 16 Weeks",
+  title: "DARPA Digital Tutor — Testing Navy IT Skills After 16 Weeks",
   year: "2009 – 2014",
   domains-list: ("defense", "workforce L&D", "intelligent tutoring"),
   modes-code: "HKD",
-  impact: "An IDA assessment for the sponsor found that, after 16 weeks of Digital Tutor instruction, U.S. Navy IT graduates with no prior IT experience outscored fleet Information Systems Technicians with an average 9.1 years of experience on a knowledge test, with an effect size of 4.30, and outperformed them on most troubleshooting and design tasks",
+  impact: "A sponsor-commissioned IDA assessment found a 4.30 knowledge-test effect relative to a selected experienced fleet group; practical effects varied by task",
   kind: "intervention",
   scale: "small",
   evidence-source: "program-report",
@@ -833,26 +669,7 @@
   lens-anchor: "D2/PT4",
   leo-anchor: "LEO-2, LEO-4",
   summary: [
-    DARPA's Digital Tutor program asked whether a one-on-one
-    intelligent tutoring system, modelled on expert human tutoring,
-    could compress years of operational IT expertise into a 16-week
-    pipeline. The evaluation by the Institute for Defense
-    Analyses (Morrison and Fletcher, IDA Document D-4686, 2012) compared
-    Digital Tutor graduates — U.S. Navy enlistees with no prior IT
-    experience — against fleet Information Systems Technicians
-    with an average 9.1 years of experience. The Digital Tutor
-    cohort outscored fleet ITs on a knowledge test with an effect
-    size of 4.30 and outperformed them on most troubleshooting and
-    design tasks; only the Security exercise produced a fleet
-    advantage. The IDA report concludes the program "appears to have
-    achieved its goals." Two hedges survive into the case: knowledge "accounts for about 40 percent of
-    practical-exercise performance variance" and is "an enabler of
-    performance rather than a direct measure of performance itself,"
-    and the system-architecture detail in the available
-    documentation is too scant to fully reproduce. The case is the
-    canonical small-tier instance of compressing the capability
-    envelope at the edge of training, paired with CIRCUIT
-    (Cases 78 and 68) on the workforce-capability-at-the-edge axis.
+    DARPA built a digital tutor modeled on expert one-on-one tutoring for Navy information systems technicians. In its assessment for the sponsor, IDA compared 12 graduates of the 16-week program with 12 graduates of the standard IT Training Continuum and 12 fleet technicians averaging 9.1 years of experience. The groups were selected rather than randomly assigned. In IWAR 2, the Digital Tutor group outscored the fleet comparison on the individual knowledge test, with an effect size of 4.30. Practical exercises were done in teams. Results varied by task, and the overall design rating was not significantly higher than the fleet group's. The assessment did not measure years of fleet performance.
   ],
   sections: (
     [
@@ -892,11 +709,7 @@
       Technicians with an average 9.1 years of operational
       experience. On a knowledge test, the Digital Tutor cohort
       outscored fleet ITs with an effect size of 4.30 — a
-      magnitude that is unusual in workforce L&D research and that
-      the report treats as the headline finding. On troubleshooting
-      and design tasks the Digital Tutor cohort outperformed the
-      fleet sample on most exercises; the Security exercise was the
-      exception where fleet experience showed.#cn()
+      magnitude specific to this small comparison. Practical exercises measured team performance. The Digital Tutor group scored higher in aggregate troubleshooting, but the difference in overall design ratings was not statistically significant relative to the experienced fleet group.#cn()
     ],
     [
       The IDA report concludes the effort "appears to have achieved
@@ -915,8 +728,8 @@
       argument at the edge of training (induced 1.2, LENS D2/PT4).
       The conventional pipeline assumes operational expertise is a
       function of seat time and exposure. The Digital Tutor
-      evaluation is evidence that the envelope is reachable
-      substantially faster than the inherited course assumed —
+      evaluation provides evidence about performance on specific
+      assessment tasks after 16 weeks —
       under one rating, one program, one evaluation — and the
       hedges name what the evidence does and does not close. Paired
       with CIRCUIT (Cases 78, 68), the case anchors the
@@ -947,21 +760,17 @@
   references: (
     [Defense Advanced Research Projects Agency, Digital Tutor program documentation — program description and design rationale.],
     [Fletcher, J. D. (2009). _From behaviorism to constructivism: a philosophical journey from drill and practice to situated learning_. — methodological grounding for the Digital Tutor's tutorial discipline.],
-    [Morrison, J. E., \& Fletcher, J. D. (September 2012). _DARPA Digital Tutor: Assessment Data_. IDA Document D-4686 (prepared for DARPA under contract DASW01-04-C-0003) — the sponsor-commissioned evaluation the case rests on.],
+    [#link("https://www.acuitus.com/s/D4686-DF.pdf")[Morrison and Fletcher, DARPA Digital Tutor: Assessment Data, IDA D-4686] (2012), Draft Final Copy, executive summary and Table 17.],
     [Anderson, J. R., Corbett, A. T., Koedinger, K. R., \& Pelletier, R. (1995). Cognitive tutors: Lessons learned. _Journal of the Learning Sciences_, 4(2):167–207. doi:10.1207/s15327809jls0402\_2 — the broader intelligent-tutoring evidence base the Digital Tutor program sits within.],
   ),
   quote: [The Digital Tutor cohort outscored fleet ITs with 9.1 years' experience on the knowledge test at an effect size of 4.30; the hedge is that knowledge accounts for about 40 percent of practical-exercise variance.],
   quote-source: "Editors' synthesis of Morrison & Fletcher (2012), IDA Document D-4686.",
   le-insight: [
-    DARPA's Digital Tutor is the strongest available evidence
-    that the capability envelope of a training pipeline can be
-    re-specified — from years of seat time to 16 weeks of
-    tutorial-discipline instruction — against an operational
-    comparison the program is built to compete with. The
-    hedges (knowledge as enabler, architecture detail scant)
-    are part of what makes the result interpretable.
+    The Digital Tutor shows a documented design-and-assessment loop: observe expert tutoring, build practice around required tasks and evaluate performance on selected tasks. The small, nonrandom comparison and task-specific results define the limits of the claim.
   ],
   lens-approach: [
+    Distinguish individual knowledge, team exercise performance and later fleet work. A follow-up would specify representative operational tasks before instruction, document how participants are selected and measure delayed transfer after deployment.
+
     Digital Tutor is the canonical workforce-capability-at-the-
     edge-of-training case (induced 1.2; LENS D2/PT4). LENS uses
     it in Domain 2 (Iterative Development) for the

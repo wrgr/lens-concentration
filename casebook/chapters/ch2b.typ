@@ -382,157 +382,51 @@
   year: "1990s – present",
   domains-list: ("education",),
   modes-code: "T",
-  impact: "Randomized controlled trials showed learning gains; RAND RCT found a significant Algebra I gain in year two (0.21 SD, high school; no year-one effect, none significant in middle schools); the Cognitive Tutor curricula, Algebra I among five, were used by more than 500,000 students in approximately 2,600 school districts as of August 2008 — the Algebra-I-only count is not available",
+  impact: "A school-level randomized trial found a high-school Algebra I gain of about 0.21 standard deviations in the second year, with no significant first-year effect. The second-year middle-school estimate was not statistically significant.",
   diagram: dgm.dgm-cogtutor,
   kind: "intervention",
   summary: [
-    Carnegie Learning's Cognitive Tutor, built from John Anderson's ACT-R
-    cognitive architecture at Carnegie Mellon, carries one of the largest randomized evidence bases of any intelligent tutoring system in education. It uses Bayesian
-    knowledge tracing to model each student's mastery and adapts
-    instruction accordingly, and a RAND Corporation randomized trial found
-    a statistically significant positive effect on Algebra I achievement — about
-    0.21 SD for high school students in the second year of use, with no
-    significant effect in year one and a middle-school estimate that did not
-    reach significance.
-    The system is a learning-engineering success in the discipline's own
-    terms — learning science to engineered software to randomized-trial
-    evidence to deployment: as of August 2008 the Cognitive Tutor curricula — Algebra I among five — reached more than 500,000 students in approximately 2,600 school districts, though the What Works Clearinghouse notes the Algebra-I-only count is not available. Its limitations are
-    instructive: it works best in well-defined domains like algebra and
-    less well in ill-structured ones, making it the canonical evidence that
-    the pipeline delivers for problems that fit it — leaving open whether
-    the same discipline can deliver where problems do not.
+    Carnegie Learning’s Cognitive Tutor applies cognitive models and Bayesian knowledge tracing to guide algebra practice. In the RAND evaluation, 54 high schools and 68 middle schools were assigned to the blended curriculum package or to continue their existing algebra curriculum. The high-school effect was positive in year two, with no significant first-year effect and no significant second-year middle-school effect. The trial tested the curriculum, software and its implementation as a package. It did not isolate knowledge tracing, establish long-term retention, or explain why the second-year high-school result differed.
   ],
   sections: (
-    // -- Background --
-    [
-      For decades, intelligent tutoring systems promised individualized
-      instruction at scale, but few were grounded in a validated theory of
-      how people learn or rigorously tested for effect. The opportunity was
-      to build a tutor from a real cognitive model and prove its impact
-      with the methods of experimental science. The field's recurring
-      weakness was that promising systems rested on intuition about learning
-      rather than a validated theory, and were rarely subjected to the kind
-      of controlled trial that could separate genuine effect from novelty.#cn()
-    ],
-    // -- The Intervention --
-    [
-      Carnegie Learning's Cognitive Tutor, developed from John Anderson's
-      ACT-R cognitive architecture at Carnegie Mellon, models the specific
-      skills underlying a subject and tracks each student's mastery using
-      Bayesian knowledge tracing. It adapts problem selection to the
-      individual learner and provides step-level feedback, embodying a full
-      learning-science theory in software. Grounding the tutor in ACT-R
-      rather than designer intuition is what made the system testable: a
-      theory that decomposes a subject into specific skills can be turned
-      into a measurement of mastery and an instrument that responds to it.#cn()
-    ],
-    // -- How It Worked --
-    [
-      The tutor's effectiveness rests on the chain from theory to
-      instrument: a decomposable skill model, a measurement method
-      (knowledge tracing) that estimates mastery from student actions, and
-      an instrumentable interface that adapts in response. Instruction is
-      targeted where the model detects weakness, so practice concentrates
-      on skills not yet mastered rather than on a fixed sequence. Each link
-      in that chain has to hold for the next to work — the skill model makes
-      mastery measurable, the measurement makes adaptation possible, and the
-      adaptation is what concentrates practice where it pays off.#cn()
-    ],
-    // -- The Evidence --
-    [
-      The RAND Corporation's multi-site evaluation matched middle and high schools in seven states into similar pairs and randomly assigned each pair to keep its existing algebra curriculum for two years or adopt Cognitive Tutor Algebra I. It found a statistically significant effect for high schools in the second implementation year — 0.21 standard deviations, enough to move the median student about eight percentile points — with none in the first year and none reaching significance in middle schools. The case demonstrates the
-      learning-engineering process working end to end: learning science, to
-      engineered software, to randomized-controlled-trial evidence, to
-      scaled implementation. A multi-site randomized evaluation is the
-      strong form of the claim — it shows the effect survived contact with
-      many real classrooms rather than a single favorable setting, which is
-      what the field's earlier, untested systems had lacked.#cn()
-    ],
-    // -- What Transferred --
-    [
-      The limitations are as instructive as the success. Cognitive Tutor
-      performs best in well-defined domains like algebra and less well in
-      ill-structured ones, making it the canonical evidence that the
-      learning-engineering pipeline works for problems that fit the
-      pipeline. The frontier question — whether the same discipline can
-      deliver in operational, ill-structured domains where capability
-      matters most — remains open. The dependence on a decomposable skill
-      model is the boundary condition: where a subject cannot be cleanly
-      broken into trackable skills, the very chain that made algebra
-      tractable has nothing to attach to.#cn() The program's later history
-      sharpens the evidentiary caution. Carnegie Learning re-platformed the
-      Cognitive Tutor software into MATHia (rewritten for the web as
-      "MATHia X" in 2016), which is now its flagship, and the company still
-      cites this same RAND result as MATHia's headline evidence — carrying a
-      2014 trial of the predecessor blended product forward onto a
-      re-engineered one. In 2023 it went further, launching LiveHint AI, a
-      generative-AI tutor (Case 88), on the authority of "25 years of data"
-      and self-nominated awards but with no independent efficacy evidence of
-      its own — a reminder that the RCT-grade warrant this case celebrates
-      attaches to the specific product and era that earned it, and does not
-      transfer by brand to its successors.#cn()
-    ],
+    [Cognitive Tutor Algebra I is a blended curriculum. Step-level software observes algebra actions, estimates mastery, selects practice and provides feedback; teachers implement the rest of the package.#cn()],
+    [The engineering contribution is to connect a model of component skills to an instrument that observes performance and supplies new practice. Inference from the model remains distinct from an independent test of capability.#cn()],
+    [The RAND evaluation assigned schools, rather than individual students, to the package or the existing algebra curriculum. Fifty-four high schools and sixty-eight middle schools across five states participated. The contrast includes the software, classroom curriculum and their implementation.#cn()],
+    [The year-two high-school estimate was about 0.21 SD. There was no significant first-year effect, and the second-year middle-school estimate was not significant. The study did not identify the contribution of knowledge tracing or the mechanism behind the timing.#cn()],
+    [Use a new task, after an appropriate delay, to test transfer. New subjects and later product versions need their own evidence.],
   ),
-  beats: (
-    "Earlier tutoring systems rested on intuition about learning rather than validated theory or controlled trials",
-    "Carnegie Learning built Cognitive Tutor from Anderson's ACT-R architecture with Bayesian knowledge tracing",
-    "A decomposable skill model, mastery measurement, and an adaptive interface concentrate practice where weakness sits",
-    "RAND's multi-site RCT (seven states, matched school pairs) found a 0.21 SD Algebra I gain in year two for high schoolers — about eight percentile points — with no first-year effect and none significant in middle schools",
-    "Pipeline works for tractable, decomposable problems; ill-structured operational domains remain the open frontier",
-  ),
+  beats: ("Cognitive modeling gave the developers a way to specify component algebra skills.", "Step-level observations inform a mastery estimate and guide practice.", "Teachers and students use the software as part of a blended curriculum.", "Schools were randomized to the package or existing curriculum.", "The high-school benefit appeared in year two; the mechanism behind the timing remains open.",),
   references: (
-    [Anderson, J., Corbett, A., Koedinger, K. & Pelletier, R. (1995), "Cognitive Tutors: Lessons Learned," _Journal of the Learning Sciences_ — the ACT-R basis and design.],
-    [Koedinger, K. & Corbett, A. (2006), _Cambridge Handbook of the Learning Sciences_ — knowledge tracing and adaptive instruction.],
-    [Pane, J. F., Griffin, B. A., McCaffrey, D. F. & Karam, R. (2014), "Effectiveness of Cognitive Tutor Algebra I at Scale," _Educational Evaluation and Policy Analysis_ 36(2):127–144, doi:10.3102/0162373713507480 — no effect in year one; a statistically significant year-two effect for high schools, not for middle schools.],
-    [What Works Clearinghouse (2009), _Cognitive Tutor® Algebra I_ intervention report, U.S. Department of Education, July 2009 — "more than 500,000 students in approximately 2,600 urban, rural, and suburban school districts" as of August 2008.],
-    [Lynch, C., Ashley, K., Pinkwart, N. & Aleven, V. (2009), "Concepts, Structures, and Goals: Redefining Ill-Definedness," _International Journal of Artificial Intelligence in Education_ 19(3):253–266 — what makes a domain ill-defined and why the tutor pipeline has less to attach to there.],
-    [Ritter, S. & Fancsali, S. (2016), "MATHia X: The Next Generation Cognitive Tutor," _Proceedings of the 9th International Conference on Educational Data Mining (EDM 2016)_, 624–625 — the web re-platforming of the Cognitive Tutor software into MATHia; and Carnegie Learning's 2023 announcement of LiveHint AI (cf. Case 88).],
+    [#link("https://ies.ed.gov/use-work/awards/effectiveness-cognitive-tutor-algebra-one-implemented-scale")[IES study record: design, sample and results]],
+    [#link("https://arxiv.org/abs/1802.08616")[Study team's analysis of mastery logs]],
+    [#link("https://ies.ed.gov/use-work/awards/effectiveness-cognitive-tutor-algebra-one-implemented-scale")[IES study record: design, sample and results]],
+    [#link("https://ies.ed.gov/use-work/awards/effectiveness-cognitive-tutor-algebra-one-implemented-scale")[IES study record: design, sample and results]],
   ),
-  quote: [Cognitive Tutors demonstrate the LE process working: theory → engineering → evidence → scale.],
-  quote-source: "Editors' synthesis of Anderson et al. (1995) and Koedinger & Corbett (2006)",
+  quote: [
+    Connect a model of learning to feedback, a curriculum and an outcome test. The result supports the tested package under the conditions studied.
+  ],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Cognitive Tutor is the canonical evidence that the learning-
-    engineering process exists, works, and produces measurable
-    benefits at scale — when the problem is tractable. It is also the
-    canonical case for what tractability looks like: well-defined
-    domain, decomposable skill model, instrumentable interface,
-    rigorous evaluation. The frontier for the discipline is whether the
-    same pipeline can deliver in the operational, ill-structured
-    domains where capability matters most.
+    Connect a model of learning to feedback, a curriculum and an outcome test. The result supports the tested package under the conditions studied.
   ],
   lens-approach: [
-    LENS uses Cognitive Tutor in LEN 1 as the foundational LE-process
-    exemplar, in LEN 4 as the canonical case for Bayesian knowledge
-    tracing as a measurement instrument, and in LEN 9 as a technical
-    case for model-based adaptive instruction.
+    In LEN 1 and LEN 4, map how task evidence becomes a mastery estimate, then design an independent transfer probe. In LEN 9, test an alternative adaptation strategy without changing the rest of the package.
   ],
   literature-items: (
     [Anderson et al. (1995), _Journal of the Learning Sciences_],
     [Koedinger & Corbett (2006), Cambridge Handbook of the Learning Sciences],
     [Lynch et al. (2009), _IJAIED_ — ill-defined domains],
   ),
-  reflection-list: (
-    [Cognitive Tutor works best in well-defined domains. Identify a problem in your domain that is currently ill-structured. What would have to be true to make the LE pipeline applicable?],
-    [The case is the strongest evidence the LE process works. What is the equivalent piece of evidence required to demonstrate the same pipeline in a non-cognitive domain — for example, surgical skill, or operational watchstanding?],
-    [Cognitive Tutor's chain runs from a decomposable skill model through measurement to adaptation. Take a capability in your domain and attempt the decomposition — where it resists being broken into trackable skills, what does that tell you about whether the pipeline can apply?],
-  ),
-  approaches: (
-    during: (
-      [Ground the intervention in a validated theory that decomposes the subject into specific skills, rather than building on designer intuition about how people learn.],
-      [Build the full chain — a skill model, a measurement method that estimates mastery from learner actions, and an interface that adapts in response — so each link supports the next.],
-      [Target instruction where the model detects weakness, concentrating practice on unmastered skills rather than marching through a fixed sequence.],
-    ),
-    after: (
-      [Prove the effect with a multi-site randomized evaluation, so the gain is shown to survive many real settings rather than one favorable classroom.],
-      [Scale only where the problem fits the pipeline — well-defined, decomposable domains — and treat the decomposability of a skill model as the boundary condition for applicability.],
-      [Keep the frontier question explicit when extending the method, testing whether the same theory-to-instrument chain can be built in less-structured domains before assuming it transfers.],
-    ),
-  ),
+  reflection-list: ([In LEN 1 and LEN 4, map how task evidence becomes a mastery estimate, then design an independent transfer probe. In LEN 9, test an alternative adaptation strategy without changing the rest of the package.],),
+  approaches: none,
   courses: ("LEN 1", "LEN 4", "LEN 9"),
   scale: "big",
   induced-anchor: "2.3",
   lens-anchor: "D2/PT5",
   leo-anchor: "LEO-2",
+  scope-limit: [
+    The trial did not isolate the tutoring algorithm, establish durable transfer, or validate the approach outside the tested Algebra I settings.
+  ],
 )
 
 // ---- Case 68 — circuit-a-scalable-equity-centered ----
@@ -550,7 +444,7 @@
   induced-anchor: "1.2",
   lens-anchor: "D2/PT4",
   leo-anchor: "LEO-2, LEO-4",
-  coi: "Authorship: an editor of this volume is the senior author of the underlying study. Included on the published peer-reviewed evidence (ASEE 2023); editorial framing keeps critical distance from the program's self-presentation, and the open question about external/comparative evaluation is preserved in the text.",
+  coi: "Authorship: an editor of this volume is a coauthor of the underlying study. Included on the published peer-reviewed evidence (ASEE 2023); editorial framing keeps critical distance from the program's self-presentation, and the open question about external/comparative evaluation is preserved in the text.",
   summary: [
     CIRCUIT is a research workforce-development program at Johns
     Hopkins APL built on eight explicit pillars — holistic recruiting, mission engagement, targeted training, leadership development, integrated assessment, diverse mentorship, academic partnerships, and career empowerment.
@@ -560,13 +454,12 @@
     2023) presents the model and reports longitudinal student
     outcomes gathered over six program cycles. In 2022 the program
     supported over 100 undergraduate, graduate, and ROTC students,
-    positioning CIRCUIT as a replicable model for STEM recruitment
-    and retention of underrepresented students. The strongest
+    providing a documented model that other institutions can evaluate for transfer. The strongest
     honest framing — preserved in the case — is that this is a
     self-authored multi-cycle program evaluation at a single
     program; an external comparative evaluation would strengthen
     the causal claim, and the case says so rather than overstate.
-    The COI render under the title (editor is the senior author)
+    The COI render under the title (editor is a coauthor)
     is binding. The case is the paired peer-reviewed companion to
     CIRCUIT proofreading (Case 78) — that case is about deploying
     capability against automation failure; this case is about
@@ -656,6 +549,11 @@
       [Render the COI disclosure under the title — the standing language — and preserve the editorial critical distance from the program's own self-presentation in any drafting.],
     ),
   ),
+  scope-limit: [
+    Over 100 participants hosted in 2022 describes reach. The single-program evaluation does
+    not identify the causal effect on retention, representation, or transfer to other
+    institutions.
+  ],
   references: (
     [National Academies / NSF research on undergraduate research experience effects on STEM persistence (broader literature against which the case sits).],
     [Cervantes, Floryanzia, Sharp, Gray-Roncal, & Johnson (2023), "Empowering Trailblazers toward Scalable, Systematized, Research-Based Workforce Development," _ASEE Annual Conference_, doi:10.18260/1-2--43271.],
@@ -665,13 +563,10 @@
   quote: [The deliverable is the replicable model, not the program brand. The pillars are operationalized for independent evaluation.],
   quote-source: "Editors' synthesis of Cervantes et al. (2023).",
   le-insight: [
-    CIRCUIT is a peer-reviewed eight-pillar workforce-development
-    program for STEM trainees from trailblazing backgrounds, with
-    longitudinal outcomes over six program cycles. The strongest
-    honest framing is self-authored multi-cycle program
-    evaluation; an external comparative would add the causal
-    half. COI under the title — editor is senior author — is
-    binding.
+    CIRCUIT is a documented learning intervention. The eight pillars create opportunities to
+    develop and apply research skills under mentorship, with evidence from a
+    program-authored evaluation. Cohort reach, skill development, retention and portability
+    are separate claims.
   ],
   lens-approach: [
     CIRCUIT workforce model is the equity-engineered
@@ -1144,7 +1039,7 @@
   year: "2014 – present",
   domains-list: ("K-12 mathematics", "homework support", "formative assessment"),
   modes-code: "TKD",
-  impact: "Cluster RCT across 43 schools and 2,850 students (Maine): 7th-graders assigned to ASSISTments outperformed controls on end-of-year math; largest gains for lower-performing students; the North Carolina replication (Feng et al. 2023) found larger gains for students of color (g = 0.14) and Hispanic students (g = 0.13) in a sample chosen for national demographic representativeness; the North Carolina replication found a sustained effect at the end of 8th grade, one year after the intervention ended (Hedges' g = 0.10)",
+  impact: "Maine’s randomized study found higher grade-7 math scores. The North Carolina replication found a positive grade-8 effect of about 0.10 SD one year after the intervention.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
@@ -1152,102 +1047,34 @@
   lens-anchor: "D2/PT4",
   leo-anchor: "LEO-2, LEO-4",
   summary: [
-    The Roschelle, Feng, Murphy, and Mason cluster RCT (AERA
-    Open 2016), conducted across 43 schools and 2,850 students in Maine,
-    found that 7th-graders assigned to ASSISTments outperformed
-    controls on end-of-year mathematics, with the largest gains
-    for lower-performing students. The North Carolina replication (Feng et al. 2023) reported larger gains for students of color and for Hispanic students — a finding the nearly all-white (~93%) Maine trial could not have produced — and found the 7th-grade effect persisted into
-    8th-grade outcomes. A
-    subsequent Arnold Ventures-funded extension tested a
-    lower-cost virtual-training adaptation in predominantly
-    rural areas, with an 8th-grade follow-through extension that Arnold Ventures and WestEd ended when the study design departed from the planned RCT. The case is one of the few
-    EdTech tools in the corpus with replicated multi-state RCT
-    evidence at meaningful effect sizes and with deliberate
-    attention to the heterogeneity that matters most for
-    equity outcomes. Pair with Case 17 (spaced education
-    RCTs) for the replication-discipline thread. Open questions
-    the authors carry: whether the virtual-training adaptation
-    matches the in-person-training arm; whether the effect
-    persists post-grade-8.
+    ASSISTments pairs math homework feedback and hints with teacher reports and professional
+    development. The Maine randomized study found higher grade-7 math achievement,
+    especially for students with lower initial achievement. The North Carolina replication
+    assigned 63 schools and found a positive effect of about 0.10 SD on the grade-8 state
+    test one year after the intervention. The grade-7 state test was canceled during
+    COVID-19, so that estimate is a follow-up effect rather than a measured persistence
+    pattern on the same state test. Some subgroup estimates were larger than the overall
+    result and require cautious interpretation.
   ],
   sections: (
-    [
-      ASSISTments is structurally different from the intelligent
-      tutoring systems that dominate the K-12 EdTech evidence
-      base. It augments homework rather than replacing
-      curriculum; it does not require the institutional commitment
-      to a new instructional system that Cognitive Tutor and its
-      peers require; and the research team behind it (Heffernan
-      and collaborators) has deliberately designed the platform
-      around an evidence-generation loop with classroom teachers.
-      The cluster RCT Roschelle et al. published in 2016 is the first statewide evaluation of the platform, and it was designed to support claims a single-site trial could not support.#cn()
-    ],
-    [
-      The trial cluster-randomized 43 schools in Maine
-      and assigned 2,850 7th-grade students to either an
-      ASSISTments condition or a business-as-usual homework
-      condition. The outcome instrument was end-of-year
-      mathematics achievement. The headline finding is positive:
-      ASSISTments-assigned students outperformed controls. The
-      effect is meaningful in size, and the cluster randomization
-      supports an inference at the school level rather than only
-      at the student level. The teacher-side change required for
-      the intervention was deliberately minimized — the platform
-      is built around teacher-assigned homework problems, with
-      the formative-assessment and feedback loops automated — so
-      the trial estimates an effect achievable under realistic
-      adoption conditions.#cn()
-    ],
-    [
-      The heterogeneity finding is what makes the case
-      equity-relevant. Effect-size estimates were largest for
-      lower-performing students. The North Carolina replication (Feng et al. 2023) reported that students of color benefited more than the average effect would suggest (Hedges' g = 0.14, and 0.13 for Hispanic students) — a finding the nearly all-white (~93%) Maine sample could not have produced, and not an outcome the 2016 trial was powered to estimate. The pattern is the one Case 55
-      (Engler / enrollment algorithms) names as the inversion
-      target: prediction and adaptive feedback used to trigger
-      support rather than to gatekeep aid.#cn()
-    ],
-    [
-      The North Carolina replication (Feng et al. 2023) extended the evaluation into a longitudinal follow-through, finding the effect sustained at the end of 8th grade, one year after the intervention ended — a persistence finding that the
-      EdTech evidence base does not consistently report, and
-      that converts the case from a single-year effect-size
-      study into a multi-year follow-through case. A subsequent
-      Arnold Ventures-funded extension tested a lower-cost
-      virtual-training adaptation in predominantly rural areas
-      with an 8th-grade follow-through extension that Arnold Ventures and WestEd ended when the study design departed from the planned RCT. The replication structure — trial,
-      replication, longitudinal follow-through, adaptation
-      tested under different deployment conditions — is the
-      closed-loop evidence architecture the corpus's EdTech
-      cases mostly aspire to and rarely report.#cn()
-    ],
-    [
-      The honest open questions the case carries are the ones
-      the research team itself names. Whether the lower-cost
-      virtual-training adaptation matches the in-person-training
-      arm's effect size is still under analysis. Whether the
-      effect persists past grade 8 is the longer-horizon
-      question that the corpus's evaluation-horizon discipline
-      (Case 84) directly applies to. Pair the case with Case
-      127 (Cognitive Tutor at-scale evaluation) for the
-      evaluation-horizon thread, with Case 17 (spaced education
-      RCTs) for the replication-discipline thread, and with
-      Case 55 (Engler enrollment algorithms) for the
-      prediction-triggers-support inversion — the equity-
-      relevant heterogeneity finding here is the structural
-      complement to Engler's gatekeeping critique.
-    ],
+    [The intervention targets a coupled learning task. Students get immediate feedback and hints, and teachers receive reports showing which problems and misconceptions need further work. Teacher professional development includes using reports to revise homework review and classroom instruction.#cn()],
+    [The Maine trial enrolled schools across the state and analyzed 43 schools and 2,850 seventh graders. It compared the combined intervention with usual homework practice and found higher end-of-year math scores, with stronger gains among students with lower prior achievement.#cn()],
+    [The North Carolina replication assigned 63 schools. State grade-7 testing was canceled and a supplemental online readiness measure was used. The preregistered grade-8 state-test analysis included 5,991 of 9,073 students with baseline scores. Some students taking accelerated or alternative courses did not take the grade-8 test. The grade-8 estimate was approximately 0.10 SD. Subgroup point estimates cannot by themselves establish a difference in impact.#cn()],
+    [A separate study planned to evaluate a lower-cost virtual teacher-training model. The funder and WestEd ended the grade-8 follow-up extension when the study design changed. The North Carolina result cannot substitute for evidence about the modified teacher-training design.#cn()],
+    [The next useful comparison would observe teacher uptake and instructional choices alongside pupil performance and access. Test the training model and local implementation explicitly before attributing results to the software alone.],
   ),
   beats: (
-    "Roschelle et al. 2016 cluster RCT: 43 schools, 2,850 students (Maine); ASSISTments-assigned 7th-graders outperformed controls",
-    "Heterogeneity: largest gains for lower-performing students; a later moderator analysis (Murphy et al. 2020) reported larger minority gains — fragile in the ~93%-white sample, not pre-specified",
-    "Feng et al. 2023 (North Carolina): effect sustained at end of 8th grade, one year post-intervention (g = 0.10)",
-    "Arnold Ventures extension: lower-cost virtual-training adaptation in rural areas, longitudinal through end of 8th grade",
-    "Pair with Case 84 (Cognitive Tutor horizon), Case 17 (spaced ed RCTs), Case 55 (Engler — equity-relevant inversion of gatekeeping)",
+    "Students get timely feedback and teachers use evidence to adjust instruction",
+    "Teacher professional development is part of the intervention",
+    "Maine’s grade-7 randomized result favored ASSISTments",
+    "North Carolina found a grade-8 follow-up effect after interrupted grade-7 testing",
+    "The virtual teacher-training extension ended after a change in study design",
   ),
   approaches: (
     during: (
       [Pre-specify equity-relevant heterogeneity outcomes before running the trial rather than mining them afterward; the ASSISTments minority-benefit finding surfaced only in a later moderator analysis and is fragile in a nearly all-white sample — a caution about trusting subgroup effects a trial was not powered to estimate.],
       [Design the teacher-side change to the minimum required for the intervention to operate; the case's external-validity strength depends on its having estimated an effect achievable under realistic adoption conditions.],
-      [Build the longitudinal follow-through into the trial's data infrastructure from the start; the 7th-to-8th-grade persistence finding required data structures that single-year trials do not necessarily provide.],
+      [Build the longitudinal follow-through into the trial's data infrastructure from the start; the one-year follow-up required data structures that single-year trials do not necessarily provide.],
     ),
     after: (
       [Publish the heterogeneity result with the aggregate result; the case's equity-relevant pedagogical value depends on the heterogeneity finding being on the same page as the average effect.],
@@ -1255,34 +1082,31 @@
       [Carry the case in syllabi alongside Case 84 so the evaluation-horizon discipline and the heterogeneity-pre-specification discipline are taught together; the two methodological lessons are independent and both matter for EdTech-evaluation design.],
     ),
   ),
+  scope-limit: [
+    The North Carolina grade-8 state-test estimate is a one-year follow-up result. The same
+    state assessment was not administered in grade 7, and some students took a different
+    grade-8 assessment.
+  ],
   references: (
-    [Heffernan, N. T., & Heffernan, C. L. (2014), "The ASSISTments ecosystem," _International Journal of AI in Education_ 24:470–497 — platform design and research-loop description.],
-    [Roschelle, J., Feng, M., Murphy, R. F., & Mason, C. A. (2016), "Online Mathematics Homework Increases Student Achievement," _AERA Open_ 2(4):1–12, doi:10.1177/2332858416673968.],
-    [Feng, M., Huang, C., & Collins, K. (2023), _Technology-Based Support Shows Promising Long-Term Impact on Math Learning_, WestEd — the North Carolina replication, the equity heterogeneity finding, and the 8th-grade persistence result.],
-    [Arnold Ventures grant documentation of the virtual-training-adaptation arm — including the 8th-grade extension that WestEd and Arnold Ventures ended when the design departed from the planned RCT.],
+    [#link("https://files.eric.ed.gov/fulltext/EJ1194398.pdf")[Roschelle et al. (2016), intervention and teacher PD]],
+    [#link("https://doi.org/10.1177/2332858416673968")[Roschelle et al. (2016), Maine randomized results]],
+    [#link("https://ies.ed.gov/use-work/awards/efficacy-assistments-online-homework-support-middle-school-mathematics-learning-replication-study")[IES and WestEd, North Carolina replication and assessment change]; #link("https://eric.ed.gov/?id=ED659541")[Feng et al., follow-up sample and models]],
+    [#link("https://www.arnoldventures.org/stories/randomized-controlled-trial-of-assistments-virtual-training-model-a-lower-cost-adaptation-of-the-assistments-web-based-study-tool-aimed-at-increasing-math-achievement")[Arnold Ventures, virtual teacher-training extension update]],
   ),
-  quote: [The largest gains are for lower-performing students. The North Carolina replication reports larger gains for students of color — a result the nearly all-white Maine sample could not have produced, and not what the 2016 trial was powered to estimate.],
+  quote: [
+    Replication makes a case stronger when the study contrast, implementation and outcome
+    differences stay visible.
+  ],
   quote-source: "Editors' synthesis of Roschelle et al. (2016) and Feng, Huang & Collins (2023).",
   le-insight: [
-    ASSISTments is the case in the corpus with the cleanest
-    closed-loop evidence architecture for EdTech: cluster RCT,
-    longitudinal follow-through into the next grade, and an
-    adaptation arm under different deployment conditions. The
-    equity-relevant heterogeneity finding is the exception and is
-    treated as one: it surfaced in the North Carolina replication, was not pre-specified, and had no chance of surfacing in the nearly all-white Maine trial. The case grounds the
-    closed-loop evaluation anchor in EdTech the same way Case 40
-    grounds it in team-science training.
+    The tested package includes student feedback, formative information for teachers and
+    support to use it. Replication across settings strengthens the evidence for the package.
+    It leaves open which teacher and student mechanisms explain the effects.
   ],
   lens-approach: [
-    ASSISTments is the closed-loop EdTech evaluation case
-    (induced 2.3; LENS D2/PT4). LENS uses it in Domain 2
-    (Iterative Development) for the teacher-side minimum-change
-    design discipline and in Domain 4 (Test and Evaluation) for
-    the heterogeneity-pre-specification and longitudinal-
-    follow-through structure. Pair with Case 84 (Cognitive
-    Tutor at-scale evaluation horizon), Case 17 (spaced
-    education RCTs), and Case 55 (Engler enrollment algorithms
-    inversion — prediction-triggers-support).
+    Compare the tests, samples, time horizons, teacher support and outcome estimates across
+    the trials. Report effects for the students included and distinguish subgroup estimates
+    from interaction tests. Test a virtual-training adaptation as a separate intervention.
   ],
   literature-items: (
     [Roschelle et al. (2016), _AERA Open_ — ASSISTments cluster RCT],
@@ -2008,7 +1832,7 @@
   year: "2024",
   domains-list: ("tutoring", "hybrid human-AI systems", "K-12 education"),
   modes-code: "TKD",
-  impact: "Three quasi-experimental studies of hybrid human-AI tutoring deployments reported improvements in student learning relative to comparison conditions; the AI is positioned as augmentation, not delegation; the human tutor retains authorization to override and re-direct",
+  impact: "Three school studies reported changes in software engagement, in-platform progress and tutoring availability. The paper reports no new external achievement result.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
@@ -2016,107 +1840,32 @@
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-2, LEO-3",
   summary: [
-    Thomas et al.'s LAK 2024 paper, "Improving Student
-    Learning with Hybrid Human-AI Tutoring: A Three-Study
-    Quasi-Experimental Investigation," reports three quasi-
-    experimental studies of hybrid deployments where AI
-    augmentation is added to human tutoring rather than used to
-    replace it. The headline finding is that learning outcomes improved in each of the three studies, and only Site 1 carried a control condition, while Sites 2 and 3 compared students against their own pre-treatment baseline. The contribution the case carries for the
-    LENS framework is the design positioning: the AI is
-    augmentation, the human tutor retains the authorization to
-    override and re-direct, and the measured outcome is student
-    learning rather than AI-system fidelity. The case is the
-    small-tier intervention-side counterpart to Case 20 (TREWS,
-    the clinician-AI teaming case that worked) translated into
-    education. Pair also with Cases 78 and 68 (CIRCUIT human-
-    AI workforce) and Case 5 (Epic Sepsis, the delegation
-    case that did not work). Open questions: longitudinal
-    persistence; transfer to lower-resource tutoring contexts
-    where human-tutor availability is the binding constraint.
+    Thomas et al. evaluated hybrid human–AI math tutoring in three middle schools. At Site
+    1, adding tutoring increased time using the software relative to teacher plus software,
+    without a significant additional average effect on questions answered or skills marked
+    proficient. Site 2 reported more lessons passed for below-grade-level students during
+    tutoring and possible interruption for students already at or above grade level. Site 3
+    compared two tutoring intensities with changes in scheduling and observed more completed
+    workspaces per hour. These are software-based process and progress measures.
   ],
   sections: (
-    [
-      The deployment record for AI in tutoring has been pulled
-      in two directions. The fully-automated tutoring track —
-      from Cognitive Tutor through LLM-based tutoring (Case 88)
-      — has tested whether AI alone can replace or substantially
-      reduce the human-tutor role. The augmentation track has
-      tested whether AI can extend the reach and effectiveness
-      of human tutors, with the AI positioned as a tool the
-      tutor uses rather than as a substitute for the tutor.
-      Thomas et al.'s LAK 2024 paper is the strongest published
-      evaluation of the augmentation track to date, and it
-      reports three quasi-experimental studies that converge on
-      a positive finding.#cn()
-    ],
-    [
-      The three studies test variants of the augmentation
-      pattern in K-12 tutoring deployments. The AI supports the
-      human tutor with information surfacing, problem
-      recommendation, and student-progress visibility; the human
-      tutor retains the conversational and pedagogical lead.
-      Only the first site carried a math-software-only control condition; the second and third compared students against their own pre-treatment usage, and the third compared two tutoring intensities against each other. Across the three studies, the
-      hybrid condition produced measurable improvements in
-      student learning. The replication structure across the
-      three studies — same authorship team, varying institutional
-      context, converging direction of effect — is the
-      methodological backbone of the case.#cn()
-    ],
-    [
-      The design positioning the case carries for the LENS
-      framework is the augmentation-not-delegation frame. The
-      AI is positioned as augmentation, the human tutor retains
-      the authorization to override and re-direct, and the measured outcome is student progress inside the learning software, with impact on external assessments still untested. This is the design pattern that worked in
-      clinical-decision-support at Case 20 (TREWS) and that
-      did not work at Case 5 (Epic Sepsis) — where TREWS
-      preserved clinician authorization and built the explanation
-      structure that supported it, the Epic Sepsis deployment
-      pattern collapsed clinician judgment into alert
-      compliance. Hybrid human-AI tutoring is the educational
-      analog of the TREWS pattern, and the LAK 2024 paper is
-      the evidence base that grounds the analog.#cn()
-    ],
-    [
-      The case anchors with the CIRCUIT pair (Cases 78 and
-      68) at the workforce-augmentation layer. CIRCUIT
-      proofreading positions human capability as the recovery
-      mechanism for automation failure at petabyte scale; the
-      CIRCUIT workforce model builds the capability in the
-      first place; hybrid human-AI tutoring positions AI as
-      augmentation of an already-capable human tutor. The three
-      cases together teach the augmentation-and-correction
-      pattern across three deployment substrates — connectomics
-      proofreading, neuroscience-workforce development, and
-      tutoring — and they ground the curriculum's machine-
-      teaming and delegation-with-revocation anchors at each
-      substrate.#cn()
-    ],
-    [
-      The open questions the case carries are the ones the
-      authors name. Longitudinal effect persistence is not yet
-      in the evidence base — the three quasi-experimental
-      studies report end-of-intervention outcomes, not
-      multi-year follow-through. Whether the design transfers
-      to lower-resource tutoring contexts, where human-tutor
-      availability is the binding constraint and the
-      augmentation-of-a-tutor frame may not apply, is the
-      open generalization question. The quasi-experimental
-      design is honest about its causal-inference limits —
-      randomization is not at the level a cluster RCT would
-      provide — and the case carries the qualification. Persistence, transfer, and the tutor-scarce-context generalization stay open.
-    ],
+    [The design combines adaptive math software with human tutoring. Tutors provide contextual help and make pedagogical decisions while the software supplies practice and feedback. Across three middle schools, implementations varied in staffing, dashboard availability and timing.#cn()],
+    [Site 1 compared a software-only group with a group that added a math teacher and then tutoring. Relative to teacher plus software, added tutoring increased time spent on the platform. The additional average effects on questions answered and skills marked proficient were not significant. Lower-pretest students tended to benefit more on the measured platform outcomes.#cn()],
+    [Site 2 used a before-and-during comparison without a concurrent control. Students below grade level passed more software lessons per week during tutoring. Students at or above grade level did not show the same gains. The authors hypothesize that round-robin tutoring may interrupt already-engaged students.#cn()],
+    [Site 3 increased tutor availability from roughly one per eight students to one per four, with simultaneous changes to session timing. Students completed an additional 0.36 MATHia workspaces per hour. The authors distinguish these intermediate observations from independent measures of achievement and report no new external achievement result.#cn()],
+    [Use the findings to test when tutor judgment and dashboard support help students and when intervention interrupts productive work. Evaluate retention or transfer on an independent task, with student agency and tutor workload measured separately.],
   ),
   beats: (
-    "Thomas et al. LAK 2024: three quasi-experimental studies of hybrid human-AI tutoring",
-    "Headline: outcomes improved at all three sites; only Site 1 carried a control group, Sites 2 and 3 compared against pre-treatment baselines",
-    "Design positioning: AI as augmentation, human tutor retains override authorization, measured outcome is student learning",
-    "Educational analog of Case 20 (TREWS clinician-AI teaming); contrast with Case 5 (Epic Sepsis delegation collapse)",
-    "Open: longitudinal persistence; transfer to lower-resource tutoring where human-tutor availability is the binding constraint",
+    "Tutors use adaptive software alongside their own pedagogical judgment",
+    "Site 1 found additional time on task after adding tutoring",
+    "Site 2 found differences by student need using an uncontrolled before–during comparison",
+    "Site 3 compared tutoring intensities and measured workspaces completed",
+    "External achievement, delayed learning and transfer remain open",
   ),
   approaches: (
     during: (
       [Position the AI as augmentation explicitly in the design documentation, not implicitly in the deployment pattern; the augmentation-vs-delegation distinction is the design choice that decides the rest and should be named as such.],
-      [Preserve human-tutor authorization to override and re-direct as a system-design requirement, not as a discretionary affordance; the comparison with Case 5 (Epic Sepsis) is that override authorization collapses when the system pattern does not actively preserve it.],
+      [Preserve human-tutor authorization to override and re-direct as a system-design requirement, not as a discretionary affordance; study whether tutors can use that authority under workload and timing constraints.],
       [Measure the student-learning outcome, not the AI-system-fidelity outcome; the case's pedagogical framing depends on the outcome instrument being the educationally relevant one, not the AI-development-internal one.],
     ),
     after: (
@@ -2125,35 +1874,30 @@
       [Pair the case with Case 20 (TREWS) in the curriculum so the augmentation-and-override pattern is taught across clinical and educational substrates; the two cases together ground the delegation-with-revocation LEO with two converging instances.],
     ),
   ),
+  scope-limit: [
+    No new external achievement, delayed retention or independent transfer result was
+    reported. Site 3 changed several implementation features together.
+  ],
   references: (
-    [Thomas, D. R. et al. (2024), "Improving Student Learning with Hybrid Human-AI Tutoring: A Three-Study Quasi-Experimental Investigation," _LAK '24_, doi:10.1145/3636555.3636896.],
-    [Koedinger, K. R. et al. — Cognitive Tutor literature as the fully-automated track the augmentation track contrasts with.],
-    [Case 20 (TREWS) reference set — Henry et al. (2022), _Nature Medicine_ — clinician-AI teaming analog.],
-    [Case 5 (Epic Sepsis) reference set — Wong et al. (2021), _JAMA Internal Medicine_ — delegation-collapse analog.],
+    [#link("https://arxiv.org/html/2312.11274")[Thomas et al. (2024), intervention and Methods §3]],
+    [#link("https://arxiv.org/html/2312.11274")[Thomas et al. (2024), Site 1 and Tables 4–5]],
+    [#link("https://arxiv.org/html/2312.11274")[Thomas et al. (2024), Site 2 results and discussion]],
+    [#link("https://arxiv.org/html/2312.11274")[Thomas et al. (2024), Site 3 and §5 limitations on achievement evidence]],
   ),
-  quote: [The AI is positioned as augmentation, not delegation. The human tutor retains the authorization to override and re-direct. The measured outcome is student learning, not AI-system fidelity.],
+  quote: [
+    More opportunities to practice and more completed software lessons are observable. A
+    separate assessment is needed to establish achievement.
+  ],
   quote-source: "Editors' synthesis of Thomas et al. (2024).",
   le-insight: [
-    Hybrid human-AI tutoring is the educational analog of the
-    TREWS clinician-AI teaming pattern. AI is positioned as
-    augmentation; human tutor retains override authorization;
-    student-learning outcome is the measure. Three quasi-
-    experimental studies converge on positive learning effects.
-    The case pairs with Cases 20 (TREWS), 5 (Epic Sepsis),
-    and 68 / 78 (CIRCUIT) in the human-AI teaming thread and
-    grounds the delegation-with-
-    revocation LEO at the educational deployment.
+    The three deployments document ways to combine tutor judgment, practice software and
+    feedback. They support hypotheses about engagement and platform progress, with separate
+    tests needed for achievement, transfer and who benefits.
   ],
   lens-approach: [
-    Hybrid human-AI tutoring is the augmentation-not-delegation
-    case in education (induced 6.4; LENS D3/PT6). LENS uses it
-    in Domain 3 (Human-System Collaboration) for the
-    augmentation pattern and the override-authorization frame,
-    and in Domain 2 (Iterative Development) for the three-study
-    converging-design replication. Pair with Cases 20 (TREWS)
-    and 5 (Epic Sepsis) at the clinical analog, and with
-    Cases 78 and 68 (CIRCUIT) at the workforce-augmentation
-    analog.
+    Preserve the evidence level for each site. Specify an external achievement or transfer
+    task, observe tutor allocation and learner decisions, and check whether the staffing and
+    dashboard conditions can be reproduced.
   ],
   literature-items: (
     [Thomas et al. (2024), _LAK_ — hybrid human-AI tutoring three-study],
@@ -2540,127 +2284,56 @@
   year: "2012 – present",
   domains-list: ("education",),
   modes-code: "TK",
-  impact: "Six-year graduation rate 32% → 54%; equity gaps in graduation eliminated; 2,000+ more graduates per year",
+  impact: "Georgia State reported rising graduation rates alongside multiple reforms, including proactive advising. An 11-institution trial of a related advising package found no overall six-year effect and a positive graduation estimate at Georgia State.",
   diagram: dgm.dgm-gsu,
   kind: "intervention",
   summary: [
-    Georgia State University built a predictive-analytics advising system
-    that tracks some 800 risk factors per student and triggers proactive
-    outreach when early warning signs appear. It was designed with equity as a primary constraint — the explicit goal was to
-    eliminate, not reproduce, graduation gaps — and the alerts prompt human
-    advisors rather than making automated decisions. The six-year
-    graduation rate rose from 32% to 54%; Black and Pell-eligible students
-    now graduate at the same rate as their peers, and GSU produces roughly
-    2,000 more graduates a year. The difference from the algorithmic-bias
-    cases (46, 49, 191) is design: GSU built equity in from the start, used
-    predictions to trigger more human support rather than gatekeeping, and
-    tracked outcomes by demographic group as a primary metric.
+    Georgia State introduced GPS Advising in 2012. Alerts based on hundreds of flags
+    prompted advisors to offer students support while there was still time to act. The
+    university reported graduation gains from a 32% baseline dating to 2003 and narrowing or
+    closing some gaps in specific cohorts while undertaking several student-success reforms.
+    A separate randomized evaluation of a related advising package, MAAPS, found no average
+    six-year effect on graduation or persistence across 11 institutions. Georgia State’s
+    secondary institutional analysis reported a higher graduation rate with MAAPS.
   ],
   sections: (
-    // -- Background --
-    [
-      Georgia State was a regional commuter university where only about a
-      third of students finished in six years, with large gaps by race and
-      income. Like many institutions it had predictive data but such
-      systems, where they existed elsewhere, were typically used for triage
-      or gatekeeping — risking the reproduction of existing inequities
-      rather than their repair. A model that flags at-risk students can just
-      as easily steer them away as toward help; the same prediction serves
-      opposite ends depending on what the institution decides to do with it.#cn()
-    ],
-    // -- The Intervention --
-    [
-      Beginning in 2012, GSU deployed a predictive-analytics advising
-      system that monitors roughly 800 behavioral and academic risk factors
-      per student daily and fires an alert to an advisor when warning signs
-      — a missed assignment, a poor grade in a gateway course — appear. The
-      system was built with equity as a primary design constraint, with the
-      explicit aim of closing graduation gaps. Daily monitoring meant the
-      alert fired while there was still time to act — a slipping student was
-      caught at the missed assignment rather than at the failed semester,
-      when intervention could still change the outcome.#cn()
-    ],
-    // -- How It Worked --
-    [
-      The load-bearing design choice was the human-loop architecture:
-      alerts trigger proactive advising — a phone call, a meeting, a
-      financial-aid check — rather than automated decisions. Predictions
-      are used to deliver more support to at-risk students, not to gatekeep
-      them out. Human judgment stays in the loop, and the model functions
-      as decision support rather than decision-maker. Routing every alert
-      through an advisor rather than an automated action is what kept the
-      prediction in service of the student: the model identified who needed
-      attention, and a person decided what that attention should be.#cn()
-    ],
-    // -- The Evidence --
-    [
-      GSU's six-year graduation rate rose from 32% to 54%, and the
-      institution now produces some 2,000 additional graduates a year. The
-      graduation rate for Black students rose to match the overall rate,
-      and Pell-eligible students graduate at the same rate as non-Pell
-      students — the equity gap was eliminated rather than merely narrowed.
-      Eliminating the gap rather than narrowing it is the decisive result:
-      the overall rate rose while the disparities by race and income closed,
-      so the gain did not come at the expense of the students the system was
-      most at risk of leaving behind. The attribution carries a hedge that has to survive: most of the 32%-to-54% rise accumulated across a decade in which
-      GPS Advising (launched 2012) was one component of a broader bundle of
-      reforms — meta-majors, Panther Retention Grants, freshman learning
-      communities, block scheduling — so the isolated causal contribution of
-      predictive advising cannot be cleanly separated from the co-occurring
-      changes.#cn()
-    ],
-    // -- What Transferred --
-    [
-      GSU is the positive counterpart to the algorithmic-harm failures
-      earlier in this part and in Part VII (the A-Level algorithm, Case 49;
-      Robodebt, Case 191; educational predictive bias, Case 46). The same technical
-      capability — a predictive model — produced an equity gain rather than
-      an equity harm because of how it was framed and governed. The case is
-      the strongest evidence that construct definition and human-loop
-      architecture, not the model itself, determine whether prediction
-      helps or harms. Holding the technology constant and varying only the
-      design constraint and governance is what isolates the lesson: the same
-      predictive capability that harmed in those cases helped here, so the
-      framing and the human loop, not the model, are where intent lives.#cn()
-      GSU has since moved to export the model: in October 2020 it founded the National Institute for Student Success, which by the end of 2024 had engaged more than 130 campuses serving some 1.5 million students, while GSU's own
-      six-year graduation rate held steady near 53 percent — the test now
-      shifting from whether the bundle worked at one institution to whether
-      the advising-and-governance recipe transfers to others.#cn()
-    ],
+    [Georgia State reported a six-year graduation rate of 32% in 2003 and differences by income and race. Predictive advising was one of several subsequent reforms, including financial support, scheduling and degree-pathway changes.#cn()],
+    [GPS Advising launched in 2012. The system tracked hundreds of academic flags and sent an alert to an advisor, who could contact a student and identify a practical next step. The intended work was diagnosis and support while the student still had options.#cn()],
+    [The intervention depended on advisors interpreting alerts alongside individual context, having time to respond and finding services a student could access. Students’ ability to understand and choose among options is part of the capability claim, alongside the quality of the prediction and the offer of help.],
+    [The university’s historical completion trends reflect multiple changes. A separate 11-institution randomized evaluation of MAAPS, a related advising package, found no overall effect on graduation or persistence at six years. The Georgia State site’s secondary analysis reported a 7-percentage-point graduation increase and an exploratory estimate of 15 points among Black students. Georgia State was the only site to continue MAAPS advising after year three.#cn()],
+    [The evidence does not hold technology constant across Georgia State and other algorithm cases. Use the contrast to generate design hypotheses about human discretion and recourse. Test transfer with observed advising interactions, student agency, graduation and subgroup outcomes in the new setting.],
   ),
   beats: (
-    "GSU graduated only a third of students in six years, with large race and income gaps",
-    "GSU deployed daily monitoring of 800 risk factors with equity as a primary design constraint",
-    "Alerts route through advisors as decision support, delivering proactive outreach rather than gatekeeping",
-    "Graduation rose 32 to 54 percent and the equity gap was eliminated rather than narrowed",
-    "Construct definition and human-loop architecture, not the model itself, determine whether prediction helps",
+    "Georgia State implemented several reforms after a low historical completion baseline",
+    "GPS alerts prompted human advisors to reach students before problems compounded",
+    "Institutional trends cannot isolate an effect of GPS Advising",
+    "The separate MAAPS trial found no overall effect but a higher GSU site graduation estimate",
+    "Transfer requires evidence about local advising, student opportunity and subgroup outcomes",
   ),
+  scope-limit: [
+    The MAAPS experiment evaluated a related intervention, not the historical GPS rollout.
+    Its Georgia State estimate is a site analysis and the Black student estimate is
+    exploratory.
+  ],
   references: (
-    [Georgia State University institutional research and Strategic Plan reports — graduation-rate and equity data.],
-    [Fausset, R., "Georgia State, Leading U.S. in Black Graduates, Is Engine of Social Mobility," _New York Times_, 15 May 2018 — the 800-factor advising model.],
-    [EDUCAUSE Review on GSU predictive advising — the human-loop architecture.],
-    [Renick, T. & Strom, A. (2020) on GSU's advising transformation — the system design and outcomes.],
-    [Complete College America, Game Changers documentation — dissemination of the model.],
-    [Georgia State University National Institute for Student Success (founded 2021) — reported engagement with 130-plus campuses and ~1.5 million students by 2024.],
+    [#link("https://files.eric.ed.gov/fulltext/ED591047.pdf")[Georgia State institutional account, 2003 baseline and reforms]],
+    [#link("https://success.gsu.edu/approach/")[Georgia State, GPS Advising launch and implementation]],
+    [#link("https://sr.ithaka.org/publications/maaps-advising-experiment-evaluation-6-years/")[Ithaka S+R (2023), six-year MAAPS evaluation, Tables 3, 9 and 12]],
   ),
-  quote: [Predictions trigger support, not gatekeeping.],
+  quote: [
+    A risk flag only creates an opportunity. An advisor and a student still have to make a
+    useful decision.
+  ],
   quote-source: "Editors' synthesis of the GSU advising model, drawn from Renick & Strom (2020) and Fausset's New York Times feature (15 May 2018)",
   le-insight: [
-    GSU is the positive counterpart to A-Level (49), Robodebt (191), and
-    educational algorithmic bias (46). The same technical capability —
-    a predictive model — was deployed under a different design
-    constraint and produced an equity outcome rather than an equity
-    harm. The case is the strongest available evidence that the
-    *construct definition* and the *human-loop architecture* determine
-    whether a predictive model produces good or harm, not the model
-    itself.
+    Predictive signals can support a capable advising workflow when advisors and students
+    have useful options and time to act. Separately evaluate the prediction, the advising
+    behavior, student choices and downstream outcomes.
   ],
   lens-approach: [
-    LENS treats GSU as the canonical positive case for predictive
-    analytics in education. LEN 4 examines the measurement architecture
-    that made equity a primary outcome. LEN 7 examines the governance
-    structure that kept the system as decision support rather than
-    automated decision. LEN 1 uses it as a problem-framing exemplar.
+    Compare the historical GPS rollout with the randomized MAAPS intervention and identify
+    what each can establish. Observe how advisors interpret risk, what support students can
+    use, and whether implementation and benefit vary across groups.
   ],
   literature-items: (
     [Renick & Strom (2020) on GSU's advising transformation],
@@ -2680,7 +2353,7 @@
     ),
     after: (
       [Track outcomes by demographic group as a primary metric, so the system is judged on whether it closes gaps rather than merely raises the average.],
-      [Confirm the overall gain does not come at the expense of the most at-risk students — eliminating the gap, not just narrowing it, is the test that the design held.],
+      [Measure whether the intended benefits and burdens vary across students and sites.],
       [Keep human judgment in the loop as the system scales, so prediction continues to deliver more support rather than drifting into automated gatekeeping.],
     ),
   ),
@@ -4311,32 +3984,18 @@
 #case(
   number: 91,
   slug: "lala-building-learning-analytics",
-  title: "LALA — Building Learning-Analytics Governance Capacity Across Latin America",
+  title: "LALA — Adapting Learning Analytics in Latin America",
   year: "2017 – 2020",
   domains-list: ("higher education (Latin America)", "learning analytics", "cross-national governance"),
   modes-code: "KN",
-  impact: "An EU-funded multi-country project (Chile, Ecuador) that adapted the European SHEILA protocols rather than importing Global-North tools unchanged; 37 manager interviews, 16 focus groups with 51 teaching staff and 45 students, and surveys of 1,884 students and 368 staff produced a stakeholder needs map, and the project published the four-dimension LALA Framework for institutional adoption",
+  impact: "Universities in Chile and Ecuador gathered stakeholder evidence, adapted analytics tools and published an adoption framework. Project records document pilots in 2019–2020.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
   induced-anchor: "5.1",
   lens-anchor: "D5/PT4",
   leo-anchor: "LEO-5, LEO-4",
-  summary: [
-    The LALA (Building Capacity to Use Learning Analytics to Improve Higher Education in Latin America) project, funded
-    under EU grant 586120-EPP-1-2017-1-ES, ran from 2017 to 2020
-    across Chilean and Ecuadorian universities. The project began by adapting rather than importing: the European SHEILA project's interview, focus-group and survey protocols were translated and reworked for four Latin American universities, on the grounds that regional adoption had lagged and the needs had never been measured locally. Through structured interviews with
-    administrators and focus groups with students and teachers, the
-    Hilliger et al. team (_Internet and Higher Education_, 2020)
-    surfaced what stakeholders actually needed for adoption to be locally legitimate, and the project published the LALA Framework — four dimension manuals, institutional, technological, ethical, and community, that an institution works through before it deploys. The honest limit preserved verbatim: this is
-    adoption-readiness and capacity-building evidence, not yet
-    long-run outcome evidence that the deployed systems improved
-    student retention or learning. The contribution is the
-    participatory governance method that made adoption locally
-    legitimate — and the case is the non-US companion to OU Analyse
-    (Case 81), where governance-by-design unblocked deployment in
-    a different cross-cultural context.
-  ],
+  summary: [The LALA team adapted European research instruments to study local needs in Chilean and Ecuadorian universities. Interviews, focus groups and surveys informed a framework covering institutional, technical, ethical and community concerns. The consortium later reported pilots of locally adapted tools, including advising and early-warning tools. The studies and pilot reports support claims about needs, design and implementation.],
   sections: (
     [
       Learning analytics as a field is heavily Global-North-shaped.
@@ -4363,7 +4022,7 @@
       governance is differently mature.#cn()
     ],
     [
-      The honest limit survives into the case. The published evidence is needs and capacity-building evidence: the framework was developed through the participatory process, and the project produced trained local teams with the capacity to lead adoption in their own institutions. The authors put adoption and evaluation of implemented tools in future work. What the evidence does *not* yet establish is
+      The needs study documents how stakeholder input shaped the framework. Project records also describe local training and tool adaptation. The needs study leaves evaluation of implemented tools open. The #link("https://comunidadlala.com/")[consortium’s pilot reports] describe work in 2019–2020. What the evidence does *not* yet establish is
       that the deployed systems improved long-run student
       retention or learning outcomes. The case is teachable on the
       governance method — the participatory route to local
@@ -4421,14 +4080,7 @@
     long-run outcome evidence — is what the case carries, and the
     outcome study is the next one.
   ],
-  lens-approach: [
-    LALA is the non-US participatory-governance case
-    (induced 5.1; LENS D5/PT4) — Domain 5 for the cross-regime
-    participatory method; Domain 4 on *Judgment under
-    inadequate evidence* (4.4) — adoption-readiness evidence,
-    not closed outcome proof. Pair with Case 81 (OU) and Case 189
-    (SyRI).
-  ],
+  lens-approach: [Map what an adviser must understand and do when a student is flagged. Include students and staff in design decisions. Instrument whether advisers can interpret a signal, check its basis and offer timely support. Evaluate the workflow in a pilot, then refine the tool and governance together.],
   literature-items: (
     [Hilliger et al. (2020), _Internet and Higher Education_, doi:10.1016/j.iheduc.2020.100726],
     [LALA CANVAS — project artifact],
@@ -4439,6 +4091,7 @@
     [Specify the evidence tier honestly for an adoption-readiness case in your context: capacity-building and process evidence is what you can publish now; long-run outcome evidence is the next study. Where in your communication is the tier most at risk of being smoothed away?],
   ),
   courses: ("LEN 4", "LEN 7", "LEN 8"),
+  scope-limit: [The needs study and project pilot reports do not establish long-term changes in retention or achievement.],
 )
 
 // ---- Case 92 — norways-national-expert-commission-on ----
@@ -4622,7 +4275,7 @@
   year: "2015 – present",
   domains-list: ("workforce development", "national L&D policy", "Asia-Pacific"),
   modes-code: "GKD",
-  impact: "Singapore's SkillsFuture pairs individual training credits with employer subsidies, a cross-sector skills framework, and a two-wave outcome survey (TRAQOM, at end-of-course and at three months — six months for courses ending before June 2024) — an MTI study of 2011–2014 cohorts found a 5.8% real wage premium for WSQ full-qualification trainees and 0.8% for Statement-of-Attainment trainees, with 87% of Work-Study Programme graduates employed full-time within six months",
+  impact: "SkillsFuture pairs training access and workforce pathways with participant surveys and separate employment measures. In 2024, 69% of respondents gave the highest rating to improved work performance after training.",
   kind: "intervention",
   scale: "big",
   evidence-source: "program-report",
@@ -4631,108 +4284,27 @@
   lens-anchor: "D5/PT4",
   leo-anchor: "LEO-2, LEO-5, LEO-3",
   summary: [
-    Singapore's SkillsFuture Movement, launched in 2015, pairs
-    individual training credits with employer subsidies, a
-    cross-sector skills framework, and one of the most ambitious
-    national L&D measurement instruments deployed at scale: the
-    two-wave TRAQOM survey, administered at end-of-course and at
-    six months post-training, paired with labor-market data.
-    Self-reported figures from the 2024 Year-in-Review are
-    strong: 98% of trainees report being able to perform better
-    at work; 93% report the course played a pivotal role. A separate
-    Work-Study Programme Outcomes Survey found 87% of graduates
-    employed full-time within six months (2019 cohort; the 2024
-    review reports more than 9 in 10). A 2018 MTI study found a
-    5.8% real wage premium
-    for WSQ-trained workers. The honest reading the case carries
-    into print: self-report dominates the headline numbers, and
-    the program has not been subjected to a rigorous
-    quasi-experimental external evaluation that would isolate
-    the program's causal effect from underlying labor-market
-    trends. SkillsFuture is the non-US national-scale L&D case
-    the corpus needs for both the corporate / workforce L&D gap
-    and the non-US/UK/EU gap. The evidence-tier flag is
-    practice-synthesis: the program design and the TRAQOM
-    instrument are documented in SSG annual reports and in ILO
-    and Springer analyses, the headline outcomes are
-    self-report, and future validation — particularly
-    quasi-experimental causal evaluation — is ongoing.
+    Singapore’s SkillsFuture pairs training credits, employer support, a skills framework
+    and work-study pathways. Its TRAQOM surveys track participants’ experience and perceived
+    application of learning. The 2024 review reported highest-rating shares of 69% for
+    better work performance, 64% for career advancement and 84% for transferability of
+    learning insights. An earlier government comparison study estimated wage differences for
+    two Workforce Skills Qualifications groups in 2011–2014 cohorts. These sources cover
+    different participants, measures and programs.
   ],
   sections: (
-    [
-      SkillsFuture was launched in 2015 as a Singapore-wide
-      workforce-capability program at the seam between
-      individual upskilling, employer demand, and state
-      coordination. The program design pairs individual
-      training credits (SkillsFuture Credit), employer
-      subsidies for workforce training, a cross-sector skills
-      framework that defines competencies and progression paths
-      across industries, and a Work-Study Programme that
-      embeds learners in employer contexts during training.#cn()
-    ],
-    [
-      The measurement instrument is unusually ambitious for a
-      national L&D program. The Training Quality and Outcomes
-      Measurement framework (TRAQOM) is a two-wave outcome
-      survey administered at end-of-course and at six months
-      post-training. Employment and wage outcomes are measured separately — by the Work-Study Programme Outcomes Survey and by MTI's administrative-data studies — not inside TRAQOM itself. The
-      design crosses the Kirkpatrick Level-2 / Level-3 seam
-      (Case 79) at policy level, not only program level.#cn()
-    ],
-    [
-      The 2024 Year-in-Review reports headline figures: 98% of
-      trainees report being able to perform better at work;
-      93% report the course played a pivotal role. A separate
-      Work-Study Programme Outcomes Survey found 87% of
-      graduates employed full-time within six months (2019
-      cohort; the 2024 review reports more than 9 in 10
-      employed). A Ministry of Trade and Industry study of the 2011–2014 cohorts found a 5.8% real wage premium for WSQ full-qualification holders and 0.8% for holders of a Statement of Attainment. The labor-market figures are the
-      strongest available external corroboration of the
-      self-report data.#cn() Since 2024 the program has broadened
-      well beyond credits and surveys: the SkillsFuture Level-Up
-      Programme gave Singaporeans aged 40 and over a S\$4,000 credit
-      top-up (May 2024) and, from 2025, a training allowance of up to
-      S\$3,000 a month for full-time reskilling, while the SkillsFuture
-      Jobseeker Support scheme (launched April 2025) added up to
-      S\$6,000 over six months for the involuntarily unemployed —
-      extending the model from upskilling into income-supported
-      labor-market transition.
-    ],
-    [
-      The honest reading is the teaching point.
-      Self-report dominates the headline outcomes. The program
-      has not been subjected to a rigorous quasi-experimental
-      external evaluation that would isolate the program's
-      causal effect from underlying labor-market trends — and
-      Singapore's labor market has been strong across the
-      program's deployment period. The TRAQOM design is one of
-      the strongest national L&D instruments deployed, and
-      what it cannot yet do is what no national L&D instrument
-      yet does well: produce decision-grade causal evidence at
-      population scale. Future validation is ongoing.#cn()
-    ],
-    [
-      The LENS teaching point is that the program is a
-      non-US national-scale case for the corporate / workforce
-      L&D cluster (Cases 79, 65, 83, 70) and a non-US/UK/EU
-      case for the geographic-coverage gap. The amended LEO on
-      collaboration measurement is directly exercised: TRAQOM
-      measures across employer-employee-state, not only
-      across the training organization. Pair with Case 18
-      (PEPFAR) for the global-health workforce-capability
-      counterpart, and with Case 70 (HILS) for the
-      design-side practitioner pattern that the SSG program
-      operationalizes at policy scale. Evidence-tier flag is
-      practice-synthesis; the design is documented, the
-      causal magnitudes are open.#cn()
-    ],
+    [SkillsFuture launched in 2015 as a national workforce development effort. Training credits and employer participation help workers access training. The skills framework and work-study pathways connect training with occupational progression.#cn()],
+    [TRAQOM gathers learner feedback on course quality and later application. Its survey measures differ from direct skill assessment and from the distinct instruments reporting employment and earnings. Employers’ ability to give workers time and opportunities to apply the skills is a separate part of the system.#cn()],
+    [The official 2024 Year-in-Review reports highest-rating percentages of 69% for improved work performance, 64% for career advancement and 84% for transferability. It explicitly distinguishes the scoring convention from prior reports. The percentages are participant reports, and Career Transition employment results use a different population and denominator.#cn()],
+    [In a report published in 2019, the Ministry of Trade and Industry compared earlier Workforce Skills Qualifications cohorts with control groups. It reported an average real wage difference one year later of 5.8% for full qualifications and 0.8% for Statements of Attainment. These results concern earlier WSQ cohorts and cannot identify the effect of the post-2015 national SkillsFuture package.#cn()],
+    [The learning engineering opportunity is to measure a specific training-to-work pathway. Test whether a learner can perform the task, whether the employer provides a real opportunity to apply it, and whether observed changes in work and wages are attributable to the intervention. Report participation, transfer and labor-market measures separately.],
   ),
   beats: (
-    "SkillsFuture launched 2015: individual training credits + employer subsidies + cross-sector skills framework + Work-Study Programme",
-    "TRAQOM: two-wave outcome survey (end-of-course + six months) paired with labor-market data; ambitious national L&D instrument",
-    "2024 Year-in-Review: 98% perform-better self-report; 93% pivotal role; 87% WSP graduates employed FT within 6 months (2019 WSP Outcomes Survey; 2024 review: 9-in-10); 2018 MTI 5.8% wage premium for WSQ-trained",
-    "Honest reading: self-report dominates; no rigorous quasi-experimental causal evaluation; future validation ongoing",
-    "Practice-synthesis tier; cross-listed Gap 2 (workforce L&D) + Gap 5 (non-US/UK/EU); pairs with Cases 70 (HILS) and 18 (PEPFAR)",
+    "SkillsFuture combines training access with workforce progression and employer support",
+    "TRAQOM captures learner perceptions of quality and application",
+    "2024 reported highest ratings of 69% on work performance and 84% on transferability",
+    "Earlier WSQ wage estimates address a different program and population",
+    "Assess demonstrated skill, application opportunity and employment separately",
   ),
   approaches: (
     during: (
@@ -4747,38 +4319,31 @@
     ),
   ),
   references: (
-    [SkillsFuture Singapore (SSG), Year-in-Review 2024 — program metrics and outcome reporting.],
-    [Ministry of Education (MOE), Singapore, parliamentary replies on TRAQOM, 2020.],
-    [Ministry of Trade and Industry (MTI), Singapore, 2018 — WSQ wage-premium study.],
-    ["Future-Skilling the Workforce: SkillsFuture Movement in Singapore," Springer, 2024 — peer-reviewed program analysis.],
-    [International Labour Organization (ILO), "Investigating an Upskilling Programme in Singapore" — international comparative analysis.],
+    [#link("https://www.skillsfuture.gov.sg/docs/default-source/about-skillsfuture/annual-reports/skillsfuture-singapore-fy2023-annual-report.pdf")[SkillsFuture Singapore FY2023/24 annual report]],
+    [#link("https://isomer-user-content.by.gov.sg/41/719a22ec-2e40-49f8-8d3a-1469f90efdd3/SSG%20Annual%20Report%20FY24-25.pdf")[SkillsFuture Singapore FY2024/25 annual report, TRAQOM]],
+    [#link("https://www.skillsfuture.gov.sg/docs/default-source/newsroom/ssg-year-in-review-2024-infographic.pdf?sfvrsn=c95d9e3_1")[SkillsFuture Singapore 2024 Year-in-Review, survey reporting convention]],
+    [#link("https://www.meti.gov.sg/resources/economic-survey-of-singapore/economic-survey-of-singapore-and-feature-articles/returns-to-singapore-workforce-skills-qualifications--wsq--training--does-training-raise-wages-and-employability-/")[Ministry of Trade and Industry (2019), WSQ comparisons]],
   ),
-  quote: [The instrument crosses the Level-2 / Level-3 seam at policy level. What it cannot yet do is what no national L&D instrument yet does well.],
+  quote: [
+    A participant survey, an observed task and a wage record answer different questions
+    about what training made possible.
+  ],
   quote-source: "Editors' synthesis of the SkillsFuture Movement and the TRAQOM measurement framework.",
   le-insight: [
-    SkillsFuture is the non-US national-scale L&D case the
-    corpus needs. The TRAQOM instrument is among the most
-    ambitious national L&D measurement architectures
-    deployed; the headline outcomes are self-report dominant;
-    no rigorous quasi-experimental external evaluation yet
-    exists. Evidence-tier flag is practice-synthesis; future
-    validation is ongoing.
+    SkillsFuture illustrates an instrumented workforce-development system. Surveys document
+    learner perceptions and administrative studies can document employment or earnings. A
+    capability claim also needs direct evidence of performance and access to meaningful
+    work.
   ],
   lens-approach: [
-    SkillsFuture is the national workforce-capability case
-    (induced 2.4; LENS D5/PT4). LENS uses it in Domain 5
-    (Navigating Sociotechnical Constraints) for the amended
-    LEO on collaboration measurement — TRAQOM measures
-    across employer-employee-state — and in Domain 2 as the
-    policy-scale operationalization of the HILS-style
-    environment-and-event integration (Case 70). Pairs with
-    Case 18 (PEPFAR) for the global-health
-    workforce-capability counterpart.
+    Follow one training-to-work pathway, measuring task performance and employer opportunity
+    as well as self-report. Compare groups using a design appropriate to each employment or
+    wage question. Keep the practice-synthesis evidence label.
   ],
   literature-items: (
     [SSG Year-in-Review 2024 and TRAQOM program documentation],
     [ILO and Springer (2024) program analyses],
-    [MTI 2018 WSQ wage-premium study],
+    [MTI 2019 WSQ wage-premium study],
   ),
   reflection-list: (
     [Identify a workforce-capability program in your context that currently measures at the training-organization boundary. What would the analogue of TRAQOM — a two-wave outcome survey paired with employment-and-wage data at population scale — require of your measurement infrastructure?],
@@ -4969,7 +4534,7 @@
   year: "1997–2024",
   domains-list: ("K-12 education", "school climate", "implementation fidelity"),
   modes-code: "TG",
-  impact: "A multi-tiered behavior-support framework implemented in more than 25,000 U.S. schools; group-randomized effectiveness trials in 37 Maryland elementary schools found significant reductions in suspensions and office discipline referrals and improvements in child behavior problems when the model was implemented with fidelity; the PBIS Maryland state-university-district partnership (since 1999) trained staff at over 1,000 schools around a standing fidelity-measurement and coaching loop",
+  impact: "One group-randomized effectiveness study in 37 Maryland elementary schools found stronger fidelity and improvements on selected behavior and discipline measures. Student-level analyses did not find an overall suspension effect.",
   kind: "intervention",
   scale: "small",
   evidence-source: "peer-reviewed",
@@ -4978,34 +4543,13 @@
   leo-anchor: "LEO-2",
   coi: "Institutional overlap: an editor shares an institution (Johns Hopkins School of Education) with leading PBIS researchers; no editor was personally involved. Framed as learning from that peer-reviewed literature.",
   summary: [
-    Positive Behavioral Interventions and Supports (PBIS) is one
-    of the most widely scaled evidence-based frameworks in U.S.
-    education — implemented, by the Center on PBIS's own count,
-    in more than 25,000 schools. The evidence base is unusually
-    strong for education at scale: Bradshaw, Mitchell, and Leaf's
-    five-year group-randomized effectiveness trial in 37 Maryland
-    elementary schools (2010) found that schools trained in
-    school-wide PBIS reached high implementation fidelity and
-    experienced significant reductions in suspensions and office
-    discipline referrals, with companion trials reporting
-    improvements in child behavior problems (Bradshaw, Waasdorp, &
-    Leaf, _Pediatrics_ 2012) and reductions in bullying and peer
-    rejection (Waasdorp et al. 2012). The central finding the
-    implementation-science literature itself reports — and the
-    reason the case is in this book — is that the effect does not
-    live in the framework document. It lives at the interface
-    between the intervention design and the school's
-    implementation capability: fidelity measurement (the
-    School-wide Evaluation Tool, the Tiered Fidelity Inventory),
-    coaching infrastructure, district capacity, and sustained
-    administrative support carry the effect, and schools that
-    adopt the framework without that layer show attenuated or
-    null results. The Maryland scale-up — PBIS Maryland, a
-    state-university-district partnership running since 1999 —
-    is the worked example of scaling *with* the fidelity loop
-    attached. The hedges are the literature's own: fidelity
-    varies widely, sustainability is fragile, and abandonment of
-    effectively implemented practice is commonplace.
+    School-wide PBIS teaches and reinforces expected behaviors and equips staff to use
+    discipline and fidelity data with training and coaching. A randomized Maryland
+    effectiveness study in 37 elementary schools found higher implementation fidelity and
+    school-level reductions in referrals and suspensions. A later student-level analysis of
+    the same trial found improvements on several behavior measures and lower referrals,
+    without an overall suspension effect. Follow-up studies identify predictors of sustained
+    fidelity. They do not isolate fidelity or coaching as the cause of student outcomes.
   ],
   sections: (
     [
@@ -5027,7 +4571,7 @@
     ],
     [
       The causal evidence comes principally from the Maryland
-      group-randomized effectiveness trials. Bradshaw, Mitchell,
+      group-randomized effectiveness trial. Bradshaw, Mitchell,
       and Leaf (2010) followed 37 Maryland elementary schools
       over five years; schools randomized to school-wide PBIS
       training implemented the model with high fidelity and
@@ -5035,13 +4579,12 @@
       office discipline referrals relative to comparison schools.
       Companion analyses from the same trial infrastructure
       reported significant improvements in teacher-rated child
-      behavior problems across 12,344 children (Bradshaw,
+      behavior problems across 12,334 children (Bradshaw,
       Waasdorp, & Leaf 2012) and reductions in bullying and peer
       rejection (Waasdorp, Bradshaw, & Leaf 2012). The qualifier that matters is in the trial design itself: the
       randomized schools did not merely receive the framework —
       they received structured training, on-site coaching, and
-      annual fidelity assessment, and the published effects are
-      effects of that package implemented with fidelity.#cn()
+      annual fidelity assessment, and the published effects estimate assignment to that package.#cn()
     ],
     [
       The fidelity instruments are the part of the story this
@@ -5055,13 +4598,7 @@
       data-based decision cycles running, administrative
       leadership engaged. The instruments are not compliance
       paperwork; they are the closed loop that links the
-      intervention to its evidence. Fidelity scores feed the
-      coaching conversation, coaching moves the scores, and the
-      outcome literature consistently reports that schools
-      implementing below fidelity thresholds — typically those
-      adopting the framework without the coaching and
-      measurement layer — show attenuated or null effects
-      relative to high-fidelity implementers.#cn()
+      intervention to its evidence. Fidelity scores inform coaching. Observed associations between fidelity and outcomes can reflect differences in staffing, leadership, context and implementation. They do not identify fidelity as a causal mediator.#cn()
     ],
     [
       The Maryland scale-up is the worked example of carrying
@@ -5098,7 +4635,7 @@
   ),
   beats: (
     "Framework codified late 1990s under OSEP technical-assistance center; scaled to more than 25,000 U.S. schools per the Center on PBIS",
-    "Maryland group-randomized trials (37 elementary schools, 5 years): significant reductions in suspensions, office referrals, behavior problems, and bullying — when implemented with fidelity",
+    "Maryland randomized study (37 schools): selected behavior and discipline outcomes improved; suspension findings differ by analysis level",
     "SET and TFI fidelity instruments turn implementation into a scored, repeatable observation; fidelity data drives the coaching loop that carries the effect",
     "PBIS Maryland (1999 – present): MSDE–Sheppard Pratt–Johns Hopkins partnership trained staff at over 1,000 schools by replicating the infrastructure, not distributing the document",
     "The field's own sustainability findings preserved: fidelity variance is wide, abandonment is commonplace, middle/high schools at elevated risk — the literature names its own limits",
@@ -5115,6 +4652,13 @@
       [Publish the implementation variance, including the null and attenuated conditions; the PBIS field's credibility rests on having documented where its own framework does not work.],
     ),
   ),
+  competing-readings: (
+    [The #link("https://doi.org/10.1177/1098300709334798")[2010 school-level analysis] found lower suspension rates. The #link("https://doi.org/10.1542/peds.2012-0243")[2012 student-level analysis] found no significant overall suspension effect. Both derive from the same 37-school study, with different measures and analytic levels.],
+  ),
+  scope-limit: [
+    The randomized assignment applies to the implementation package. Fidelity and coaching
+    were not independently randomized.
+  ],
   references: (
     [Bradshaw, Mitchell, & Leaf (2010), "Examining the Effects of Schoolwide Positive Behavioral Interventions and Supports on Student Outcomes: Results From a Randomized Controlled Effectiveness Trial in Elementary Schools," _Journal of Positive Behavior Interventions_, 12(3), 133 – 148.],
     [Bradshaw, Waasdorp, & Leaf (2012), "Effects of School-Wide Positive Behavioral Interventions and Supports on Child Behavior Problems," _Pediatrics_, 130(5), e1136 – e1145.],
@@ -5126,32 +4670,15 @@
   quote: [The framework document does not carry the effect. The fidelity loop — measurement, coaching, district capacity, sustained administrative support — is the intervention.],
   quote-source: "Editors' synthesis of the SWPBIS implementation literature.",
   le-insight: [
-    PBIS is the rare education framework whose research community
-    instrumented its own implementation variance: randomized
-    trials showed real effects on suspensions, referrals, and
-    behavior — conditional on fidelity — and the field built the
-    measurement instruments (SET, TFI), the coaching
-    infrastructure, and the sustainability literature that
-    explain why the same framework works in one school and not
-    another. The effect lives at the coupling between design and
-    implementation capability, and the fidelity instruments are
-    the capability measurement layer.
+    PBIS makes the relationship between staff practice, fidelity measurement and student
+    outcomes visible. Coaching, district support and fidelity tools are documented
+    implementation supports. The studies do not identify which support mediated a particular
+    outcome.
   ],
   lens-approach: [
-    PBIS implementation fidelity is the coupling-and-fidelity
-    intervention case (induced 2.3; LENS D2/PT3). LENS uses it
-    in Domain 2 (Iterative Development) for the
-    fidelity-measurement-to-coaching loop as the mechanism that
-    carries an evidence-based design into practice; in Domain 4
-    (Test and Evaluation) for the SET/TFI instruments as
-    validated measures of implementation rather than outcome;
-    and in Domain 5 (Navigating Sociotechnical Constraints) for
-    the Maryland state-university-district partnership as the
-    governance architecture that made a 1,000-school scale-up
-    sustain its measurement discipline. The framing is learning
-    from the implementation-science literature — the field
-    documented its own attenuation conditions — and the COI
-    render under the title is binding.
+    Track whether staff can carry out the core behavior supports and adapt to students’
+    needs. Measure implementation and student experience separately, disaggregate referrals
+    and suspensions, and do not use a fidelity score as a substitute for equitable outcomes.
   ],
   literature-items: (
     [Bradshaw, Mitchell, & Leaf (2010), _Journal of Positive Behavior Interventions_, 12(3), 133 – 148],

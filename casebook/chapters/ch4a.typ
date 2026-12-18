@@ -27,18 +27,7 @@
   diagram: dgm.dgm-fitzgerald,
   kind: "failure",
   summary: [
-    In the summer of 2017 two U.S. Navy destroyers of the forward-deployed
-    Seventh Fleet collided with merchant ships nine weeks apart, killing
-    seventeen sailors — seven on the _Fitzgerald_, ten on the _John S.
-    McCain_. Their crews' seamanship, navigation, and console skills had
-    eroded under a decade of relentless operational tempo and the self-study
-    "training" that replaced the in-person school the Navy cut in 2003.
-    Investigations by the Navy and the NTSB judged both collisions avoidable
-    and traced them to insufficient training and weak oversight; on the
-    McCain, a confusing touch-screen helm let a watch team believe it had
-    lost steering it never actually lost. The case is this book's canonical
-    training gap: stated readiness and real readiness diverged for years, and
-    the system could no longer see the difference.
+    Two U.S. Navy destroyers collided with merchant ships in the western Pacific in 2017, killing seven sailors aboard Fitzgerald and ten aboard John S. McCain. The NTSB found that Fitzgerald's bridge team failed to take early and substantial action as the give-way vessel. For McCain, the NTSB cited Navy oversight, inadequate procedures and insufficient training. The helm's backup manual mode permitted an unintended transfer of steering control. These failures occurred despite the Navy's restoration of initial classroom and simulator training beginning in late 2010, after several years of shipboard computer-based instruction. The case asks how to test individual and team readiness under realistic watch conditions.
   ],
   sections: (
     // -- Background --
@@ -55,7 +44,7 @@
       qualified watchstanders allowed.#cn() The change was framed as a
       cost-saving modernization; in practice it transferred junior-officer
       education from the schoolhouse to the bridge at the moment the
-      operational tempo on those bridges left the least slack to absorb it.
+      operational tempo on those bridges left the least slack to absorb it. GAO reports that the Navy ended this approach and began restoring initial classroom and simulator training in late 2010. By 2017, officer candidates were already required to complete 174 hours of ship-driving instruction.
       By 2017 the GAO found 37% of the Japan-based ships' warfare
       certifications — including basic seamanship — expired, a fivefold rise
       since 2015, with the lapses routinely waived rather than fixed.#cn()
@@ -79,7 +68,7 @@
     ],
     // -- The Investigation --
     [
-      The Navy's command investigation reports (November 2017) judged both collisions avoidable — Fitzgerald from an accumulation of smaller errors and lapsed navigational practice, McCain from complacency, over-confidence, and lack of procedural compliance.#cn() The NTSB found the McCain's
+      The Navy's command investigation reports (November 2017) judged both collisions avoidable — Fitzgerald from an accumulation of smaller errors and lapsed navigational practice, McCain from complacency, over-confidence, and lack of procedural compliance.#cn()       The NTSB named Fitzgerald’s failure to act early and substantially as the give-way vessel as its probable cause and cited insufficient training among contributing factors. It found the McCain's
       probable cause to be a lack of Navy oversight that produced
       insufficient training and inadequate bridge procedures,#cn() and
       faulted the design of the touch-screen helm, installed to modernize
@@ -113,23 +102,20 @@
     ],
     // -- Aftermath & Reform --
     [
-      The reforms were the deepest in a generation: the in-person officer pipeline was rebuilt around a 2018 training continuum that extended the Basic Division Officer Course and added officer-of-the-deck phases, restoring classroom and simulator instruction the 2003 CD-ROM model had displaced; a Ready-for-Sea Assessment and a Naval Surface Group
+      The Navy extended the existing Basic Division Officer Course and added new officer-of-the-deck training. A Ready-for-Sea Assessment and a Naval Surface Group
       Western Pacific stood up to give forward-deployed units the
       independent certification cycle home-ported ships already had;
       circadian watchbills were adopted fleet-wide to fight fatigue; and
       the touch-screen helm was slated for replacement by a conventional
-      wheel and throttle across the destroyer fleet.#cn() Each change
-      conceded that the training and the interface had been real
-      requirements all along — and that trading them for tempo had only
-      moved the cost onto two ships full of people.#cn()
+      wheel and throttle across the destroyer fleet.#cn() GAO subsequently called for outcome measures to evaluate the effectiveness of training changes.#cn()
     ],
   ),
   beats: (
-    "Forward-deployed Seventh Fleet at peak tempo; in-person SWOS school replaced by self-study CD-ROMs in 2003",
+    "The Navy cut in-person training in 2003 and began restoring it in 2010",
     "Fitzgerald struck by ACX Crystal off Japan; McCain collided with Alnic MC near Singapore",
     "Navy and NTSB judged both avoidable, citing training shortfalls and a confusing touch-screen helm design",
     "Waivers stacked while readiness dashboards stayed green; stated and actual readiness diverged for a decade",
-    "In-person pipeline rebuilt, Ready-for-Sea Assessment stood up, touch-screen helm slated for conventional replacement",
+    "Navy extended in-person training, added readiness assessment and pursued helm changes",
   ),
   references: (
     [T. C. Miller, M. Faturechi & R. Rotella, #link("https://features.propublica.org/navy-accidents/us-navy-crashes-japan-cause-mccain/")["Years of Warnings, Then Death and Disaster,"] _ProPublica_ (2019) — the 2003 SWOS-in-a-Box shift.],
@@ -141,36 +127,16 @@
     [R. Rotella et al., #link("https://features.propublica.org/navy-uss-mccain-crash/navy-installed-touch-screen-steering-ten-sailors-paid-with-their-lives/")["The Navy Installed Touch-Screen Steering Systems to Save Money,"] _ProPublica_ (2019).],
     [U.S. Navy, _Strategic Readiness Review_ (Dec. 2017) — risks that "accumulated over time and did so insidiously."],
     [U.S. Navy corrective actions (2017); NTSB/MAR-19/01 recommendations; #link("https://news.usni.org/2020/09/03/ntsb-unexplained-course-change-was-a-critical-error-in-fatal-uss-fitzgerald-collision")[USNI News] (2017–2020).],
-    [Surface Warfare Officers School Command, Basic Division Officer Course curriculum and the post-2017 return to in-person instruction; Naval Surface Group Western Pacific stand-up (2018) as the forward-readiness certification authority.],
+    [#link("https://www.gao.gov/assets/gao-20-154.pdf")[GAO-20-154, Navy Readiness, pp. 9–11 and Figure 3] — classroom restoration, 2017 training hours and later reforms.],
     [NTSB/MAR-19/01 (2019) — watchstander fatigue findings, including average sleep hours and the touch-screen helm misdiagnosis sequence.],
   ),
   quote: [The risks that were taken in the Western Pacific accumulated over time and did so insidiously.],
   quote-source: "U.S. Navy Strategic Readiness Review, 2017",
   le-insight: [
-    Fitzgerald/McCain is the canonical Training Gap case because the gap
-    was invisible from inside the system. Operational tempo and self-study
-    "training" combined to produce a fleet whose stated readiness and
-    actual readiness diverged for more than a decade. The two collisions
-    nine weeks apart converted what could have been read as an outlier into
-    a structural diagnosis: an under-trained bridge team failing the most
-    basic give-way rules, and an unfamiliar interface that made the same
-    gap reach the hull. Seven sailors died on Fitzgerald; ten on McCain.
-    The cost of the divergence was paid in lives long after it could have
-    been measured in dollars or inspections.
+    The findings distinguish the skills crews needed from the console and organizational conditions under which they had to use them. Readiness reporting should establish whether a watch team can perform and whether the interface makes the correct action intelligible. Course hours and current certifications answer different questions.
   ],
   lens-approach: [
-    Fitzgerald/McCain is the worked example of induced sub-competency 1.1
-    (engineered vs. stated requirements) and the LENS D1/PT3 pairing —
-    Systems Analysis applied to the capability-engineering problem of
-    underway watchstanding. Students reconstruct the capability
-    requirements from operational analysis, then design the evidence
-    architecture (LENS D3) that would have surfaced the gap before the
-    collisions and the sociotechnical reforms (LENS D4) that would keep
-    waivers from quietly hollowing the requirement out. The case pairs
-    with Three Mile Island (Case 166) as the
-    failure that engineered durable industry reform through INPO. LEO
-    mapping: LEO-1 (Systems Analysis) primary, LEO-5 (Sociotechnical
-    Constraints) for the waiver-and-reporting institutional dynamics.
+    Historical response: the Navy added classroom and simulator hours, expanded officer-of-the-deck training and pursued changes to the helm and readiness process. LENS design exercise: test bridge teams on give-way decisions and on unexpected transfer of steering control under representative workload. Measure decisions and recovery, then check whether operational observations confirm the qualification evidence.
   ],
   literature-items: (
     [GAO-17-809T, _Navy Readiness_ (2017)],
@@ -178,7 +144,7 @@
     [Snook, _Friendly Fire_ (2000)],
   ),
   reflection-list: (
-    [The Navy replaced classroom and simulator instruction with CD-ROM self-study in 2003. What measurement would have detected the capability shortfall before 2017?],
+    [The Navy restored initial classroom and simulator training beginning in 2010. What performance evidence would show whether the restored training met watch teams’ needs?],
     [The Strategic Readiness Review found the readiness-reporting system had itself stopped working. Design a capability-evidence pipeline that would not normalize its own gaps.],
     [Identify a capability in your organization that is certified by completion (a checked box) rather than demonstrated performance. What measure would convert it to evidence — and who would hold the authority to act on a red signal?],
   ),
@@ -880,14 +846,11 @@
       and the assumption did not travel with it. Nothing carried the design's
       hidden premise forward to the soldiers in Dhahran; no artifact, briefing,
       or warning told them "this system was built assuming you would turn it
-      off." The system did not malfunction — it did exactly what it was built
-      to do; the transition between operating contexts did, with nothing in
-      place to catch the broken premise.#cn()
+      off." The software failed to track the missile under the new operating conditions. The transition process also failed to make the accumulating error visible and actionable before the attack.#cn()
     ],
     // -- Aftermath & Reform --
     [
-      The patch was distributed and concrete reboot intervals defined in place
-      of the vague advisory, and the defect — a fixed-point truncation error
+      The patch was distributed, and the defect — a fixed-point truncation error
       growing without bound as uptime increased — became a staple of
       numerical-analysis and software-engineering teaching.#cn() The harder
       lesson is the one this chapter turns on: a capability quietly assumed
@@ -906,7 +869,7 @@
     "Patch distributed, reboot intervals defined; canonical lesson about assumptions outliving their context",
   ),
   references: (
-    [U.S. General Accounting Office, _Patriot Missile Defense: Software Problem Led to System Failure at Dhahran, Saudi Arabia_, GAO/IMTEC-92-26 (1992) — the design-context mismatch and continuous-operation use.],
+    [#link("https://www.gao.gov/assets/imtec-92-26.pdf")[GAO/IMTEC-92-26, Patriot Missile Defense] (1992), pp. 3–8.],
     [R. Skeel, "Roundoff Error and the Patriot Missile," _SIAM News_ 25(4): 11 (1992) — the 24-bit fixed-point time truncation and the ~0.34-second range-gate drift after ~100 hours.],
     [GAO/IMTEC-92-26 (1992) — the prior Israeli warning, the software patch arriving in Dhahran on 26 February (the day after the strike), and the 28 killed.],
     [GAO/IMTEC-92-26 (1992) — the vague "very long run time" advisory and the Army's presumption that batteries would not be run continuously for such periods (quoted).],
@@ -924,6 +887,8 @@
     no capability infrastructure to catch it.
   ],
   lens-approach: [
+    Historical response: the Army patched the software. LENS design exercise: verify the operating envelope, then test whether crews can interpret a precise advisory and manage the transition without creating unacceptable downtime. The case does not establish a feasible reboot interval for the battery on the night of the attack.
+
     LENS treats Patriot as the textbook example of *Capability Degradation
     Under System Change*. LEN 5 methods require operators of any
     transitioning system to have current capability-relevant documentation
@@ -969,8 +934,8 @@
   year: "1988",
   domains-list: ("defense",),
   modes-code: "HT",
-  impact: "290 civilians killed — one of the deadliest shootdowns of a commercial airliner by a military force; precipitating case for Aegis CIC display and decision-aid doctrine reform, and a central reference in the human-AI teaming literature",
-  diagram: dgm.dgm-vincennes,
+  impact: "USS Vincennes shot down Iran Air Flight 655 on July 3, 1988, killing all 290 people aboard.",
+  diagram: none,
   kind: "failure",
   scale: "big",
   evidence-source: "investigation",
@@ -978,172 +943,44 @@
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-3",
   summary: [
-    On 3 July 1988, during a surface skirmish with Iranian gunboats in the
-    Persian Gulf, the USS Vincennes shot down Iran Air Flight 655 — a
-    civilian Airbus A300 climbing on a scheduled route — killing all 290
-    aboard, one of the deadliest airliner shootdowns by a military force. The
-    Aegis combat system worked: its radar correctly showed the aircraft
-    ascending on the published civilian-traffic corridor. Yet operators
-    in the Combat Information Center, primed by a simultaneous surface
-    fight to expect a hostile inbound, tagged the contact as a military
-    F-14 — from an IFF Mode II squawk operators reported on their consoles but the ship's own system never held, the airliner squawking only civilian Mode III — and, on reports of a descent its own tapes contradicted, fired. The Fogarty Report (DoD, 1988) found the Aegis system functioned as designed and judged that stress, task fixation, and unconscious distortion of data — "scenario fulfillment" — may have played a major role. The 1992 Newsweek "Sea of Lies"
-    investigation and a 2018 U.S. Naval Institute _Proceedings_
-    retrospective reopened both the operational record and the
-    interface-design lessons. Vincennes is the book's foundational
-    human-AI-teaming case: the most advanced surface combatant afloat
-    failed because its CIC interface and the operational framing made the
-    correct reading possible in principle and unsustainable in practice
-    under combat stress.
+    During a surface engagement with Iranian gunboats, USS Vincennes misidentified a civilian Airbus A300 as a threat. The Navy inquiry and ICAO reconstruction found that Aegis held correct altitude and transponder information for the airliner. Reports reaching command included a military transponder return and a descent that the recorded track for the airliner did not show. Naval History’s reconstruction describes at least one descent report for the wrong aircraft following a change in track numbers. The Fogarty inquiry considered stress, task fixation and unconscious distortion of information. Those findings support a case about identification, coordination and authority in human–automation collaboration.
   ],
   sections: (
-    // -- Background --
-    [
-      In the closing weeks of the Iran-Iraq War, U.S. warships patrolled a
-      tense Persian Gulf where civilian airliners and hostile military
-      aircraft shared the same crowded sky. The USS Vincennes, a
-      Ticonderoga-class cruiser with the Navy's most advanced Aegis
-      combat system, was in a surface fight with Iranian gunboats — itself
-      a contested engagement that the later Newsweek "Sea of Lies"
-      investigation argued had taken the ship into Iranian territorial
-      waters — when an aircraft took off from Bandar Abbas, an airfield
-      used by both civil and military traffic.#cn() The dual-use field
-      meant a single track could be either threat or scheduled flight,
-      so the crew's reading of the contact carried the whole burden of
-      identification — and the Combat Information Center was already
-      managing divided attention against the surface engagement and
-      against an interface whose track display did not directly show
-      altitude trend, the kind of conditions under which a wrong call
-      becomes far easier to make than a right one.
-    ],
-    // -- What Happened --
-    [
-      The aircraft was Iran Air Flight 655, a civilian Airbus A300
-      climbing through 12,000 feet on its scheduled route to Dubai. The
-      Vincennes' crew identified it as a descending, hostile F-14 and
-      fired two SM-2 surface-to-air missiles; all 290 people aboard,
-      including 66 children, were killed — one of the deadliest shootdowns of a
-      commercial airliner by a military force.#cn() An ascending airliner
-      and a diving attack jet are opposite behaviors, yet the crew
-      converged on the second while the Aegis radar reported the first.
-      The engagement consumed only seven minutes from radar detection to
-      launch, collapsing identification, IFF interrogation, and decision
-      into a window too narrow for anyone to slow down and reconcile the
-      contradiction.
-    ],
-    // -- The Investigation --
-    [
-      The Aegis SPY-1A radar had not malfunctioned: it correctly showed
-      the aircraft ascending. The IFF interrogation system added a
-      structural confusion of its own: the Vincennes' recorded data held only the airliner's Mode III civilian transponder, while operators reported a momentary Mode II-1100 on their consoles that the ship's system never held — a source the investigation never established.#cn() The Fogarty Report (Rear Adm. William Fogarty, DoD,
-      August 1988) attributed the tragedy to human error under extreme
-      stress — confirmation bias and the "stress, task fixation, and unconscious distortion of data" — naming "scenario fulfillment" as the
-      psychological mechanism by which operators read every indication
-      through the lens of a presumed hostile attack. Reports of "descending altitude" reached the CO while the ship's own command-and-decision system showed a continuous ascent, and no one in the CIC reconciled the two,#cn()
-      a shared error that is more damning than a single misread because
-      it shows the interface offered no cross-check strong enough to
-      break a wrong reading once the team had settled into it. The
-      framing arrived before the data did, so each new return was fitted
-      to the expected threat rather than weighed against it.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      The system did not lie, and the operators did not act in bad
-      faith. The interface and the operational framing combined to make
-      a particular misreading not merely possible but likely. Correct
-      performance was possible in principle and unsustainable in
-      practice — and the gap between those two is the engineering
-      problem. An Aegis large screen display that could not show altitude at all, that gave equal weight to civilian and
-      military IFF returns under mode confusion, and that offered no
-      mandatory disconfirmation step before weapons release, had not
-      been designed for the stress it would actually meet. The burden of
-      overriding a presumed hostile attack was left entirely to the
-      operator's discipline, exactly when combat had stripped that
-      discipline of the time and calm it needed to work.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      The Navy's post-incident response included revised tactical
-      doctrine for civilian-traffic deconfliction in the Gulf, a fleet-wide identification matrix for dense air-traffic environments, a review of Aegis IFF operator training on the selectable RCI modes, and a redesign of the large screen display so it could show altitude directly. The case has remained a standing reference in the
-      human-AI-teaming literature: a 2018 _US Naval Proceedings_
-      retrospective placed it at the heart of how operators should be
-      teamed with automated decision aids under stress, and the
-      situation-awareness, naturalistic-decision-making, and
-      automation-trust literatures (Klein, Endsley, Cummings) treat it
-      as the canonical worked example.#cn() Its lesson is that interface
-      design is a capability deliverable, not an aesthetic one — and that
-      the most advanced system afloat is only as good as the human
-      reading it under fire. The retrospective reframed the loss not as
-      a one-off error but as a predictable outcome of teaming a person
-      with a decision aid that displayed truth without defending it, a
-      pattern that recurs wherever automation is fast and the human is
-      the last check.
-    ],
+    [On July 3, 1988, USS Vincennes was engaged with Iranian gunboats in the Persian Gulf. Iran Air Flight 655 took off from Bandar Abbas on a scheduled commercial route.#cn()],
+    [The command team received reports that a military aircraft was descending toward the ship. The recorded track of the Airbus instead showed a climb and a civilian transponder code. Two missiles destroyed the airliner, killing all 290 aboard.#cn()],
+    [The Fogarty inquiry considered stress, task fixation and unconscious distortion of information. ICAO independently documented that Aegis contained and displayed the correct code, altitude and speed for Flight 655.#cn()],
+    [Naval History's reconstruction describes a descent report for a different aircraft after a track-number change. The mechanisms imply different design responses: keep identity attached to the data; challenge contradictory reports; and give operators a usable way to resolve conflicts under concurrent workload.#cn()],
+    [A controlled crew exercise can vary tracking, read-back, challenge and workload. An exercise result would be evidence about performance in its test conditions, not proof of prevention in 1988.],
   ),
-  beats: (
-    "Aegis cruiser fought Iranian gunboats near a dual-use airfield in the crowded Persian Gulf",
-    "Crew tagged an ascending Airbus as a diving F-14 — a Mode II squawk the ship's system never held, plus descent reports its tapes contradicted — and fired; all 290 died",
-    "Aegis radar was correct; the CO got descent reports the C&D tapes contradict, which Fogarty laid to stress, task fixation, and unconscious distortion",
-    "Interface left burden of overriding expectation to operators stripped of time by combat",
-    "Naval retrospective reframed loss as predictable teaming failure of unguarded decision aids",
-  ),
+  beats: ("The airliner departed Bandar Abbas on a scheduled route during a nearby surface engagement.", "The recorded airliner track showed a climb and civilian transponder code.", "Reports reaching command described a threat, including a descent inconsistent with the recorded track.", "Investigators identified a gap between available information and information used for the decision.", "Track identification and confirmation under stress are capability requirements to test.",),
   references: (
-    [J. Barry & R. Charles, "Sea of Lies," _Newsweek_ (July 13, 1992) — contemporaneous reinvestigation of the operational record, including the disputed account of Vincennes' position relative to Iranian territorial waters.],
-    [Rear Adm. W. Fogarty, _Formal Investigation into the Circumstances Surrounding the Downing of Iran Air Flight 655_ (U.S. Navy, August 1988) — the engagement, the IFF mode-confusion findings, and the 290 deaths.],
-    [Fogarty report (1988) — the Aegis SPY-1A radar functioned; the aircraft was ascending while the crew perceived a descent; "scenario fulfillment" as the psychological mechanism.],
-    [Fogarty report (1988) — "human error under extreme stress," confirmation bias, and "unconscious distortion of data" (quoted); shared-error finding across CIC operators.],
-    [LTC A. Tingle, USA, #link("https://www.usni.org/magazines/proceedings/2018/july/human-machine-team-failed-vincennes")["The Human-Machine Team Failed Vincennes"], _U.S. Naval Institute Proceedings_ 144/7 (July 2018) — the human-AI-teaming reframing and the standing case-study role.],
-    [M. L. Cummings, "Automation Bias in Intelligent Time Critical Decision Support Systems," AIAA 1st Intelligent Systems Technical Conference (2004), doi:10.2514/6.2004-6313 — interface design and automation under time pressure as the engineering frame for the case.],
-    [G. Klein, _Sources of Power_ (1998); M. Endsley, "Toward a Theory of Situation Awareness" (1995) — the naturalistic-decision-making and situation-awareness literatures that treat Vincennes as the canonical worked example.],
+    [#link("https://stjececmsdusgva001.blob.core.usgovcloudapi.net/public/documents/VINCENNES_INV.pdf")[Fogarty formal investigation]],
+    [#link("https://asn.flightsafety.org/reports/1988/19880703_A30B_EP-IBU.pdf")[ICAO Circular 260, §3.1.26]],
+    [#link("https://asn.flightsafety.org/reports/1988/19880703_A30B_EP-IBU.pdf")[ICAO Circular 260, §3.1.26]],
+    [#link("https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-020/h-020-1-uss-vincennes-tragedy--.html")[Naval History and Heritage Command reconstruction]],
   ),
-  quote: [In combat, technology should create time for the decision maker, not simply provide information.],
-  quote-source: "Anthony Tingle, \"The Human-Machine Team Failed Vincennes,\" U.S. Naval Institute Proceedings, July 2018",
+  quote: [
+    The record supports a gap in the team’s ability to keep track identity, source data and command reports aligned. An accurate sensor display alone cannot establish effective team performance.
+  ],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Vincennes is the canonical case for human-AI teaming under stress.
-    The system did not lie. The operators did not act in bad faith. The
-    interface and the operational framing combined to make a particular
-    misreading not just possible but likely. Correct performance was
-    possible in principle and unsustainable in practice — and that gap
-    is the engineering problem.
+    The record supports a gap in the team’s ability to keep track identity, source data and command reports aligned. An accurate sensor display alone cannot establish effective team performance.
   ],
   lens-approach: [
-    Vincennes is the foundational mode-and-state-transparency case
-    under combat stress (induced 3.3; LENS D3/PT6 human-AI teaming).
-    LENS uses it in Domain 2 (Iterative Development; LEO-2) for
-    interface-as-deliverable: a CIC display tested against the worst
-    case it would actually meet — confirmation bias during a
-    simultaneous surface engagement — not against the calm of
-    acceptance testing. LENS uses it in Domain 3 (Human-System
-    Collaboration; LEO-3) for the human-AI teaming problem itself: a
-    decision aid that displays truth without defending it predictably
-    fails wherever automation is fast and the human is the last check.
-    The case sits at the heart of the program's argument that
-    interface design is a capability deliverable, not an aesthetic
-    one. Pair with EHR/CPOE (Case 2) at the
-    interface-built-to-wrong-specification layer.
+    Design a simulated simultaneous engagement with track renumbering and conflicting reports. Compare current practice with persistent track identity, explicit read-back and challenge protocols; measure correct identification, escalation and time to resolve the conflict.
   ],
   literature-items: (
     [Klein, _Sources of Power_ (1998) on naturalistic decision-making],
     [Endsley, "Toward a Theory of Situation Awareness" (1995)],
     [Woods et al. (1994), _Behind Human Error_],
   ),
-  reflection-list: (
-    [Identify a high-stress interface in your domain. What framing arrives before the data, and how does it shape what operators see?],
-    [Vincennes' operators acted under tunnel vision. Design the procedural intervention that would have forced one of the five to call out the contradiction.],
-    [The Aegis radar reported the truth and the crew still read its opposite. What would an interface have to make impossible — not merely visible — to keep a pre-formed expectation from overriding correct data under stress?],
-  ),
-  approaches: (
-    during: (
-      [Design the contact display to make ascent-versus-descent unmistakable at a glance, so the cue that contradicts a presumed threat cannot be passed over under time pressure.],
-      [Test the interface against the worst case it will actually meet — confirmation bias during a simultaneous surface engagement — not against the calm conditions of acceptance testing.],
-      [Build a mandatory disconfirmation step into the engagement sequence so identifying a hostile track requires actively ruling out the civilian one.],
-    ),
-    after: (
-      [Audit live engagements and exercises for cases where the crew's reading diverged from sensor data, treating each as a near-miss that exposes an interface gap.],
-      [Train and drill operators specifically on the stress regime — divided attention, presumed-hostile framing — rather than only on nominal track identification.],
-      [Track whether decision aids are trusted past their evidence, and feed that signal back into interface and procedure revisions.],
-    ),
-  ),
+  reflection-list: ([Design a simulated simultaneous engagement with track renumbering and conflicting reports. Compare current practice with persistent track identity, explicit read-back and challenge protocols; measure correct identification, escalation and time to resolve the conflict.],),
+  approaches: none,
   courses: ("LEN 5", "LEN 2"),
+  scope-limit: [
+    The investigation did not test the proposed display or team-practice intervention or establish that it would have prevented the shootdown.
+  ],
+  competing-readings: ([Fogarty’s explanation emphasizes stress and task fixation. The documented wrong-track report points to an interface and coordination failure with a different remedy.], [ICAO confirms the correct aircraft information was present. That finding does not settle whether procedures, workload, display conventions or command decisions explain how contradictory reports prevailed.],),
 )
 
 // ---- Case 131 — stanislav-petrov-1983-false-alert ----
@@ -1154,126 +991,61 @@
   year: "1983",
   domains-list: ("defense",),
   modes-code: "HT",
-  impact: "Soviet early-warning system reported five incoming U.S. ICBMs; Lt. Col. Petrov correctly assessed the signal as false; retaliation averted",
+  impact: "A Soviet duty officer assessed five satellite indications of missile launches as false and reported that assessment to his commanders",
   diagram: dgm.dgm-compare(
-    "system",
-    "5 ICBMs",
-    "operator",
-    "false alarm",
-    framing: "the human in the loop was the recoverability of an automation failure",
-    caption: "Petrov, 1983 — Human-AI Teaming at the highest possible stakes",
+    "satellite", "5 launch indications",
+    "duty officer", "false alarm assessment",
+    framing: "judge conflicting evidence under time pressure",
+    caption: "Petrov, 1983 — verification at the warning console",
   ),
   kind: "failure",
   summary: [
-    On the night of 26 September 1983 the Soviet Oko early-warning system
-    reported five U.S. intercontinental missiles inbound. The duty officer,
-    Lt. Col. Stanislav Petrov, judged it a false alarm — a real first strike
-    would involve hundreds of missiles, not five — and reported it as such
-    rather than up the launch-decision chain. He was right: sunlight glinting
-    off high-altitude clouds had fooled the satellite's infrared sensors.
-    Petrov's judgment is widely credited with averting nuclear war. The case
-    is the book's strongest positive evidence for human-in-the-loop
-    capability: the automation failed in a mode its designers never
-    anticipated, and a person with contextual judgment and the latitude to
-    override it was the recoverability the system had. Keeping humans in some
-    loops is not nostalgia — it is capability engineering.
+    On 26 September 1983, the Soviet Oko satellite system indicated a U.S. missile launch, then four more. Duty officer Stanislav Petrov judged the indications to be false and told his commanders. In later interviews he recalled doubting that an attack would begin with five missiles and looking for radar corroboration. He attributed the false signal to sunlight reflected from clouds. The event is often described as averting nuclear war. Russia's UN mission disputed that one person or a single sensor system could determine a launch decision. The record supports studying how an officer checks an ambiguous warning and communicates uncertainty. It does not establish what would have happened if he had classified it differently.
   ],
   sections: (
     // -- Background --
     [
-      Soviet nuclear command rested partly on Oko, a satellite early-warning
-      system meant to detect U.S. missile launches and feed a
-      launch-on-warning posture. The duty officer at the Serpukhov-15 bunker
-      was responsible for verifying any alert and passing it up the chain.#cn()
-      A launch-on-warning posture compresses the time between detection and
-      decision to almost nothing, so the duty officer's verification was not
-      a formality but the single human checkpoint standing between a satellite
-      reading and the machinery of retaliation.
+      The Oko satellites were part of the Soviet early-warning system. Petrov's role at the warning console was to assess reports and inform the command chain. The alert and the final decision to use weapons occurred at different levels of that system.#cn()
     ],
     // -- What Happened --
     [
-      On the night of 26 September 1983 Oko reported a U.S. intercontinental
-      ballistic missile launch — then, minutes later, four more, for five in
-      all. Lt. Col. Stanislav Petrov, the duty officer, assessed the signal
-      as a false alarm — a genuine first strike, he reasoned, would involve
-      hundreds of missiles, not five — and reported it as such. He was
-      correct.#cn() The reasoning that saved the situation came from outside
-      the system entirely: Oko could report what it saw, but it could not weigh
-      five launches against the doctrine of a real first strike, and that
-      mismatch between the alert and the strategic picture was exactly the
-      judgment the machine had no way to make.
+      Petrov later recalled seeing one launch indication followed by four more. He considered the small number implausible for a first strike and looked for corroboration. In interview accounts he said that he told his commanders the warning was false.#cn()
     ],
     // -- The Investigation --
     [
-      The cause was an unanticipated automation failure: sunlight reflecting
-      off high-altitude clouds at a particular geometry had fooled the Oko
-      satellite's infrared sensors into reading launches that were not
-      there.#cn() It was a failure of the rarest kind — a benign natural
-      phenomenon the sensors had never been designed to discount — which is
-      precisely why no automated check existed to catch it. Later investigation identified the satellite-geometry
-      failure mode and modified the algorithm; the scenario is now
-      permanently archived in early-warning training as the canonical false
-      positive, a permanent reminder that the system's worst error was one
-      it could not have flagged for itself.#cn()
+      Petrov attributed the signal to sunlight reflecting from clouds into the satellite's sensors, based on the investigation he described afterward.#cn() The episode is often described as one officer averting nuclear war. In 2006 the Russian mission to the UN disputed that account and said a decision would require corroboration across sources. The latter statement is an official position and does not independently reconstruct the decision chain on the night.#cn()
     ],
     // -- The Capability Gap --
     [
-      The automation had failed in a mode its designers had not imagined, and
-      no automated check could catch it. What caught it was a human with the
-      contextual judgment to weigh the alert against what a real attack would
-      look like, and the institutional latitude to override the system rather
-      than simply relay it. Petrov's "funny feeling" was a career's worth of
-      judgment doing the work the automation could not — and the chain of command had left him room to act on it rather than forcing him
-      to pass the alert upward unfiltered, so the recoverability lived as much
-      in the authority structure as in the man.#cn()
+      Petrov's testimony gives a bounded example of contextual judgment at a warning console. A strong training scenario would make the operator distinguish observations, confidence, available corroboration and the significance of waiting for it. The episode does not measure how the institution prepared other officers for the same conditions.#cn()
     ],
     // -- Aftermath & Reform --
     [
-      Petrov's decision is widely credited with averting nuclear war, and the
-      case is permanently studied in command-and-control training.#cn()
-      Preserving the episode in training is itself a design choice: it keeps
-      the failure mode and the human override alive as institutional memory,
-      so the lesson does not erode the way the original sensor's blind spot
-      had. It is
-      the book's strongest argument that retaining a human in some loops is
-      capability engineering, not nostalgia: the human role is the
-      recoverability of an automation failure the designers did not
-      anticipate — which is exactly why fully automating a strategic decision
-      removes the one element that can catch the unimagined error.
+      Compare how representative teams respond to the same false alarm under different alert and reporting designs. Score whether they seek independent evidence, transmit both the signal and their uncertainty, and respect decision authority under time pressure. This is a prospective design response to the episode.#cn()
     ],
   ),
   beats: (
-    "Soviet Oko satellite system fed launch-on-warning posture; duty officer was the single verification checkpoint",
-    "Oko reported five inbound U.S. ICBMs; Petrov judged it false because a real strike means hundreds",
-    "Sunlight on high-altitude clouds at particular geometry fooled infrared sensors; algorithm later modified",
-    "No automated check could catch unimagined mode; human contextual judgment plus override authority saved it",
-    "Decision credited with averting nuclear war; case preserved in training as argument for human-in-loop",
+    "Satellite warnings indicated five launches during a period of acute tension",
+    "Petrov judged the indications false and reported that assessment",
+    "Petrov attributed the alert to sunlight reflecting from clouds",
+    "Russia’s UN mission disputed the single-person retaliation counterfactual",
+    "A LENS exercise tests verification and reporting under uncertainty",
   ),
   references: (
-    [D. Hoffman, _The Dead Hand: The Cold War Arms Race and Its Dangerous Legacy_ (2009) — the Oko system and Soviet launch-on-warning posture.],
-    [Accounts of the 26 Sept. 1983 incident (Hoffman; Petrov interviews) — the five-missile alert and Petrov's assessment.],
-    [Investigations of the Oko incident (incl. V. Aksenov, 2004) — sunlight-on-clouds satellite geometry as the false-positive cause.],
-    [The subsequent Oko algorithm modification and the incident's use in early-warning training.],
-    [S. Petrov, interview, _The Washington Post_ (1999) — "a funny feeling in my gut" (quoted).],
-    [S. Sagan, _The Limits of Safety_ (1993); M. L. Cummings (2017) — automation in critical decisions and human-in-the-loop.],
+    [D. Hoffman, _The Dead Hand_ (2009) — the Oko system and the command context.],
+    [#link("https://time.com/4947879/stanislav-petrov-russia-nuclear-war-obituary/")[Petrov’s first-person recollections, TIME]],
+    [#link("https://time.com/4947879/stanislav-petrov-russia-nuclear-war-obituary/")[Petrov’s account of the sensor explanation, TIME]],
+    [#link("https://www.rferl.org/amp/soviet-colonel-averted-nuclear-war/25118749.html")[RFE/RL reporting the Russian UN mission’s statement]],
+    [#link("https://www.washingtonpost.com/local/obituaries/stanislav-petrov-soviet-officer-credited-with-averting-nuclear-war-dies-at-77/2017/09/18/78c6b0e6-9c80-11e7-9083-fbfddf6804c2_story.html")[Petrov’s 1999 interview recollections, The Washington Post]],
+    [Editors’ proposed exercise, based on the episode and the cited sources.],
   ),
   quote: [I had a funny feeling in my gut.],
   quote-source: "Stanislav Petrov, quoted in The Washington Post, 1999",
   le-insight: [
-    Petrov is the canonical positive case for human-in-the-loop nuclear
-    command-and-control. The automation failed in a mode its designers
-    had not anticipated. The human's contextual judgment was the
-    backstop that allowed the failure to be recovered before it became
-    catastrophic. The case is the strongest argument in this book that
-    the design choice to retain humans in some loops is not nostalgia
-    but capability engineering.
+    A warning can carry apparent certainty without independent corroboration. Petrov's judgment illustrates the need to design and assess a human role that can challenge and contextualize an alert under time pressure.
   ],
   lens-approach: [
-    LENS uses Petrov in LEN 2 as the positive Human-AI Teaming case at
-    the highest possible stakes: the human role is the recoverability
-    of an automation failure that the designers did not anticipate.
-    The case anchors arguments against full-automation of strategic
-    decisions.
+    Treat the testimony as evidence of the incident and Petrov's reported decision, then design a test of conflicting cues and escalation. The training hypothesis is separate from the historical account and the disputed retaliation counterfactual.
   ],
   literature-items: (
     [Hoffman (2009), _The Dead Hand_],
@@ -1477,16 +1249,16 @@
   modes-code: "TKG",
   impact: "Persistent torpedo failures across the first ~20 months of the Pacific War; resolved only after fleet-level testing forced acknowledgment of the defects",
   diagram: dgm.dgm-cascade(
-    ("magnetic exploder fails",
-     "contact pin bends on direct hit",
-     "torpedo runs deep",
-     "BuOrd: \"the weapon is fine\""),
+    ("torpedo runs deep",
+     "magnetic exploder fires erratically",
+     "contact pistol fails on square hits",
+     "fleet trials isolate defects"),
     outcome: "submariners forced to use a weapon their bureau refused to repair",
     caption: "Mark 14 — multiple defects, single institutional refusal",
   ),
   kind: "failure",
   summary: [
-    The U.S. Navy entered World War II with the Mark 14 torpedo, so guarded and so costly to expend that the Bureau of Ordnance had not destructively tested it since 1926. Through 1942 submarine crews reported
+    The U.S. Navy entered World War II with the Mark 14 torpedo, without adequate realistic testing, under budget and secrecy constraints. Through 1942 submarine crews reported
     torpedoes running deep, failing to detonate, or exploding
     prematurely; the Bureau insisted the weapon was sound and blamed
     the operators. It took about twenty months and repeated fleet-level forcing — Lockwood's net tests, the fleet-ordered net firings of summer 1942, and Lockwood's Pearl Harbor trials of July 1943 — to confirm three separate defects: the torpedo ran about
@@ -1499,7 +1271,7 @@
     // -- Background --
     [
       The Mark 14 was the U.S. Navy's standard submarine torpedo at the
-      start of the Pacific War. No destructive test had been fired with its magnetic exploder since 1926 — economy and secrecy together closing off realistic trials; the weapon went to war essentially unproven against realistic conditions, so the very decision meant to conserve a scarce
+      start of the Pacific War. Budget and secrecy constrained realistic prewar trials; the weapon went to war essentially unproven against realistic conditions, so the very decision meant to conserve a scarce
       and costly weapon guaranteed that its defects would first be discovered
       in combat, by the crews who could least afford them to surface there.#cn()
     ],
@@ -1552,14 +1324,14 @@
     ],
   ),
   beats: (
-    "No destructive trial had been fired since 1926, so the Mark 14 went to war unproven",
+    "Budget and secrecy limited realistic prewar testing",
     "Submarine crews reported deep runs, premature detonations, and crushed contact pins from early 1942",
     "Lockwood ordered fleet tests; the three defects were conceded one at a time across some twenty-one months, Tinosa's eleven duds exposing the last of them",
     "The binding gap was a channel by which the bureau could be made to hear what the boats already knew",
     "By late 1943 the three defects were corrected; the episode became the canonical insulated bureau case",
   ),
   references: (
-    [Rowland, B. & Boyd, W. (1953), _U.S. Navy Bureau of Ordnance in World War II_ — testing policy and the three defects.],
+    [#link("https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-008/h-008-3.html")[Naval History and Heritage Command, Torpedo Versus Torpedo]],
     [Blair, C. (1975), _Silent Victory: The U.S. Submarine War Against Japan_ — operator reports and the Bureau's resistance (paraphrased).],
     [Blair (1975) — the USS Tinosa's July 1943 attack (eleven consecutive duds on a stopped target) and Lockwood's fleet-level testing.],
     [Naval History and Heritage Command, Mark 14 torpedo files — depth error, Mark 6 magnetic exploder, contact-pin failure.],
@@ -1580,6 +1352,8 @@
     boats already knew.
   ],
   lens-approach: [
+    Historical response: operational reports and fleet trials isolated defects that required hardware changes. LENS design exercise: train operators to capture evidence that distinguishes weapon, procedure and crew errors, then test whether a review team can use it to commission a discriminating trial.
+
     LENS uses the Mark 14 in LEN 7 as a governance failure case and in
     LEN 8 as an organizational-learning case in which the operators had
     the diagnosis and the institution lacked the structure to receive

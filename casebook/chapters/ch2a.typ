@@ -20,10 +20,10 @@
   number: 45,
   slug: "tennessee-voluntary-pre-k-study",
   title: "Tennessee Voluntary Pre-K Study",
-  year: "2009–2018",
+  year: "2009–2022",
   domains-list: ("education",),
   modes-code: "GD",
-  impact: "Vanderbilt longitudinal RCT of a state-funded universal pre-K program: early gains faded by third grade; sixth-grade outcomes were worse than the control group on several measures",
+  impact: "In a randomized offer study of Tennessee Voluntary Pre-K, initial gains faded and state achievement results in grades 3–6 favored the wait-list comparison.",
   diagram: dgm.dgm-curve(
     ((1.0, 2.6), (2.0, 2.7), (3.5, 1.9), (5.5, 1.0), (7.5, 0.8), (8.8, 0.7)),
     milestone: 2.0,
@@ -35,100 +35,49 @@
   ),
   kind: "failure",
   summary: [
-    Tennessee's Voluntary Pre-K program enrolled some 18,000 four-year-olds
-    a year, and Vanderbilt researchers studied it with a rare large-scale
-    randomized controlled trial — children randomly assigned to an offer of admission against children randomly assigned to the wait list. Through kindergarten the pre-K children
-    showed the expected gains in literacy and vocabulary. By third grade the control children had caught up and surpassed them, and by sixth grade the pre-K group scored lower on state reading, math and science tests and had more disciplinary infractions and special-education placements. The unwelcome
-    result was contested, its methods attacked, and the field largely
-    declined to absorb it. The case is in the book not because pre-K is bad —
-    other programs show durable effects — but because the measurement was
-    unusually rigorous and the discipline's capacity to act on an
-    inconvenient finding was tested and largely failed.
+    Vanderbilt researchers followed 2,990 applicants from low-income families at
+    oversubscribed Tennessee Voluntary Pre-K sites, randomly assigning offers of admission
+    or wait-list status. Initial achievement gains faded by the end of kindergarten and
+    state test results favored the comparison group in grades 3–6. Findings on major
+    disciplinary offenses and sixth-grade individualized education plans were smaller and
+    nonsignificant in analyses with imputed data. The study tests the program as implemented
+    for these applicants. It leaves open which instructional or school conditions would
+    sustain gains.
   ],
   sections: (
-    // -- Background --
-    [
-      The Tennessee Voluntary Pre-Kindergarten Program served roughly 18,000
-      four-year-olds a year. Demand exceeded supply, and that scarcity created
-      an ethical lottery — a fair way to ration scarce seats that doubled as a
-      clean randomizer. It let Vanderbilt's Peabody Research Institute run
-      something rare in education: a randomized controlled trial, following children randomly assigned to an offer of admission against children randomly assigned to the wait list, the kind of design rarely available in a live policy setting.#cn()
-    ],
-    // -- What Happened --
-    [
-      Through kindergarten the pre-K children showed the expected gains —
-      stronger letter knowledge, vocabulary, early literacy — exactly the
-      early result the program had been funded to produce. By third grade the control children had caught up and surpassed them. By sixth grade, the researchers reported, the pre-K children scored *lower* on state reading, math and science tests and had more disciplinary infractions and special-education placements — a reversal
-      that turned an expected success story into an uncomfortable one the
-      longitudinal design had been built to detect.#cn()
-    ],
-    // -- The Investigation --
-    [
-      The result contradicted policy consensus and provoked an unusual
-      response: the study was attacked, its methods contested, and the field
-      largely declined to internalize the findings, defending the policy
-      rather than interrogating it. Other rigorous programs — Perry Preschool,
-      Abecedarian — remain durable, so the lesson is not that pre-K fails; it
-      is that a discipline met an unwelcome, well-measured answer and mostly
-      looked away, treating the inconvenient evidence as an attack to repel
-      rather than a finding to absorb.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      Tennessee Pre-K is the cleanest case in the dataset for what happens
-      when a field has not engineered its own capacity to update on contrary
-      evidence. The measurement instrument worked — a real RCT in a real
-      policy setting, the rare study whose design could not easily be waved
-      off. The institutional architecture for acting on what it found did not,
-      so a strong instrument fed a discipline with no pathway to receive its
-      answer. A measurement that returns an inconvenient result is only as
-      valuable as the discipline's willingness to absorb it, and here the
-      willingness was the part that was missing.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      The debate continued for years through follow-up studies and
-      counter-analyses, and the episode became a touchstone in the
-      methodology of early-childhood research — argued over more than acted
-      upon.#cn() Its place in this book is as a governance-of-evidence case:
-      the capability that needed engineering was not a better study but an
-      implementation-science pathway that could route an unwelcome finding
-      into program redesign rather than rejection, so the cost of the study
-      bought a course correction instead of a controversy.
-    ],
+    [Tennessee offered publicly funded pre-K to eligible four-year-olds, primarily from low-income families. The study recruited applicants from 79 oversubscribed sites. These sites and cohorts define the population to which the randomized offer applies.#cn()],
+    [Two cohorts were randomly assigned to offers of admission or wait-list status. The study followed 2,990 applicants in its full randomized sample and reported measures at different horizons. Initial achievement advantages were no longer evident by the end of kindergarten.#cn()],
+    [The Durkin et al. follow-up reports lower state achievement scores for the offered group in grades 3–6. Discipline and special education are distinct outcomes. The full paper reports that estimated differences in major disciplinary offenses and grade-six individualized education plans became smaller and nonsignificant when missing outcomes were imputed.#cn()],
+    [The study establishes a need to investigate implementation and continuity across grades. It does not isolate classroom quality, curriculum, later school support or alternatives available to families. A follow-up could compare a specified instructional and transition design, observe early classroom practice, and assess pupil development on age-appropriate measures across the transition.],
+    [The Boston public preschool lottery study reports higher high-school graduation and college attendance without a detectable effect on state achievement tests. Its program, cohorts, comparisons and outcomes differ. The contrast illustrates why findings about one statewide implementation and one outcome do not determine the effects of another.#cn()],
   ),
   beats: (
-    "Tennessee Voluntary Pre-K served 18,000 four-year-olds; oversubscription enabled a rare lottery-based RCT",
-    "Controls caught up and surpassed by third grade; sixth-grade pre-K children scored lower and had more infractions",
-    "Field contested the methods and largely declined to internalize findings, defending policy rather than interrogating",
-    "Measurement instrument worked; institutional architecture for absorbing inconvenient evidence did not exist",
-    "Episode became methodological touchstone in early-childhood research, argued over more than acted upon",
+    "Tennessee tested a program at scale through randomized offers at oversubscribed sites",
+    "Early achievement gains had faded by the end of kindergarten",
+    "Grade 3–6 state scores favored controls, while some other findings were sensitive to imputation",
+    "The design tests the offer as implemented, without isolating the active conditions",
+    "Boston’s results show why programs and outcome horizons need to be compared explicitly",
   ),
   references: (
-    [National Institute for Early Education Research, _State of Preschool_ yearbooks (2010–2022) — program scale and context.],
-    [K. Durkin, M. Lipsey, D. Farran & S. Wiesen, "Effects of a Statewide Pre-Kindergarten Program… Through Sixth Grade," _Developmental Psychology_ 58(3): 470–484 (2022) — the sixth-grade reversal (quoted).],
-    [Responses and counter-analyses to the TN-VPK findings (2018–2022) — the contested reception.],
-    [#link("https://doi.org/10.1016/j.ecresq.2018.03.005")[M. Lipsey, D. Farran & K. Durkin, "Effects of the Tennessee Pre-Kindergarten Program… Through Third Grade," _Early Childhood Research Quarterly_ 45: 155–176 (2018)] — the RCT and fade-out.],
-    [D. Phillips et al., _Puzzling It Out: The Current State of Scientific Knowledge on Pre-Kindergarten Effects_ (2017); J. Heckman on durable early-childhood programs.],
+    [#link("https://my.vanderbilt.edu/tnprekevaluation/")[Vanderbilt project archive, eligibility, sample and design]],
+    [#link("https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/1147/2018/11/14112745/LipseyFarranDurkin_2018ECRQ.pdf")[Lipsey et al. (2018), follow-up through third grade]],
+    [#link("https://test-development-apps.gse.stanford.edu/ca_tk_1/assets/ca_tk_files/Durkin_2022.pdf")[Durkin et al. (2022), full paper through sixth grade]],
+    [#link("https://doi.org/10.1093/qje/qjac036")[Gray-Lobe et al. (2023), Boston public preschool lottery]],
   ),
-  quote: [By sixth grade, children who had attended TN-VPK were doing somewhat worse on academic achievement and discipline measures than children in the control group.],
-  quote-source: "Durkin, Lipsey, Farran & Wiesen (2022), Vanderbilt Peabody Research Institute",
+  quote: [
+    Early achievement gains and durable outcomes are different evidence claims. This study
+    follows both far enough to show why the distinction matters.
+  ],
+  quote-source: "Editors’ synthesis of Lipsey et al. (2018) and Durkin et al. (2022).",
   le-insight: [
-    Tennessee Pre-K is the cleanest case in the dataset for what
-    happens when a discipline has not engineered its own capacity to
-    update on contrary evidence. The measurement instrument worked.
-    The institutional architecture for acting on what it found did
-    not. Compare to Case 8 (Makary methodology debate) and Case 7
-    (VA Wait-Time): in each, a measurement that returned an
-    unwelcome answer was contested rather than absorbed.
+    This case evaluates a designed learning intervention. The contrast between immediate
+    learning measures and later outcomes makes transfer and continuity an engineering
+    question.
   ],
   lens-approach: [
-    LENS uses Tennessee Pre-K in LEN 4 as a measurement-architecture
-    case (longitudinal RCT in a real policy context), in LEN 7 to
-    discuss the institutional politics of unwelcome findings, and in
-    LEN 10 as a studio prompt for designing the implementation-science
-    pathway that would absorb such findings into program redesign
-    rather than rejection.
+    Pre-specify short-term learning, later school performance and implementation evidence.
+    Ask which conditions the children encountered after pre-K and what comparison would
+    identify a design that sustains the intended benefit.
   ],
   literature-items: (
     [Lipsey, Farran & Durkin (2018, 2022) — primary study and 6th-grade follow-up],
@@ -138,7 +87,7 @@
   reflection-list: (
     [What measurement instrument in your domain has returned an unwelcome answer, and how did the discipline respond?],
     [Design the implementation-science pathway that would absorb a Tennessee-Pre-K-style finding into program redesign rather than rejection.],
-    [The Tennessee RCT was strong enough that its methods were attacked rather than its conclusion accepted. What decides, in your field, whether a rigorous but inconvenient result is absorbed or contested — and who holds the authority to act on it?],
+    [Which evidence would justify a change to the implementation, and who has the authority to change the design?],
   ),
   approaches: (
     during: (
@@ -147,7 +96,7 @@
       [Establish an implementation-science pathway that can route a contrary finding into redesign, giving the evidence somewhere to go.],
     ),
     after: (
-      [Audit how the discipline actually receives inconvenient evidence, treating reflexive method-attacks as a symptom of a missing absorption pathway.],
+      [Use the measured results to propose a change and specify what evidence would justify keeping it.],
       [Sustain follow-up measurement through later grades so a faded or reversed effect cannot be obscured by an early success.],
       [Protect the independence of the measurement function so a strong instrument is not dismantled for returning an answer the field did not want.],
     ),
@@ -666,7 +615,7 @@
   year: "2020",
   domains-list: ("government", "education at scale", "high-stakes assessment"),
   modes-code: "DKN",
-  impact: "Ofqual standardisation algorithm applied to summer 2020 A-level grades following examination cancellation downgraded approximately 39.1% of teacher-estimated grades; results released August 13 2020; algorithm withdrawn August 17 2020 after four days of public protest; Centre Assessment Grades (teacher estimates) substituted; the Office for Statistics Regulation's 2021 review found the model failed to command public confidence and that acceptability testing had examined the calculation process rather than the impact on individuals",
+  impact: "In England, calculated grades fell below teacher estimates in about 39% of A-level entries. Final grades used the higher of the two. The regulator’s later equality analysis found no systematic protected-group or socioeconomic disadvantage relative to prior exams.",
   kind: "failure",
   scale: "big",
   evidence-source: "investigation",
@@ -674,123 +623,34 @@
   lens-anchor: "D4+D5/PT5",
   leo-anchor: "LEO-4, LEO-5",
   summary: [
-    With summer 2020 examinations cancelled in response to the
-    COVID-19 pandemic, the UK Office of Qualifications and
-    Examinations Regulation (Ofqual) deployed a statistical
-    standardisation model to produce A-level grades from Centre
-    Assessment Grades (teacher estimates) and Centre-level
-    historical performance. Results were released on August 13,
-    2020. Approximately 39.1 percent of teacher-estimated grades
-    were downgraded by the algorithm. State-school students in
-    larger cohorts were downgraded at higher rates than independent-
-    school students in smaller cohorts, because the model relied
-    on Centre-level historical performance more heavily where
-    Centre-level cohorts were larger. After four days of public
-    protest, on August 17, 2020, the algorithm was withdrawn and
-    Centre Assessment Grades were substituted. The Ofqual technical report states that its statistical measures are meaningful only for groups of students and would over-interpret the evidence if used to predict an individual result, and that greater reliance on teacher grades at small centres carries an absolute disadvantage for students at larger ones. The case pairs with Case 86 (Gándara / AERA
-    Open community-college fairness), Case 88 (LiveHint AI bias
-    across foundation models), and Case 48 (Johnson school
-    surveillance).
+    When England cancelled 2020 examinations, Ofqual standardized A-level grades using
+    teacher estimates, rank orders and centres’ historical outcomes. About 39% of A-level
+    entries received a calculated grade below the teacher estimate. Small cohorts relied
+    more on teacher estimates. On 17 August, after the first A-level results on 13 August
+    and widespread protest, Ofqual announced that each final grade would be the higher of
+    the centre assessment grade and the calculated grade. Its later equality analysis found
+    no evidence of systematic disadvantage by protected characteristics or socioeconomic
+    background relative to the historical exam years, while individual anomalies and the
+    inability to recover a student’s unobserved exam result remained.
   ],
   sections: (
-    [
-      The summer 2020 examination cancellation removed the
-      mechanism by which A-level grades had historically been
-      produced. The Department for Education and Ofqual judged
-      that teacher estimates alone would generate grade inflation
-      incompatible with university admissions and higher-education
-      capacity planning. The decision was to combine teacher
-      Centre Assessment Grades with a statistical standardisation
-      model that drew on Centre-level historical performance to
-      adjust the distribution of grades each Centre's cohort
-      received. The intent of the standardisation was to preserve
-      year-on-year comparability of the national grade
-      distribution; the seam that surfaced under deployment was
-      that population-level comparability and individual-student
-      fairness are not reconcilable when the standardisation
-      mechanism depends on cohort size.#cn()
-    ],
-    [
-      The model's mechanics carried the seam. Where a Centre's
-      cohort for a subject was small, the model relied more
-      heavily on the teacher-submitted Centre Assessment Grade and
-      rank order, because small-cohort historical performance was
-      not informative enough to standardise against. Where a
-      Centre's cohort was large, the model relied more heavily on
-      the Centre's historical performance, because the larger
-      cohort gave the standardisation more purchase. The
-      distributional consequence was structural: independent
-      schools and selective settings with small cohorts received
-      grades close to teacher estimates; state schools and large-
-      cohort comprehensive settings received grades pulled
-      downward toward the Centre's historical distribution. The
-      headline result was that approximately 39.1 percent of
-      teacher-estimated grades were downgraded and that the
-      downgrade rate was higher for state-school students in
-      large cohorts.#cn()
-    ],
-    [
-      The four-day withdrawal arc is the governance record. Grades
-      were released on Thursday, August 13, 2020. Public protest —
-      students gathering with signs reading "the algorithm stole
-      my future," extensive press coverage of named individual
-      cases, and rapid political pressure — built across the
-      weekend. On Monday, August 17, 2020, Ofqual and the
-      Department for Education announced that A-level and GCSE
-      grades would be reissued at the teacher-submitted Centre
-      Assessment Grade level. The withdrawal was structural — it
-      affected the entire 2020 cohort — and it was rapid in a way
-      that few national-scale algorithmic deployments have been.
-      The Office for Statistics Regulation's March 2021 review adjudicated the governance record and named the engagement failure as the decisive one: acceptability testing had examined the process of calculating grades rather than the impact on individuals. The technical report had been internally honest about the cohort-size dependence, and the failure was that the dependence had not been surfaced to affected schools and students in advance of deployment.#cn()
-    ],
-    [
-      The case pairs with Case 86 (Gándara / community-college
-      predictive equity in _AERA Open_) at the higher-education
-      scale: both cases turn on the question of whether a
-      standardisation or prediction mechanism that is statistically
-      defensible at the population level can be deployed in a way
-      that is defensible at the individual-student level. Pair
-      with Case 88 (LiveHint AI bias across foundation models)
-      for the bias-surfacing thread in education-deployed
-      algorithms. Pair with Case 48 (Johnson school surveillance)
-      for the algorithmic-administration-in-education parallel at
-      a different scale. The Ofqual case is unusual in the
-      casebook because it is the rare deployment that was
-      withdrawn within days under public pressure; most cases in
-      the corpus document deployments that ran for years before
-      withdrawal or that were never withdrawn.#cn()
-    ],
-    [
-      The technical report's hedge is binding.
-      Ofqual's own document states that the statistical measures
-      behind the standardisation are meaningful only for groups
-      of students, that using them to predict an individual
-      result would over-interpret them, and that the leniency
-      granted to small centres imposes an absolute disadvantage
-      on students entering through larger ones.
-      The case teaches the change-control-and-disclosure-as-
-      governance-artifacts pattern: an algorithm that is
-      internally documented as carrying a distributional seam
-      cannot be deployed at population scale without the
-      distributional seam being surfaced to the affected
-      population in advance of deployment. The four-day
-      withdrawal is the governance evidence that the population
-      had not been consulted; the structural argument the case
-      anchors is that the consultation is the governance artifact
-      whose absence the withdrawal made visible.
-    ],
+    [Ofqual sought to preserve year-on-year comparability in England after the examinations were cancelled. It used teacher-submitted ranks, centre histories and other evidence to standardize grade distributions. Smaller subject cohorts relied more on teacher estimates because their own historical distributions gave weaker evidence.#cn()],
+    [About 39% of A-level entries received a calculated grade below the centre assessment grade. This measures disagreement between two grading methods. The cancelled exams mean the counterfactual grade is unavailable. School type and cohort size should be analyzed separately from student-level disadvantage.#cn()],
+    [Ofqual released the calculated A-level results on 13 August. On 17 August, following protests and concern about individual outcomes, it announced that the final grade would be the higher of the two grades. The Office for Statistics Regulation’s later review found the model failed to command public confidence and that acceptability work should have considered individual impacts more closely.#cn()],
+    [Ofqual’s later equality analysis reported no evidence of systematic bias by protected characteristics or socioeconomic background relative to historical exam outcomes. Aggregate comparisons are compatible with different treatment by cohort size, uncertainty about individual results, and harms from a decision that students could not readily challenge.#cn()],
+    [The case diagnoses an assessment and governance gap. A proposed response is to rehearse decisions with assessors and students using realistic borderline cases, then test whether each party can explain the evidence, detect a mismatch and complete a workable appeal. Measure both decision quality and recourse before a high-stakes rollout.],
   ),
   beats: (
-    "Summer 2020 examinations cancelled; Ofqual deployed standardisation algorithm combining Centre Assessment Grades and Centre historical performance",
-    "~39.1% of teacher-estimated grades downgraded; state-school students in large cohorts downgraded at higher rates than independent-school students in small cohorts",
-    "Results released Aug 13 2020; withdrawn Aug 17 2020 after four days of public protest; Centre Assessment Grades substituted",
-    "Cohort-size dependence of model is structural; technical report acknowledges incompatibility of standardisation with individual-level fairness",
-    "Pair with Case 86 (Gándara community-college equity), Case 88 (LiveHint bias), Case 48 (Johnson school surveillance)",
+    "Examinations were cancelled and Ofqual standardized grades using centre-level evidence",
+    "The model weighted evidence differently by subject cohort size",
+    "About 39% of A-level entries received less than the teacher estimate",
+    "Four days after release, final grades moved to the higher of the two grades",
+    "Aggregate equalities and the warrant for individual decisions require distinct tests",
   ),
   approaches: (
     during: (
       [Surface the distributional seam an internally documented standardisation mechanism carries to the affected population in advance of deployment; the Ofqual technical report was internally honest about the cohort-size dependence, and the governance failure was that the honesty did not travel out of the document.],
-      [Treat the consultation-with-affected-stakeholders process as the change-control artifact a national-scale algorithmic deployment requires; the four-day withdrawal under public protest is the evidence that the consultation had not occurred.],
+      [Treat the consultation-with-affected-stakeholders process as the change-control artifact a national-scale algorithmic deployment requires; review who was consulted, what they could influence and how individual objections could reach decision makers.],
       [Pre-specify the individual-student fairness criterion against which a standardisation mechanism will be evaluated, and refuse deployment when the criterion is incompatible with the standardisation goal.],
     ),
     after: (
@@ -799,36 +659,33 @@
       [Use the case as the rare example of an algorithmic deployment withdrawn at national scale within days; the four-day withdrawal arc is the curricular target for governance-response speed under public pressure.],
     ),
   ),
-  references: (
-    [Ofqual, _Awarding GCSE, AS, A level, advanced extension awards and extended project qualifications in summer 2020: interim report_, August 2020.],
-    [Royal Statistical Society, _Submission to the Office for Statistics Regulation on the summer 2020 grading process_, 2020 — independent statistical review of the standardisation methodology.],
-    [UK House of Commons Education Committee, _Getting the grades they've earned: Covid-19: the cancellation of exams and 'calculated' grades_, First Report of Session 2019–21, HC 617, 11 July 2020 — the pre-deployment warning; Office for Statistics Regulation, _Ensuring statistical models command public confidence_, 2 March 2021 — the post-withdrawal review.],
-    [Smith, H. (2020), "Algorithmic bias: should students pay the price?" _AI & Society_ 35(4):1077–1078 — early academic commentary on the equity dimensions of the withdrawal.],
+  competing-readings: (
+    [Ofqual found no systematic protected-group or socioeconomic disadvantage relative to prior exams. The regulator also documented individual anomalies and the difference between aggregate equalities and individual acceptability.],
   ),
-  quote: [Approximately 39.1 percent of teacher-estimated grades were downgraded; the algorithm was withdrawn within four days under public protest; the technical report was internally honest about the cohort-size dependence and the failure was that the honesty did not travel out of the document.],
-  quote-source: "Editors' synthesis of the Ofqual technical report and the Office for Statistics Regulation review (2021).",
+  scope-limit: [
+    The standardization can be compared with teacher estimates and historical distributions.
+    No 2020 exam outcome exists for an individual student.
+  ],
+  references: (
+    [#link("https://www.gov.uk/government/publications/awarding-gcse-as-a-levels-in-summer-2020-interim-report")[Ofqual (2020), technical interim report]],
+    [#link("https://www.gov.uk/government/publications/evaluation-of-centre-assessment-grades-and-grading-gaps-in-summer-2020/grading-gaps-in-summer-2020-who-was-affected-by-differences-between-centre-assessment-grades-and-calculated-grades")[Ofqual (2021), grading gaps and final grade rule]],
+    [#link("https://osr.statisticsauthority.gov.uk/publication/ensuring-statistical-models-command-public-confidence/")[Office for Statistics Regulation (2021), public confidence review]],
+    [#link("https://www.gov.uk/government/publications/student-level-equalities-analyses-for-gcse-and-a-level")[Ofqual (2020), student-level equalities analysis]],
+  ),
+  quote: [
+    A plausible national grade distribution leaves open whether any one grade is defensible
+    and whether the student can challenge it.
+  ],
+  quote-source: "Editors’ synthesis of Ofqual’s technical and equalities reports and the OSR review.",
   le-insight: [
-    The Ofqual A-level case is the rare national-scale algorithmic
-    deployment withdrawn within days under public pressure. The
-    technical report was internally honest about the cohort-size
-    dependence and the incompatibility of population-level
-    standardisation with individual-level fairness; the four-day
-    withdrawal is the evidence that the internal honesty did not
-    travel out of the document to the affected population in
-    advance of deployment.
+    An assessment system must support a defensible use of its evidence. Aggregate
+    calibration, individual evidence and workable correction mechanisms require different
+    checks.
   ],
   lens-approach: [
-    Ofqual A-level 2020 is the change-control-and-disclosure-as-
-    governance-artifacts case at national scale (induced 5.4;
-    LENS D4+D5/PT5; LEO-4 and LEO-5). LENS uses it in Domain 4
-    (Test and Evaluation) for the consultation-with-affected-
-    stakeholders process as the test surface and in Domain 5
-    (Navigating Sociotechnical Constraints) for the cohort-size
-    dependence as the distributional seam the deployment carried.
-    Pair with Case 86 (Gándara community-college predictive
-    equity), Case 88 (LiveHint AI bias across foundation
-    models), and Case 48 (Johnson school surveillance). The
-    technical report's acknowledgement of incompatibility is the hedge that matters.
+    Draft a decision rehearsal involving assessors and students. Test how they interpret the
+    evidence, how quickly they detect an anomaly and whether they can use the appeal route.
+    Compare demographic and centre-cohort outcomes with a clearly defined baseline.
   ],
   literature-items: (
     [Ofqual technical report (August 2020); Office for Statistics Regulation review (2021)],
@@ -1332,108 +1189,59 @@
   year: "2014",
   domains-list: ("education",),
   modes-code: "G",
-  impact: "$100M initiative collapsed in ~14 months; all 9 announced partner states pulled out or disavowed participation; data infrastructure for education set back years",
+  impact: "The shared student-data initiative wound down in April 2014 after partner withdrawals and New York’s new restrictions on state sharing of student data.",
   diagram: dgm.dgm-inbloom,
   kind: "failure",
   summary: [
-    inBloom was a \$100-million, Gates- and Carnegie-funded shared data infrastructure for
-    U.S. student records — and the technology worked: no bug, no breach, no
-    performance failure. What killed it in about fourteen months was
-    everything around the technology. It launched without consent
-    frameworks, community engagement, transparency about data use, or a way
-    for parents to participate in decisions about their children's data.
-    Parent-privacy groups organized opposition state by state, and the coalition of nine shrank to three in seven months. Analysts read inBloom as low public tolerance for risk meeting an initiative that never communicated its benefits — the assumption that technically sound infrastructure generates
-    its own legitimacy. It is the purest governance failure in the dataset,
-    and the book's clearest argument that in education at scale, stakeholder
-    trust and governance are not optional features but load-bearing structure.
+    inBloom proposed a shared data infrastructure for K–12 student records, backed by the
+    Gates Foundation and Carnegie Corporation of New York. Parents and teachers raised
+    concerns about sensitive data, vendors, access and oversight. As partners withdrew, New
+    York’s 2014 budget restricted state sharing with data-dashboard infrastructure and the
+    nonprofit announced it would wind down. The CEO argued that the system offered stronger
+    protection than existing arrangements and blamed public misunderstanding. Parent and
+    teacher advocates disputed the balance of benefit and risk. The available record
+    supports a governance case. It does not establish whether the platform would have
+    improved instruction at its intended scale.
   ],
   sections: (
-    // -- Background --
-    [
-      inBloom was an ambitious shared data infrastructure for U.S. K-12
-      student records, backed by roughly \$100 million from the Gates
-      Foundation and the Carnegie Corporation of New York, hosted on
-      commercial cloud, and built by enterprise engineers. The
-      premise was that a common store would spare districts from rebuilding
-      the same plumbing and let applications interoperate across systems that
-      had never spoken to one another. Technically it was sound — no bug, no
-      breach, no performance failure ever undid it, and that very soundness is
-      what makes the case instructive.#cn()
-    ],
-    // -- What Happened --
-    [
-      What undid it was everything around the technology. inBloom launched
-      without adequate consent frameworks, without meaningful community
-      engagement on data governance, without ever explaining what the platform was for, in terms a teacher or parent could use, and without any way for parents to participate in
-      decisions about their children's data. Each omission read, to a worried
-      parent, as a decision made about their child without them in the room.
-      Parent groups organized opposition state by state, and the coalition of nine shrank to three in seven months — Louisiana out first, then Kentucky, Georgia and Delaware, then Colorado's pilot district — as the political cost of staying overtook any promised efficiency. New York, the last and
-      largest partner, was barred from sharing student data with inBloom by
-      a provision in the state budget enacted at the end of March 2014, and
-      on 21 April 2014 inBloom announced it would wind down. Within about
-      fourteen months the \$100-million initiative had collapsed.#cn()
-    ],
-    // -- The Investigation --
-    [
-      Analysts at Data & Society read the collapse as two forces meeting: a public with low tolerance for risk and uncertainty, and an initiative that never communicated its benefits or won buy-in from the stakeholders it needed. Legitimacy, on that reading, is earned from the people a system acts upon, not conferred by the quality of its engineering. The technology was never
-      the problem; the governance was — the consent, transparency, and trust
-      that had been treated as add-ons rather than as the foundation the whole
-      effort needed before a single record moved.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      inBloom is the purest governance failure in this dataset: nothing
-      technical was wrong, and everything sociotechnical was. The missing
-      capability was the design of stakeholder trust — consent,
-      accountability, and a voice for the families whose data was at stake —
-      treated as a precondition for deployment rather than a feature to add
-      later. Once opposition formed, no patch could retrofit the trust that
-      should have been built in from the start, because trust withheld at
-      launch cannot be engineered back in under fire. In education at scale,
-      those are load-bearing elements, not optional ones.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      inBloom's collapse set back shared education-data infrastructure for
-      years and became a standard cautionary tale; it also helped drive a
-      wave of state student-data-privacy laws that codified, after the fact,
-      the consent and transparency the project had skipped.#cn() The lesson
-      the book takes from it is that ethics-as-design-constraint is not
-      ideology but engineering — and inBloom is the \$100-million empirical
-      test of what happens when you skip it, paid not in downtime but in a
-      dead initiative and a chilled field.
-    ],
+    [The platform was intended to reduce duplicate technical work and let teachers and schools use information from multiple applications. The intended instructional mechanism would require teachers to interpret a useful signal and choose a suitable response for a student. The project’s short life did not establish that outcome.#cn()],
+    [Parent groups and teachers organized opposition over the collection and sharing of sensitive information, controls over third parties and the value of the project for districts. Partners withdrew or disavowed participation. New York’s 2014 budget restricted state sharing of student data, and inBloom announced closure in April.#cn()],
+    [The CEO’s closing letter argued the service offered stronger privacy safeguards than existing systems and described resistance in terms of misunderstanding. Parent advocates rejected that reading and challenged whether the instructional benefits justified the risks. Data & Society’s later study explores the roles of weak engagement, uncertain benefit and trust.#cn()],
+    [A proposed learning engineering follow-up would begin with a limited, privacy-preserving classroom pilot. Observe teachers interpreting a student’s progress and selecting an appropriate instructional response. Test whether students and families can understand, correct or contest a data use and whether the intended response actually helps. Check governance and data security independently before using live student records.#cn()],
+    [New York added protections for student data and procedures for parents. The historical case gives a reason to include participation and recourse in the design of instructional systems. It does not measure the value of a particular consent or oversight design.#cn()],
   ),
   beats: (
-    "Gates-funded \$100M shared student-data store; technically sound, built by enterprise engineers on commercial cloud",
-    "Launched without consent, engagement, or parent voice; all nine announced partner states pulled out or disavowed participation within fourteen months",
-    "Data and Society read it as technocratic reform assuming engineering quality confers legitimacy",
-    "Stakeholder trust treated as add-on rather than precondition; no patch retrofits trust under fire",
-    "Set shared education infrastructure back years; drove a wave of state student-privacy laws",
+    "The proposal linked student records and classroom applications",
+    "Families and teachers questioned the benefits and risks of data sharing",
+    "Partners withdrew and New York restricted state sharing",
+    "The CEO and parent advocates differed on privacy protections and acceptable risk",
+    "An instructional pilot would need to test both classroom use and meaningful recourse",
   ),
+  competing-readings: (
+    [The chief executive described the platform as a stronger privacy option than existing systems. Parent and teacher advocates disputed whether centralizing sensitive information offered sufficient instructional benefit or enforceable safeguards.],
+  ),
+  scope-limit: [
+    Closure does not establish technical success or failure at intended scale. The record of
+    opposition and withdrawal does not isolate one cause.
+  ],
   references: (
-    [M. Bulger, P. McCormick & M. Pitcan, _The Legacy of inBloom_, Data & Society Research Institute (2017) — inBloom as a failure of technocratic reform.],
-    [Education Week and Hechinger Report coverage of the state withdrawals (2013–2014) — nine states exiting.],
-    [Bulger et al. (2017) — the diagnosis: low public tolerance for risk and uncertainty meeting a failure to communicate benefits and win stakeholder buy-in.],
-    [N. Selwyn, _Distrusting Educational Technology_ (2014); d. boyd & K. Crawford, "Critical Questions for Big Data" (2012).],
-    [Parent Coalition for Student Privacy archives and the wave of state student-data-privacy legislation that followed inBloom.],
+    [#link("https://datasociety.net/pubs/ecl/InBloom_feb_2017.pdf")[Bulger, McCormick and Pitcan (2017), The Legacy of inBloom]],
+    [#link("https://www.nysut.org/news/2014/april/nysut-inblooms-closing-a-victory-for-grassroots-activism")[NYSUT (2014), stakeholder account of the campaign and closure]],
+    [#link("https://www.chalkbeat.org/newyork/2014/4/21/21093720/inbloom-calling-it-quits-and-ceo-cites-new-york-misunderstandings/")[Streichenberger closure letter and parent response reproduced by Chalkbeat]],
+    [#link("https://datasociety.net/pubs/ecl/InBloom_feb_2017.pdf")[Bulger, McCormick and Pitcan (2017), intended use and stakeholder concerns]],
+    [#link("https://assembly.state.ny.us/leg/?Actions=Y&Summary=Y&Text=Y&bn=S06356&default_fld=&term=2013")[2014 New York legislative text on student-data sharing]],
   ),
   quote: [inBloom was a great solution, but it also highlighted a policy and governance gap that was in K-12, and unfortunately that gap eroded the value proposition of inBloom.],
   quote-source: "Jat Pannu, COO of the IlliniCloud and K-12 Federation, interviewed in Bulger, McCormick & Pitcan, Data & Society, 2017",
   le-insight: [
-    inBloom is the purest governance failure in this dataset. Nothing
-    technical was wrong. Everything sociotechnical was. The case is the
-    strongest argument in the book for treating ethics-as-design-
-    constraint not as ideology but as engineering: a \$100M empirical
-    test of what happens when you do not.
+    Instructional data must support an actionable decision. The design also needs
+    permission, oversight and recourse that affected people can use. This case documents
+    what happened to the rollout while leaving classroom benefit unmeasured.
   ],
   lens-approach: [
-    LENS uses inBloom in LEN 7 as the canonical governance failure and in
-    LEN 1 as a stakeholder-analysis case. The case anchors the LENS
-    threading commitment that equity and accountability are design
-    commitments, not modules. Studio projects (LEN 10) require students
-    to produce a stakeholder-trust deliverable as a precondition for
-    deployment.
+    Use a privacy-preserving prototype to test whether teachers act appropriately on the
+    evidence and whether families can understand and contest data uses. Evaluate the effects
+    on student learning separately from technology performance and participant acceptance.
   ],
   literature-items: (
     [Bulger, McCormick & Pitcan (2017), Data & Society report],
@@ -1441,9 +1249,9 @@
     [boyd & Crawford (2012), "Critical Questions for Big Data"],
   ),
   reflection-list: (
-    [What is the equivalent unbuilt governance infrastructure in your domain? What would the \$100M empirical test of its absence look like?],
+    [What governance conditions must be satisfied before you can run a small instructional pilot in your domain?],
     [Design the stakeholder-trust deliverable that a future inBloom-equivalent should have to produce before deployment.],
-    [inBloom's engineers were excellent and its technology never failed, yet the project collapsed. Where in your own domain is technical soundness being mistaken for legitimacy — and who would have to consent before a system you build could claim it?],
+    [What evidence of instructional use, technical safeguards and legitimate authorization would you need before approving a shared student-data system?],
   ),
   approaches: (
     during: (
@@ -1623,7 +1431,7 @@
   year: "2010s – present (Brookings synthesis 2021)",
   domains-list: ("higher education", "predictive analytics", "access pricing"),
   modes-code: "TKN",
-  impact: "An academic study reports a 23.3% out-of-state yield gain (12.1% to 14.8%) at an unnamed large public university; vendor case studies report 33% net tuition increases with a 6-point cut to discount rate (EAB) and 173 additional freshmen without aid-budget increases (Othot); algorithms from at least six named vendors reach some 700 institutions, predicting each accepted applicant's likelihood to enroll, with the second stage — pricing the aid offer against modeled willingness to pay — emerging rather than established, and Othot's optimizer shipping set by default to minimize scholarship aid while maintaining enrollment",
+  impact: "An academic study reports a 2.7 percentage-point out-of-state yield increase (12.1% to 14.8%) at an unnamed large public university; vendor case studies report 33% net tuition increases with a 6-point cut to discount rate (EAB) and 173 additional freshmen without aid-budget increases (Othot); algorithms from at least six named vendors reach some 700 institutions, predicting each accepted applicant's likelihood to enroll, with the second stage — pricing the aid offer against modeled willingness to pay — emerging rather than established, and Othot's optimizer shipping set by default to minimize scholarship aid while maintaining enrollment",
   kind: "failure",
   scale: "big",
   evidence-source: "program-report",
@@ -1674,7 +1482,7 @@
       Ruffalo Noel Levitz works with roughly 300 institutions; EAB
       with 150; Rapid Insight with 150; Capture Higher Ed with
       100; Othot with around 30; Whiteboard Higher Education
-      rounds out the named tier, with Civitas Learning named separately as a firm exclusively focused on student success. A 2015 Educause survey put analytics for enrollment management at over 75 percent of colleges, up from just over 60 percent in 2012. The reported effect sizes: a 23.3 percent out-of-state yield gain — 12.1 percent to 14.8 percent — at an unnamed large public university in a University of Washington study; EAB's 33 percent
+      rounds out the named tier, with Civitas Learning named separately as a firm exclusively focused on student success. A 2015 Educause survey put analytics for enrollment management at over 75 percent of colleges, up from just over 60 percent in 2012. The reported effect sizes: a 2.7 percentage-point out-of-state yield increase — 12.1 percent to 14.8 percent — at an unnamed large public university in a University of Washington study; EAB's 33 percent
       net-tuition gain at "Aster University," paired with a
       six-point cut to the tuition discount rate from around 22 to
       around 16 percent; Othot's 173 additional freshmen at the New
@@ -1740,7 +1548,7 @@
   beats: (
     "Two-stage architecture: predict enrollment probability per accepted applicant, then optimize aid offer for net tuition or yield",
     "Six enrollment vendors named: Ruffalo Noel Levitz, EAB, Rapid Insight, Capture Higher Ed, Othot, Whiteboard Higher Education",
-    "Effect sizes: 23.3% yield gain at an unnamed public university (UW study), 33% net tuition gain with 6-point discount cut (EAB case study), 173 added freshmen (Othot case study)",
+    "Effect sizes: 2.7 percentage-point yield increase at an unnamed public university (UW study), 33% net tuition gain with 6-point discount cut (EAB case study), 173 added freshmen (Othot case study)",
     "Inversion of Case 80 (Georgia State support-trigger) and pair with Cases 186 (Bartlett lending) and 86 (Gándara community college)",
     "Engler hedges binding: vendor obscurity, algorithmic vs. manual leveraging, no audit of specific protected-class impact; future validation ongoing",
   ),
@@ -2576,7 +2384,7 @@
     fees. The research record — year-to-year score instability,
     the ASA 2014 and AERA 2015 statements, and documented
     subgroup-composition bias — makes this the casebook's
-    cleanest adjudicated gap-attribution failure.
+    case of contested attribution and procedural recourse.
   ],
   sections: (
     // -- Background --
@@ -2658,11 +2466,7 @@
       model was inaccurate, which no one could establish
       either way, but that a score no affected party can
       inspect, replicate, or contest cannot support a
-      consequential deprivation. The failure is adjudicated
-      gap misattribution: the institution located a
-      system-level shortfall in the individual because the
-      individual was the addressable unit, and defended the
-      attribution with secrecy rather than validation.#cn()
+      consequential deprivation. The ruling concerns the ability to challenge a consequential score. It does not establish the causal origin of the measured performance difference.#cn()
     ],
     // -- Aftermath & Equity Record --
     [
@@ -2710,11 +2514,21 @@
       [Take the professional bodies' statements as binding inputs: the ASA 2014 and AERA 2015 statements enumerated the technical conditions for VAM use in high-stakes evaluation, and a deployment that cannot meet them should not carry dispositive weight in employment action.],
     ),
     after: (
-      [Use the adjudicated record as the teaching text: the court's holding — that unverifiable algorithmic scores deny a meaningful opportunity to contest — is the clearest available statement of the decision-grade-evidence standard applied to an operating deployment.],
+      [Use the adjudicated record as the teaching text: the court’s conclusion at summary judgment that the teachers lacked a meaningful way to verify their scores — is the clearest available statement of the decision-grade-evidence standard applied to an operating deployment.],
       [Audit the equity record at the school-composition level and preserve its hedges: the documented finding is that teachers serving larger ELL, free-or-reduced-lunch, and special-education populations scored systematically lower, and the finding travels as a composition correlation, not a causal decomposition.],
       [Carry the settlement's structural remedy forward: the joint instructional consultation panel — affected-party representation inside the appraisal-design process — is the governance form that the original deployment lacked.],
     ),
   ),
+  competing-readings: (
+    [The district maintained that EVAAS was only one factor in its evaluation. The #link("https://www.aft.org/sites/default/files/media/2017/amendedsummaryjudgment_houston_050417.pdf")[court’s May 2017 order] concluded the summary-judgment record supported a realistic risk of termination without meaningful verification.],
+    [#link("https://doi.org/10.1257/aer.104.9.2593")[Chetty, Friedman and Rockoff] report predictive evidence for teacher value-added measures in a different setting. #link("https://doi.org/10.1257/aer.20141440")[Rothstein’s reanalysis] and the #link("https://doi.org/10.1257/aer.20170108")[authors’ reply] dispute the causal methods. This disagreement does not resolve the specific access and recourse issue in Houston.],
+  ),
+  scope-limit: [
+    The case ended in
+    #link("https://www.aft.org/press-release/federal-suit-settlement-end-value-added-measures-teacher-termination-houston")[a
+    conditional settlement], not a trial judgment on the merits. The research evidence for
+    one use of a value-added measure cannot validate a different model or a different use.
+  ],
   references: (
     [American Statistical Association (2014), _ASA Statement on Using Value-Added Models for Educational Assessment_, April 8, 2014.],
     [Amrein-Beardsley, A., & Collins, C. (2012), "The SAS Education Value-Added Assessment System (SAS® EVAAS®) in the Houston Independent School District (HISD): Intended and Unintended Consequences," _Education Policy Analysis Archives_ 20(12), doi:10.14507/epaa.v20n12.2012.],
@@ -2726,17 +2540,11 @@
   quote: [When a public agency adopts a policy of making high stakes employment decisions based on secret algorithms incompatible with minimum due process, the proper remedy is to overturn the policy.],
   quote-source: "Hous. Fed'n of Teachers v. Hous. Indep. Sch. Dist., 251 F. Supp. 3d 1168 (S.D. Tex. 2017)",
   le-insight: [
-    Houston EVAAS is the casebook's cleanest adjudicated
-    gap-attribution failure: a system outcome — student growth,
-    shaped by curriculum, assignment patterns, and school
-    effects — was attributed to an individual operator through
-    a coupling never validated for the termination decisions it
-    drove, and the evidence failed the decision-grade test so
-    completely that a federal court said so. The fairness
-    finding — lower scores for teachers serving larger ELL,
-    free-or-reduced-lunch, and special-education populations —
-    is documented, not asserted, and travels as a
-    school-composition correlation.
+    The amended summary-judgment order recognized a live procedural due-process claim and
+    granted judgment on the other claims. The later settlement restricted termination uses
+    when teachers could not test or challenge the score. For learning engineering, the
+    question is what evidence supports a teacher’s interpretation and improvement and what
+    additional warrant is needed to act on the score in a high-stakes decision.
   ],
   lens-approach: [
     Houston EVAAS is the unvalidated-attribution-under-secrecy
@@ -2747,7 +2555,7 @@
     year-to-year, and assigned to the individual a variance
     residual the ASA's own statement located overwhelmingly in
     the system. The court's due-process holding gives the
-    standard its adjudicated form — evidence no affected party
+    standard a concrete procedural test — evidence no affected party
     can inspect, replicate, or contest cannot support a
     consequential deprivation. Pair with Case 51 (Atlanta
     Public Schools) for the measurement-architecture thread
@@ -2775,7 +2583,7 @@
   year: "1997–2023",
   domains-list: ("K-12 education", "literacy instruction", "research-practice gap"),
   modes-code: "KT",
-  impact: "National Reading Panel (2000) and decades of peer-reviewed cognitive science established systematic phonics as essential to early reading instruction; classrooms across the United States instead deployed balanced-literacy approaches built on three-cueing, institutionalized in popular curricula (Fountas & Pinnell, Calkins Units of Study, Reading Recovery); Emily Hanford's APM Reports investigations — \"Hard Words\" (2018) and \"Sold a Story\" (October 2022) — traced the divergence to teacher preparation and curriculum publishing; by late 2024 roughly 40 states plus DC had passed evidence-based reading laws, Columbia Teachers College dissolved the Reading and Writing Project (September 2023), and New York City mandated replacement curricula (May 2023); student-outcome effects of the legislative wave are still emerging",
+  impact: "Evidence supports systematic phonics as a component of early reading instruction. APM’s investigations documented disputed accounts of how cueing-based practices spread. The outcomes of later bundled reforms require separate evaluation.",
   kind: "failure",
   scale: "big",
   evidence-source: "journalism",
@@ -2784,35 +2592,14 @@
   lens-anchor: "D2/PT2",
   leo-anchor: "LEO-2",
   summary: [
-    The peer-reviewed evidence base on early reading — decades
-    of cognitive science consolidated by the congressionally
-    mandated National Reading Panel report in 2000, and restated
-    for a practitioner audience by Castles, Rastle, and Nation
-    in 2018 — established systematic, explicit phonics
-    instruction as an essential component of teaching children
-    to read. Across the same decades, a large share of American
-    classrooms deployed balanced-literacy approaches built on
-    three-cueing (meaning, structure, visual — MSV), which
-    directs early readers toward pictures, context, and syntax
-    to identify words, institutionalized in the era's most
-    widely adopted curricula and interventions: Fountas &
-    Pinnell, Lucy Calkins's Units of Study, and Reading
-    Recovery. Emily Hanford's APM Reports investigations —
-    "Hard Words" (2018) and the podcast series "Sold a Story"
-    (launched October 20, 2022) — assembled the reconstruction
-    of how the evidence failed to couple to the operator layer:
-    teacher-preparation programs that did not teach the
-    research, curricula that institutionalized contradicted
-    methods, and an institution that had forgotten that the
-    reading wars had been substantially settled before. The
-    reporting was followed by a wave of state legislation —
-    roughly 40 states plus the District of Columbia with
-    evidence-based reading laws or policies by late 2024 — and
-    by curriculum withdrawals and revisions. The evidence-tier
-    flag is binding: the NRP findings are peer-reviewed, but the
-    causal narrative of why practice diverged is journalistic
-    synthesis, and the student-outcome effects of the
-    legislative wave are still emerging.
+    The National Reading Panel found explicit systematic phonics to be an essential
+    component of early reading instruction, alongside phonemic awareness, fluency,
+    vocabulary and comprehension. Emily Hanford’s APM Reports investigations traced the
+    spread of three-cueing practices in teacher preparation, intervention programs and
+    curricula. Publishers and program advocates disputed elements of that account. Some
+    jurisdictions changed curricula and training after the reporting. This case
+    distinguishes the evidence for teaching decoding, the historical evidence about what was
+    taught, and the effects of particular interventions or reforms.
   ],
   sections: (
     [
@@ -2831,9 +2618,7 @@
       Castles, Rastle, and Nation's 2018 review — titled,
       pointedly, "Ending the Reading Wars" — restated the
       consensus for a practitioner and policymaker audience.
-      The scientific question of how children learn to read
-      words was, by the field's own account, not open during
-      the years the divergent practice scaled.#cn()
+      The evidence favors systematic phonics for early decoding. Reading development also requires language comprehension and other skills.#cn()
     ],
     [
       What scaled in classrooms instead was balanced literacy
@@ -2854,8 +2639,7 @@
       traced its lineage, and put to its publishers and authors
       the question the evidence base had already answered. The
       series' reconstruction is journalistic synthesis, and the
-      case carries it as such; but the classroom practice it
-      documented was not in serious dispute.#cn()
+      case carries it as such; and publishers and program advocates disputed some characterizations of their materials.#cn()
     ],
     [
       The analytical spine of the case is the uncoupled
@@ -2863,21 +2647,13 @@
       federal consensus document; it did not, by itself, change
       what teacher-preparation programs taught. Hanford's
       reporting, and the National Council on Teacher Quality's
-      program reviews alongside it, found that large numbers of
-      preparation programs did not teach the settled science —
+      program reviews alongside it, reported gaps in what some teacher preparation programs taught about evidence on early reading —
       graduating teachers who had never encountered the
       evidence their profession had commissioned. The curricula
       then institutionalized the contradicted method at the
       point of use, so that a teacher's daily materials argued
       against the research even where the teacher had met it.
-      This is implementation science's core question — does the
-      practice hold when it moves into real settings? —
-      inverted: the practice never moved at all. And it is a
-      knowledge-loss failure as much as a training-gap failure:
-      the reading wars had been substantially settled before,
-      in 1967 and again in 2000, and the institution forgot its
-      own evidence each time the settlement failed to reach the
-      operator pipeline.#cn()
+      This raises an implementation question: which teachers had the preparation, materials and coaching to use the evidence in practice, and what supports made a difference?#cn()
     ],
     [
       The reporting was followed by institutional movement at a
@@ -2918,12 +2694,7 @@
       contribution of each is not isolated. Whether the 40-state
       wave produces population-scale reading gains is an open
       empirical question, and the case must be taught with that
-      question open. What the case establishes without hedge is
-      the structural finding: an evidence base can be settled,
-      federally consolidated, and publicly available for
-      decades while the operator layer — teacher preparation
-      and daily curriculum — carries the contradicted practice
-      at national scale.
+      question open. Publicly available research does not itself establish what teachers were taught, what curricula they used, or what happened in classrooms. Those questions need separate sources.
     ],
   ),
   beats: (
@@ -2936,15 +2707,24 @@
   approaches: (
     during: (
       [Treat the operator pipeline as part of the deployment surface; an evidence consensus that does not reach teacher preparation and daily curriculum has not been deployed, and the coupling — not the consensus — is the deliverable to verify.],
-      [Audit the installed base against the evidence base on a cycle; the reading wars had been substantially settled twice before the divergent practice scaled, and the institution had no mechanism that compared what its classrooms ran against what its research had concluded.],
+      [Sample teacher preparation, curriculum materials and observed instruction to assess how current practice reflects the evidence.],
       [Instrument the point of use, not the policy layer; the contradicted method survived in curricula and classroom routines long after the consensus documents shipped, and only observation at the operator layer — what the materials actually direct teachers to do — surfaced the gap.],
     ),
     after: (
       [Carry the evidence-tier discipline into teaching; the peer-reviewed reading science and the journalistic causal narrative are different confidence classes, and the case's value depends on students learning to hold both without collapsing either.],
       [Track the legislative wave as an open experiment; roughly 40 states changed law faster than the evidence changed practice in twenty years, and the population-scale outcome data now accumulating is the test of whether mandate-led coupling works.],
-      [Use the case as the anchor for research-practice coupling in any domain with an operator pipeline; the structural finding — settled evidence, uncoupled preparation layer, institutionalized contradicted practice — generalizes beyond literacy.],
+      [Use the case as the anchor for research-practice coupling in any domain with an operator pipeline; the structural finding — the gap between published evidence and observed implementation — generalizes beyond literacy.],
     ),
   ),
+  competing-readings: (
+    [The #link("https://www.nichd.nih.gov/publications/pubs/nrp/findings")[National Reading Panel findings] support systematic phonics as one component of a comprehensive program. They do not test the effects of every branded curriculum.],
+    [The #link("https://doi.org/10.3102/0002831214565788")[Reading Recovery i3 randomized study] found short-term gains for struggling first graders. A #link("https://doi.org/10.1080/19345747.2023.2209092")[later quasi-experimental study] reported adverse grade 3–4 outcomes. The #link("https://ies.ed.gov/ncee/wwc/Study/90712")[What Works Clearinghouse review of the earlier conference version] raised baseline equivalence and assignment-variable concerns. The studies examine different time horizons and designs.],
+  ),
+  scope-limit: [
+    The reporting is a historical reconstruction. It does not isolate national causal
+    mechanisms or identify the contributions of individual components of later state
+    reforms.
+  ],
   references: (
     [National Reading Panel (2000), _Teaching Children to Read: An Evidence-Based Assessment of the Scientific Research Literature on Reading and Its Implications for Reading Instruction_, National Institute of Child Health and Human Development, NIH Pub. No. 00-4769.],
     [Hanford, E. (2022 – 2024), "Sold a Story: How Teaching Kids to Read Went So Wrong," _APM Reports_, podcast series launched October 20, 2022.],
@@ -2953,34 +2733,19 @@
     [Castles, A., Rastle, K., & Nation, K. (2018), "Ending the Reading Wars: Reading Acquisition From Novice to Expert," _Psychological Science in the Public Interest_ 19(1):5 – 51.],
     [Seidenberg, M. (2017), _Language at the Speed of Sight: How We Read, Why So Many Can't, and What Can Be Done About It_, Basic Books.],
   ),
-  quote: [The scientific question of how children learn to read words was, by the field's own account, settled while the divergent practice scaled; the evidence base failed to reach teacher preparation and daily curriculum for decades, and the causal narrative of why is journalistic synthesis — source confidence flagged, future validation ongoing.],
+  quote: [A review of reading instruction, a record of classroom practice and a study of student outcomes answer different questions.],
   quote-source: "Editors' synthesis of Hanford (APM Reports, 2018, 2022), the National Reading Panel report (2000), and Castles, Rastle & Nation (2018).",
   le-insight: [
-    Sold a Story is the clearest case of an evidence base
-    that never moved into deployment: decades of peer-reviewed
-    reading science, federally consolidated in 2000, coexisted
-    at national scale with classroom practice built on the
-    contradicted method, because the operator layer — teacher
-    preparation and curriculum — was never coupled to the
-    evidence. The knowledge-loss reading travels with the
-    training-gap reading: the settlement had been reached
-    before and forgotten, and it took journalism, not the
-    field's own feedback channels, to surface the gap.
+    A specific learning engineering question is whether teachers can diagnose decoding
+    difficulty and deliver useful feedback, and whether the curriculum and coaching support
+    those decisions. Test observed instructional practice and distinct pupil outcomes over
+    time.
   ],
   lens-approach: [
-    Sold a Story is the research-practice-coupling case at
-    national scale (induced 6.4; LENS D2/PT2; LEO-2). LENS uses
-    it in Domain 2 (Iterative Development) for the discipline
-    of treating evidence-to-deployment coupling as the
-    deliverable — implementation science's core question
-    inverted, because the practice never moved at all — and
-    for the operator-pipeline-as-deployment-surface framing.
-    Pair with Case 50 (Wisconsin DEWS) and Case 51 (Atlanta
-    Public Schools) for the education-at-scale evidence
-    thread. The evidence-tier flag is binding: the reading
-    science is peer-reviewed, the causal narrative is
-    journalistic synthesis, and the outcome effects of the
-    legislative wave are still emerging.
+    Compare teacher preparation, classroom implementation and pupil decoding, fluency and
+    comprehension. Design a prospective evaluation of coaching plus curriculum and
+    distinguish immediate learning from durable outcomes. Use the history as diagnosis and
+    define which part of the mechanism the evaluation can test.
   ],
   literature-items: (
     [Hanford (2018, 2022), APM Reports — "Hard Words" and "Sold a Story," the journalistic reconstruction],
@@ -2989,7 +2754,7 @@
   ),
   reflection-list: (
     [Identify an evidence consensus in your domain that has been settled for a decade or more. Map the operator pipeline — the preparation programs, the daily materials, the point-of-use routines — and ask at which layer the consensus stops. What would the Hanford-style audit of your domain's classrooms find?],
-    [The reading wars were substantially settled in 1967 and again in 2000, and the settlement was lost each time. Specify the institutional memory mechanism your domain would need for a settled question to stay settled at the operator layer — and name who currently owns it, if anyone.],
+    [What evidence would show whether a specific reading finding reached teacher preparation and classroom practice?],
     [The corrective wave arrived through journalism and legislation rather than through the field's own channels, and its student-outcome effects are still emerging. What is the disciplined position between "the mandate fixed it" and "nothing is known" — and what evidence, on what timeline, would move you off it?],
   ),
   courses: ("LEN 4", "LEN 6", "LEN 8"),

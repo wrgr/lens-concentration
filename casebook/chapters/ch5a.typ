@@ -69,184 +69,64 @@
   year: "2012",
   domains-list: ("tech",),
   modes-code: "DK",
-  impact: "$440M loss in 45 minutes; firm forced to seek emergency capital and was effectively acquired within months",
-  diagram: dgm.dgm-stat(
-    "$440M",
-    "loss in 45 minutes · 7 of 8 servers updated",
-    micro: "dead code on the eighth server, repurposed flag, no deployment verification",
-    caption: "Knight Capital — the cost of an unverified deployment",
-  ),
+  impact: "About 45 minutes of erroneous orders led to roughly $460 million in ultimate losses. Knight’s initial disclosure estimated $440 million; its third-quarter update reported $461.1 million in related pretax losses.",
+  diagram: none,
   kind: "failure",
   summary: [
-    On 1 August 2012 Knight Capital, a major U.S. market maker, deployed new
-    order-routing software to seven of its eight servers and missed the
-    eighth. The new code reused a flag that, on the eighth server's old
-    software, reactivated long-dead "Power Peg" code never removed from
-    the repository. At the opening bell it fired millions of unintended
-    orders; in about 45 minutes Knight lost roughly \$440 million — the SEC
-    order puts the loss on the positions at over \$460 million — and the firm,
-    left with what the order calls "significant net capital problems," survived
-    only on a \$400 million rescue financing and was effectively acquired
-    within months. The SEC
-    found Knight had no procedure to verify the deployment across all servers
-    and no controls to halt the runaway orders. The capability designed out
-    was deployment verification; the dead code was technical debt that
-    exercised its option at the worst possible moment.
+    On August 1, 2012, new order-routing code was deployed to seven of Knight Capital’s eight servers. A reused flag activated dormant Power Peg code on the eighth. The SEC found that Knight lacked a verification procedure to catch the missed server and had inadequate market-access controls. An internal system sent 97 messages before the market opened; these were not designed as operational alerts. The router sent unintended orders for about 45 minutes. The SEC reported more than \$460 million in ultimate losses, and Knight later reported \$461.1 million in related pretax losses.
   ],
   sections: (
-    // -- Background --
-    [
-      Knight Capital was one of the largest market makers in U.S. equities,
-      routing an enormous share of retail order flow through automated systems
-      wired directly into the market. On 1 August 2012 the New York Stock
-      Exchange was launching a new Retail Liquidity Program, and Knight had
-      updated its order-routing software to participate in it from the opening
-      bell. The update went out to production the way countless updates had
-      gone before — a routine deployment, on an ordinary morning, handled as
-      unremarkable.#cn()
-    ],
-    // -- What Happened --
-    [
-      A technician deployed the new code to seven of the eight routing
-      servers and missed the eighth, leaving one node running stale software.
-      The new code reused a configuration flag that, on the old software still
-      on that eighth server, had once activated the long-dormant "Power Peg" routing function — discontinued in 2003 but left present and callable. At
-      the open the dead code woke and began firing millions of unintended
-      orders into the market. In about forty-five minutes Knight amassed a
-      vast unwanted position — long about \$3.5 billion in 80 stocks and short about \$3.15 billion in 74 — and realized a pre-tax loss of about \$440 million. Its shares
-      fell from \$10.33 to \$2.58 in two sessions; it survived only on a
-      \$400 million rescue financing convertible at \$1.50 a share, which left
-      the existing shareholders a minority, and it was effectively acquired
-      within months.#cn()
-    ],
-    // -- The Investigation --
-    [
-      The Securities and Exchange Commission's October 2013 enforcement
-      order — In re Knight Capital Americas LLC — found Knight had no
-      written procedure requiring a second technician to verify the
-      deployment across all hosts, no written code-development and deployment procedures for the router, and no written protocol governing access to unused code — nor controls able to recognize and halt the flood of erroneous orders once it began. The order
-      catalogued specific violations of the SEC's Market Access Rule
-      (Rule 15c3-5), and Knight settled for a \$12 million
-      penalty.#cn() The dead Power Peg code was the proximate trigger
-      and the reused flag the match that lit it; but the underlying
-      cause was the absence of the verification and risk controls that
-      should surround any change to a system wired directly into the
-      live market. The order finds that Knight "did not have technology governance controls and supervisory procedures sufficient to ensure the orderly deployment of new code or to prevent the activation of code no longer intended for use," and that its firm-wide capital thresholds were never linked to controls that could stop the orders being entered.#cn()
-    ],
-    // -- The Capability Gap --
-    [
-      The capability designed out was deployment verification — confirming,
-      every time, that what runs in production is exactly what was intended,
-      on every node, before it touches live money. The dead code was technical
-      debt in its most literal form: a retired function left in the repository
-      is a standing option on a future failure, and reusing its flag exercised
-      that option at the worst possible moment. As at the Mars Climate
-      Orbiter's interface, the boundary that mattered — between "deployed" and
-      "verified as deployed everywhere" — had no owner and no automated check,
-      and a large institution kept walking across it routinely until the day
-      the floor gave way.#cn()
-    ],
-    // -- Aftermath & Reform --
-    [
-      Knight became the canonical case in modern software-operations practice
-      for why deployment is itself an engineering deliverable, not a clerical
-      step: automated verification that every host runs the intended build,
-      disciplined removal of dead code from the repository, pre-trade risk
-      limits, and kill switches that can stop a runaway process in seconds.
-      Regulators sharpened their attention to automated market-access
-      controls in response. Regulation Systems Compliance and Integrity
-      (Regulation SCI), adopted 19 November 2014, extended formal
-      system-development, testing, change-management, and incident-reporting
-      obligations to registered exchanges, clearing agencies, FINRA, plan
-      processors, and the larger alternative trading systems — the
-      institutional response that wrote the deployment discipline Knight had
-      lacked into a rule. It did not, however, reach Knight's own class: a
-      broker-dealer market maker is not an SCI entity, and remains governed on
-      this point by the Market Access Rule Knight was charged under. The lesson
-      rhymes with the orbiter's across a forty-year, civilian-to-financial
-      gap: a small, unowned boundary inside a large automated system is
-      precisely where the institution is most exposed, and least watching —
-      and as algorithmic trading continued to grow after 2012, the same
-      class of fragility kept producing new incidents that the Knight
-      template explained.#cn()
-    ],
+    [Knight Capital prepared an order-router update for the NYSE Retail Liquidity Program. The new release reused an old flag. The former Power Peg routine was no longer used but remained callable.#cn()],
+    [A manual rollout missed one server, where the flag activated the old code. An internal system sent 97 messages before the open; they were not designed as operational alerts. The router sent unintended orders for about 45 minutes.#cn()],
+    [The SEC found no deployment-verification procedure that would catch the missed server and inadequate market-access controls. It reported over \$460 million in ultimate losses.#cn()],
+    [Knight initially disclosed an approximately \$440 million pretax trading loss. Its third-quarter report put pretax losses related to the event at \$461.1 million. Keep the trading episode duration separate from the recognition of the loss.#cn()],
+    [Use a seeded missed host to test whether operators can verify readiness and isolate a failed deployment. Separately test the automatic exposure limits and stop path needed when people cannot act at trading speed.],
   ),
-  beats: (
-    "Major market maker prepared routine update for the NYSE Retail Liquidity Program launch.",
-    "Eighth server missed the update; a reused flag woke dormant Power Peg code.",
-    "SEC found no second-technician deployment review, no written deployment or unused-code procedures, and no controls to halt orders.",
-    "Designed-out capability was deployment verification; dead code was a standing option on failure.",
-    "Case became canonical for deployment as engineering deliverable and sharpened market-access controls.",
-  ),
+  beats: ("One of eight order-routing servers missed the deployment.", "A reused flag activated dormant software on the unpatched server.", "Pre-open messages did not serve as actionable alerts.", "The router placed erroneous orders for roughly 45 minutes.", "Knight’s later filing reported $461.1 million in related pretax losses.",),
   references: (
-    [U.S. Securities and Exchange Commission, _Order Instituting Administrative and Cease-and-Desist Proceedings_, In re Knight Capital Americas LLC (2013) — the firm, the Retail Liquidity Program launch, and the deployment.],
-    [SEC Order (2013) and Knight Capital Group 8-K filings of 2 and 6 August 2012 — the missed eighth server, the reactivation of the dormant "Power Peg" code, the ~45-minute event, and the \$400 million rescue financing (preferred convertible at \$1.50 a share); the SEC puts the loss on the positions at over \$460 million, Knight's own filing at a realized pre-tax loss of ~\$440 million.],
-    [SEC Order (2013), Rel. 34-70694, 16 October 2013 — the absence of a second-technician deployment review, the missing written code-development, deployment and unused-code procedures (¶26), the capital thresholds unlinked to automated controls, and the \$12 million penalty (quoted).],
-    [B. Beyer, C. Jones, J. Petoff & N. R. Murphy (eds.), _Site Reliability Engineering_ (O'Reilly, 2016) — deployment verification, dead-code removal, and automated safeguards as engineering deliverables.],
-    [SEC Market Access Rule (Rule 15c3-5) and subsequent automated-controls guidance — the regulatory response on pre-trade risk and market-access controls.],
-    [D. Seven, "Knightmare: A DevOps Cautionary Tale" — a widely cited engineering post-mortem on the deployment process, the orphaned eighth server, and the reused feature flag.],
+    [#link("https://www.sec.gov/litigation/admin/2013/34-70694.pdf")[SEC administrative order, ¶¶14–20]],
+    [#link("https://www.sec.gov/litigation/admin/2013/34-70694.pdf")[SEC administrative order, ¶¶14–20]],
+    [#link("https://www.sec.gov/litigation/admin/2013/34-70694.pdf")[SEC administrative order, ¶¶14–20]],
+    [#link("https://www.sec.gov/Archives/edgar/data/1060749/000119312512425350/d425406dex991.htm")[Knight's third-quarter update]],
+    [#link("https://www.sec.gov/Archives/edgar/data/1060749/000119312512332176/d391111dex991.htm")[Knight's initial August disclosure]],
   ),
-  quote: [Knight did not have written procedures requiring a second technician to verify the deployment.],
-  quote-source: "Paraphrasing the SEC Order against Knight Capital, 2013",
+  quote: [
+    Deployment staff needed a way to verify every server. Trade operations staff needed an actionable signal, authority and a feasible stop path. Automatic limits and deployment validation carry safety functions that people cannot reliably perform at trading speed.
+  ],
+  quote-source: "Editors’ synthesis",
   le-insight: [
-    Knight Capital is the financial-industry version of Mars Climate
-    Orbiter (Case 98): a small, unspecified boundary inside a large
-    system that took the institution down. The capability that was
-    missing was deployment verification. The dead code was the
-    proximate trigger; the absent procedure was the cause.
+    Deployment staff needed a way to verify every server. Trade operations staff needed an actionable signal, authority and a feasible stop path. Automatic limits and deployment validation carry safety functions that people cannot reliably perform at trading speed.
   ],
   lens-approach: [
-    Knight Capital is the canonical inherited-dead-code case
-    (induced 7.1, re-verifying inherited designs in new envelopes, with
-    change control and disclosure — 5.4 — as the post-incident Regulation SCI
-    lens; LENS D1/PT3). LENS uses it in
-    LEN 5 to teach deployment-as-capability — students design the
-    deployment deliverable that would have caught the eighth
-    server — and in LEN 9 for the technical-debt argument: every
-    line of dead code carries an option on a future failure.
-    Adjacent to Mars Climate Orbiter (Case 98) at the small-
-    boundary-no-owner layer and to Regulation SCI as the
-    institutional response that codified the missing controls.
+    Seed a missed server in a release exercise. Test whether staff can identify and quarantine it before opening, then test the alert, automatic exposure limit and authorized stop path against a runaway-order scenario.
   ],
   literature-items: (
     [SEC Knight Capital order (2013)],
     [Allspaw & Hammond, _Web Operations_ (2010)],
     [Beyer et al. (eds.), _Site Reliability Engineering_ (2016)],
   ),
-  reflection-list: (
-    [Identify a deployment procedure in your domain whose verification step depends on convention rather than on a designed check. What is the eighth server?],
-    [Design the deployment deliverable that would prevent a Knight Capital-equivalent loss in your organization.],
-    [A retired "Power Peg" function left in the repository became the trigger years later when its flag was reused. Identify dead code or a dormant feature flag in a system you run that is still an option on a future failure, and specify the policy that should have removed it.],
-  ),
-  approaches: (
-    during: (
-      [Remove retired code and dormant flags from the repository as a matter of discipline, since every dead function left behind is a standing option on a future failure.],
-      [Never reuse a configuration flag whose old meaning still exists somewhere in the fleet; treat flag semantics as a versioned, owned interface.],
-      [Design pre-trade risk limits and a kill switch into any system wired to the live market, so a runaway process can be stopped in seconds rather than minutes.],
-    ),
-    after: (
-      [Require automated verification that every host runs the intended build before a change touches live money, with a second technician confirming the deployment across all nodes.],
-      [Monitor for the runaway condition — an abnormal order rate — and halt automatically, rather than relying on humans to notice and intervene mid-flood.],
-      [Audit deployments for the orphaned node: confirm no host is left on stale code, closing the gap between "deployed" and "verified as deployed everywhere."],
-    ),
-  ),
+  reflection-list: ([Seed a missed server in a release exercise. Test whether staff can identify and quarantine it before opening, then test the alert, automatic exposure limit and authorized stop path against a runaway-order scenario.],),
+  approaches: none,
   courses: ("LEN 5", "LEN 9"),
   scale: "big",
   evidence-source: "investigation",
-  induced-anchor: "7.1",  // alternate framing adopted: deprecated test code activated under partial deployment is the dead-code-as-inherited-design pattern; preserves 5.4 as the post-incident Reg SCI lens,
+  induced-anchor: "5.4",
   lens-anchor: "D1/PT3",
   leo-anchor: "LEO-1, LEO-4",
+  scope-limit: [
+    The SEC documented several failed controls. The record does not isolate one cause or show that staff practice alone could control a trading system at operational speed.
+  ],
 )
 
 // ---- Case 144 — kodak-digital-camera-stagnation ----
 #case(
   number: 144,
   slug: "kodak-digital-camera-stagnation",
-  title: "Kodak Digital Camera Stagnation",
+  title: "Kodak’s Digital Transition and Bankruptcy",
   year: "1975–2012",
   domains-list: ("industrial",),
   modes-code: "DKN",
-  impact: "Inventor of the digital camera (1975) and holder of foundational digital-imaging patents; shipped digital cameras from 1991 and led the consumer market at points in the 2000s, and still filed for Chapter 11 bankruptcy in January 2012, unable to rebuild the business around margins the film franchise had set",
+  impact: "Kodak developed early digital imaging technology, shipped digital products and pursued several renewal strategies before filing for Chapter 11 in January 2012",
   diagram: dgm.dgm-stat(
     "1975",
     "first digital camera prototype · 0.01 megapixel",
@@ -260,107 +140,36 @@
   lens-anchor: "D2/PT4",
   leo-anchor: "LEO-2",
   summary: [
-    In 1975 a young Kodak engineer, Steven Sasson, built the first
-    self-contained digital camera in a Rochester lab: an 8-pound,
-    0.01-megapixel device that wrote a black-and-white image to cassette
-    tape in 23 seconds. By the 1990s Kodak held foundational
-    digital-imaging patents and had a working line of digital products.
-    Yet the company that invented the category never ran the iteration
-    cycle through to a digital-first business: film and the high-margin
-    consumables it sold remained the protected core, and digital was
-    treated as a threat to be managed rather than a product to be
-    developed against itself. By 2003 digital camera sales overtook film
-    in the United States; in January 2004 Kodak announced the elimination of 12,000 to 15,000 positions; in
-    January 2012 the company filed for Chapter 11. The capability gap
-    was not invention. It was the organization's failure to iterate the
-    business around the technology it already owned.
+    A Kodak team built a self-contained digital camera prototype in 1975. Kodak later sold digital cameras, won share and tried several routes to a profitable digital business. It also had to finance the contraction of its film business. Kodak's bankruptcy materials identify legacy costs, faster-than-expected decline and delayed intellectual property proceeds. Archival research identifies further factors, including smartphone substitution and weak economics in consumer inkjet printing. The evidence supports a case about strategic renewal and capital allocation. A specific workforce learning intervention or a measured competence gap is not documented in this account.
   ],
   sections: (
     // -- Background --
     [
-      Kodak's twentieth-century position was anchored on a single
-      durable insight: the camera was a loss-leader and the film, paper,
-      and processing chemistry were the recurring high-margin revenue.
-      The business model — what later analysts would call the
-      "razor-and-blades" of imaging — funded a research apparatus deep
-      and well-resourced enough that in December 1975 a 24-year-old
-      Eastman Kodak engineer, Steven Sasson, was able to assemble the
-      first all-electronic still camera from a Fairchild CCD, a
-      cassette-tape recorder, sixteen nickel-cadmium batteries, and a
-      lens cannibalized from a Super 8 movie camera. The prototype wrote
-      a 0.01-megapixel black-and-white image to tape in 23 seconds and
-      played it back on a television.#cn()
+      Kodak's photography business depended on recurring purchases of film and processing services. In 1975 Kodak engineer Steven Sasson built an early self-contained digital camera prototype. The demonstration showed technical feasibility while leaving questions of consumer demand, timing and profitability open.#cn()
     ],
     // -- The Signal --
     [
-      Sasson's later published recollection on Kodak's own corporate blog (2007) is
-      that internal reception was polite but unmoved: the demonstration
-      raised the question of when the company would have to compete
-      against its own film business, and the answer settled into a long
-      institutional hedge. Through the 1980s and 1990s Kodak filed
-      foundational digital-imaging patents, built digital products
-      including the 1991 DCS-100 professional digital SLR, and partnered
-      with Apple on the early QuickTake consumer line; the technology
-      was understood and the engineering position was real. What was
-      missing was an iteration cycle that ran the digital signal all the
-      way through product, distribution, pricing, and the corporate
-      identity, rather than holding digital at the perimeter of a film
-      company.#cn()
+      Kodak developed digital imaging patents and commercial products. Its 2012 filing describes an effort to use materials and digital imaging capabilities in new businesses. Its strategy changed repeatedly as the market and the economics of capture, sharing and printing changed.#cn()
     ],
     // -- How the Iteration Failed --
     [
-      Paraphrasing Lucas & Goh (_Journal of Strategic Information
-      Systems_, 2009): Kodak's leadership read digital primarily as a
-      cannibalization threat to film rather than as an opportunity to
-      be engineered. The retrospective record describes successive
-      strategies — digital as a complement to film, digital kiosks at
-      retail, Ofoto / Kodak Gallery for online printing, the EasyShare
-      consumer line — each of which was a move toward digital but none
-      of which committed the operating company to a digital-first
-      product roadmap with the cadence and capital allocation the
-      transition required. The cycle that a healthy iteration would
-      have run — ship, measure, learn, ship again at higher
-      ambition — was repeatedly truncated by the gravitational pull of
-      the film P&L it would have had to displace.#cn()
+      Kodak's bankruptcy materials point to legacy and restructuring costs, a faster decline of traditional business than expected, and delays in generating proceeds from intellectual property. Archival research documents substantial renewal attempts and adds competition, smartphone substitution and the capital burden of consumer inkjet printing.#cn()
     ],
     // -- The Outcome --
     [
-      By 2003 digital camera sales overtook film camera sales in the
-      United States; by the mid-2000s smartphone cameras began
-      collapsing the standalone-camera category Kodak had partially
-      entered. Kodak's revenues fell from roughly USD 16 billion in
-      1996 to under USD 6 billion by 2011. The company announced the elimination of 12,000 to 15,000 positions in January 2004, sold its Health Imaging division in 2007, and on 19 January 2012 filed for Chapter 11 bankruptcy protection in the Southern District of New York. In the
-      bankruptcy proceedings Kodak monetized roughly 1,100 of its
-      digital-imaging patents — many traceable to the engineering
-      lineage Sasson's 1975 prototype had started — for approximately
-      USD 525 million, a sale that drew explicit press commentary on
-      what it meant for a company to monetize patents on a category
-      it had failed to commercialize.#cn()
+      The case supplies evidence about business decisions and constraints, with several plausible explanations for the outcome. It does not isolate an operator capability, a training gap or a failed learning intervention. A LENS application therefore starts with a new, explicit diagnostic question about how decision makers tested assumptions and what evidence they could use.#cn()
     ],
     // -- What the Pattern Shows --
     [
-      Kodak is the canonical case of an organization that held the
-      technological position and lost on the iteration discipline. The
-      capability gap was not in the lab and was not in the patent
-      portfolio; it was in the leadership system that could not bring
-      itself to run the iteration cycle all the way through the
-      business model it would have replaced. The instructive contrast
-      is Fujifilm, which over the same period diversified into
-      chemicals, materials, and pharmaceuticals on the back of its
-      film-coating expertise — a deliberate organizational iteration
-      against the same signal. The lesson the v2.1 framing names is
-      that "iterative development" at the organizational level is not
-      a product practice but a leadership practice, and the cycle has
-      to run on the business model and the operations as well as on
-      the artifact.#cn()
+      Kodak filed for Chapter 11 in January 2012. Its restructuring shows the financial consequences of an unsuccessful transition. A reader can use the case to design prospective stage gates for a new product and measure how managers update decisions when evidence changes. The historical record does not show that those gates would have prevented bankruptcy.#cn()
     ],
   ),
   beats: (
-    "Sasson built the first digital camera at Kodak in 1975 — 0.01 megapixel, 23-second write to tape",
-    "Kodak filed foundational digital patents and shipped digital products through the 1980s and 1990s",
-    "Leadership read digital as a cannibalization threat rather than an opportunity to be engineered",
-    "Digital overtook film in 2003; smartphone cameras then collapsed the category Kodak had half-entered",
-    "Chapter 11 filed January 2012; ~1,100 digital-imaging patents sold for roughly USD 525 million in proceedings",
+    "Sasson’s team built an early self-contained digital camera prototype",
+    "Kodak commercialized digital products and pursued multiple renewal strategies",
+    "Legacy costs and shifting markets constrained the transition",
+    "The record supports a strategic diagnostic rather than an evaluated learning intervention",
+    "Kodak filed for Chapter 11 in January 2012",
   ),
   approaches: (
     during: (
@@ -375,34 +184,21 @@
     ),
   ),
   references: (
-    [S. Sasson, "We Had No Idea," Kodak corporate blog, _Kodak: Plugged In_ (2007) — first-hand account of the 1975 prototype, the demonstration, and the internal reception.],
-    [M. Spector & D. Mattioli, "Kodak Teeters on the Brink," _The Wall Street Journal_ (5 January 2012); follow-up coverage of the patent-sale process in WSJ and Reuters (December 2012).],
-    [H. C. Lucas Jr. & J. M. Goh, "Disruptive technology: How Kodak missed the digital photography revolution," _Journal of Strategic Information Systems_ 18(1):46–55 (March 2009).],
-    [Eastman Kodak Company, Voluntary Petition for Chapter 11 Reorganization, U.S. Bankruptcy Court, Southern District of New York, Case No. 12-10202 (19 January 2012).],
-    [A. R. Sorkin & M. J. de la Merced, "Eastman Kodak Files for Bankruptcy," _The New York Times_ DealBook (19 January 2012).],
+    [Steven Sasson’s account of the 1975 prototype, cited in the archival business history below.],
+    [#link("https://www.sec.gov/Archives/edgar/data/31235/000003123512000085/form10q2q2012.htm")[Kodak’s 2012 Form 10-Q] — digital growth strategy and bankruptcy.],
+    [#link("https://www.sec.gov/Archives/edgar/data/31235/000119312512021891/d287269dex991.htm")[Kodak’s bankruptcy investor presentation] and #link("https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744")[archival study of Kodak’s strategic renewal].],
+    [Editors’ diagnostic interpretation of the filing and archival study.],
+    [#link("https://www.sec.gov/Archives/edgar/data/31235/000003123512000085/form10q2q2012.htm")[Kodak’s SEC filing, Note 1] — January 2012 petition.],
   ),
-  quote: [You don't get to keep the future just because you invented it.],
-  quote-source: "Editors' synthesis of the Sasson (IEEE Spectrum 2007) and Lucas & Goh (JSIS 2009) record",
+  quote: [
+    Kodak had a working digital prototype decades before it filed for bankruptcy.
+  ],
+  quote-source: "Editors’ synthesis of the filing and archival study",
   le-insight: [
-    Kodak is the cleanest available evidence that invention is not
-    iteration. The company held the prototype, the patents, and the
-    engineering depth and still lost the category. The gap was not
-    technical; it was the leadership system's inability to run the
-    iteration cycle through the business model it would have had to
-    displace. v2.1 D2 names this directly: iteration-against-opportunity
-    is an organizational discipline, not a lab discipline, and the
-    cycle has to close on the P&L as well as on the artifact.
+    This comparison case marks a boundary for learning engineering. An organization can make and revise strategies and still face unsustainable economics. A learning engineering claim needs evidence about a specified human capability and how work or instruction was designed to change it.
   ],
   lens-approach: [
-    Kodak is the v2.1 D2 stagnation exemplar (induced 2.3 transfer to
-    high-consequence settings; LENS D2/PT4 adoption and sustainment;
-    LEO-2 Iterative Development). LENS uses it to make the
-    organizational-iteration claim concrete: 2.2 (run the cycle), 2.3
-    (transfer the cycle to the high-stakes business decision), and 2.4
-    (sustain adoption against the gravitational pull of the legacy
-    P&L) all sat un-owned for a generation. Pair with Fujifilm as the
-    in-category counter-iteration that ran the same signal
-    differently.
+    Prospective design exercise: specify the capability of product leads to interpret market tests and revise investment decisions. Design rehearsals using unfamiliar scenarios and compare the quality and timing of decisions after feedback. Treat this as a new testable intervention, with the historical case supplying constraints.
   ],
   literature-items: (
     [Lucas & Goh (2009), _Journal of Strategic Information Systems_],
@@ -934,8 +730,8 @@
     To meet aggressive sales quotas, Wells Fargo employees opened accounts customers had not asked for; a third-party review put the total at roughly 3.5 million potentially unauthorized accounts from January 2009 to September 2016. The behavior was
     widespread and visible to internal risk and compliance functions, but the
     bank's response was to fire individual "bad apples" while leaving the
-    incentive structure intact — and that structure was the actual cause:
-    sales targets most employees could not meet by ethical means. The 2016
+    incentive structure intact. Investigators identified
+    sales targets the DOJ described as unrealistic, reinforced by weak oversight and an ineffective response to employee concerns. The 2016
     CFPB, OCC, and Los Angeles actions brought \$185 million in penalties — a 2020 DOJ/SEC settlement later reached roughly \$3 billion — the CEO resigned,
     and the Federal Reserve took the unprecedented step of capping the bank's
     assets. Wells Fargo is the canonical case of an incentive architecture
@@ -961,18 +757,7 @@
     ],
     // -- What Happened --
     [
-      Unable to meet the quotas honestly, employees opened roughly 3.5 million potentially unauthorized accounts in customers' names — the rational
-      response to a target most could not reach by legitimate means.
-      Practices documented by investigators included opening checking,
-      savings, and credit-card accounts without customer consent,
-      forging signatures, moving funds between accounts to manufacture
-      activity, and enrolling customers in online banking they had not
-      requested. The behavior was widespread and long-standing, and
-      visible to internal risk and compliance functions for years
-      before the 2013 _Los Angeles Times_ reporting made it public;
-      the institutional response was to discipline individual employees
-      as bad apples — Wells Fargo terminated roughly 5,300 employees between 2011 and 2016 — while leaving the incentive structure
-      intact, fixing the symptom and preserving the cause.#cn()
+      A subsequent screening review estimated about 3.5 million potentially unauthorized accounts. Investigators documented opening accounts without consent, forging signatures, moving funds to manufacture activity and enrolling customers in online banking they had not requested. The bank disciplined thousands of employees. Sales pressure and weak oversight persisted.#cn()
     ],
     // -- The Investigation --
     [
@@ -988,14 +773,7 @@
     ],
     // -- The Capability Gap --
     [
-      Wells Fargo is the strongest evidence in the dataset that incentive
-      architecture is a capability-engineering deliverable. The measurement
-      system used to manage employees produced exactly the behavior the
-      institution then prosecuted — the same structure that demanded the
-      result punished the people who delivered it. The gap was not at the
-      front line but at the governance layer that designed the incentives and
-      then, for years, treated the predictable result as individual moral
-      failure, mistaking a designed outcome for a character flaw.#cn()
+      The sales measure rewarded account openings and did not establish consent or customer benefit. Investigators identified unrealistic sales targets, fragmented oversight and a failure to address repeated misconduct. Measuring legitimate customer outcomes and protecting escalation channels would address different parts of that system.#cn()
     ],
     // -- Aftermath & Reform --
     [
@@ -1007,8 +785,7 @@
       governance and risk-management remediation, and it held for
       roughly seven years — the longest-running enforcement action of
       its kind against a major U.S. bank — until the Federal Reserve
-      lifted it on 3 June 2025, concluding that the bank had completed
-      the required governance and risk-management remediation. The case
+      announced its removal in June 2025. The Board terminated the remaining provisions of the 2018 action in March 2026 after determining that the bank met the required conditions. The case
       became the standard teaching example of measurement-gaming and
       incentive design.#cn() Its lesson is that any quota becomes a target to be
       gamed, and that an institution is accountable for the behavior its
@@ -1019,7 +796,7 @@
   ),
   beats: (
     "Wells Fargo drove cross-selling with aggressive branch quotas that pay and jobs depended on hitting",
-    "Employees opened about 3.5 million unauthorized accounts; the bank fired front-line staff and kept the incentives",
+    "A retrospective screen found about 3.5 million potentially unauthorized accounts",
     "CFPB and OCC actions and a 2017 independent-directors report tied misconduct to the sales-target architecture",
     "The governance layer that designed the incentives mistook a designed outcome for individual moral failure",
     "The Federal Reserve capped Wells Fargo's assets; the case anchored teaching on measurement-gaming and incentive design",
@@ -1030,19 +807,17 @@
     [Independent Directors of Wells Fargo, _Sales Practices Investigation Report_ (2017) — how the sales-target architecture drove the conduct.],
     [Enforcement record: ~3.5 million accounts, ~\$3 billion in penalties, and the CEO's resignation.],
     [A. C. Edmondson, _The Fearless Organization_ (2018); incentive-design and corporate-governance literature.],
-    [Federal Reserve asset cap on Wells Fargo (imposed February 2018; lifted 3 June 2025) — the structural growth constraint and its termination after remediation.],
+    [#link("https://www.federalreserve.gov/newsevents/pressreleases/enforcement20250603a.htm")[Federal Reserve removal of the asset cap] (2025) and #link("https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260305a.htm")[termination of the enforcement action] (2026).],
+    [#link("https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices")[U.S. Department of Justice, sales-practices settlement] (2020).],
   ),
   quote: [Wells Fargo's sales practices were a foreseeable consequence of its incentive compensation structure.],
   quote-source: "Paraphrasing the 2016 regulatory and independent-directors findings on Wells Fargo",
   le-insight: [
-    Wells Fargo is the strongest available evidence that incentive
-    architecture is a capability-engineering deliverable. The
-    measurement system used to manage employees produced the behavior
-    the institution then prosecuted. The gap was not at the front
-    line. It was at the governance layer that had designed the
-    incentives.
+    Sales counts were a poor proxy for customer consent. DOJ documented pressure from unrealistic targets, while other investigations documented weaknesses in oversight and escalation. The learning engineering problem is to redesign and evaluate how staff and managers verify consent and respond to risk.
   ],
   lens-approach: [
+    Historical response: enforcement required governance and risk-management remediation. LENS design exercise: compare how staff confirm consent and raise concerns under revised measures, procedures and incentives. Check real customer outcomes alongside performance in rehearsal.
+
     Wells Fargo is the canonical "protecting the measurement from
     gaming" case (induced 2.2; LENS D4/PT5), with measuring-the-
     failure-mode-you-care-about (induced 2.1) as the alternate
@@ -1562,106 +1337,60 @@
   year: "2018",
   domains-list: ("tech",),
   modes-code: "HG",
-  impact: "1.9 million UK customers locked out of accounts; £330M+ in compensation and remediation; CEO resigned",
+  impact: "The FCA recorded 225,492 complaints and £32.7 million in redress during April 2018–April 2019; TSB reported £330.2 million in charges and forgone income for 2018",
   diagram: dgm.dgm-cascade(
     ("technical readiness signal", "test coverage", "executive review", "go/no-go authority"),
-    outcome: "the schedule overrode the technical layer that should have halted",
+    outcome: "readiness assurance did not establish performance at launch scale",
     caption: "TSB — readiness signal arrived attenuated at the decision",
   ),
   kind: "failure",
   summary: [
-    In April 2018 TSB Bank tried to migrate some five million customer
-    accounts off its former parent Lloyds' systems onto a new platform from
-    its current owner, Sabadell, over a single weekend. When services came
-    back online, nearly every component failed: 1.9 million customers were
-    locked out, 440 saw a linked relative's accounts, mortgages vanished, payments
-    bounced. Recovery took months and cost over £330 million; the CEO
-    resigned and the regulator fined the bank. The independent review found
-    the platform had been tested under conditions that did not approximate
-    real load, certified ready by a process that did not challenge the
-    certification, and pushed live on readiness assurances that were statements of expectation rather than of proven fact. TSB is the financial-sector analog of Healthcare.gov: a migration shipped without adequate testing because the assurance process confirmed readiness instead of testing it.
+    In April 2018 TSB migrated customer data to a new platform in a single weekend. Customers had widespread trouble accessing services, and some gained unintended access to linked or nominee accounts. TSB's chief executive identified 1.9 million as the active digital-user population, a different measure from failed logins. Slaughter and May reported that 28% of mobile app customers trying to log in on the first day after launch failed on their first attempt. Regulators identified failures in planning, testing, risk management and outsourcing as well as specific configuration, capacity and coding problems. The case asks how decision makers can tell whether a system is ready for real demand.
   ],
   sections: (
     // -- Background --
     [
-      TSB Bank, spun out of Lloyds and acquired by Spain's Sabadell, needed
-      to move some five million customer accounts off Lloyds' systems onto a
-      new Sabadell-built platform. The cutover was scheduled for a single
-      weekend.#cn() Compressing a five-million-account migration into one
-      weekend left no room for partial failure: the schedule itself became a
-      forcing function, framing readiness as a date to be hit rather than a
-      condition to be proven, and that framing would later prove decisive
-      when the technical signal said the platform was not ready.
+      After separating from Lloyds, TSB migrated customer records to a platform designed and operated by SABIS, a sister company. The independent review describes the decision to switch most services in a single weekend, its trade-offs and the limited consideration given to alternatives and mitigations.#cn()
     ],
     // -- What Happened --
     [
-      When customer-facing services came back online that Sunday evening in
-      April 2018, nearly every component of the new platform had problems.
-      About 1.9 million customers were locked out; 440 saw the accounts of a closely linked relative, mortgages disappeared, and card payments failed. The recovery
-      took months, cost more than £330 million in compensation and
-      remediation, and the chief executive resigned.#cn() That nearly every
-      component failed at once points away from a single defect and toward a
-      platform that had never been exercised under real load — the kind of
-      systemic breakdown that follows when a system is proven only in
-      conditions it will never actually meet.
+      Some customers could see or transact on linked or nominee accounts, and TSB temporarily took its digital channels offline. The review reported that 28% of mobile app customers trying to log in on 23 April failed on their first attempt. In parliamentary evidence, the chief executive used the 1.9 million figure for active digital users rather than a count of people affected.#cn()
     ],
     // -- The Investigation --
     [
-      The Slaughter and May independent review found the migration had been
-      tested under conditions that did not approximate real customer load,
-      and that the platform had been certified ready by a process that did
-      not adequately challenge the certification — a certification that
-      confirmed readiness rather than interrogating it, which is how a system
-      that would fail under real conditions could be signed off as fit.#cn()
-      Decisively, the assurances the board acted on were forward-looking statements of intention rather than statements of completed fact, and no independent adviser was asked to test them; the Financial Conduct Authority and the Prudential Regulation Authority later fined TSB £48.65 million, treating the unchallenged assurance as a failure of governance and not merely of engineering.#cn()
+      Slaughter and May concluded that neither the platform nor SABIS was ready for the full customer base and that testing and assurance were insufficient. TSB's board emphasized the nine rehearsals and employee pilot it had considered. The review concluded that earlier cutovers and live proving had limited coverage or scale.#cn() The FCA found failures in planning, testing, risk management and outsourcing, with technical problems in configuration, capacity and coding. It characterized the breaches as negligent and did not find deliberate or reckless action.#cn()
     ],
     // -- The Capability Gap --
     [
-      The signals existed — testing had slipped, three of the program's own guiding principles had been abandoned, and attestations were still incomplete on the morning of the decision. But they reached the board as assurances rather than as objections, and the institutional architecture gave no one the standing to convert a slipped test into a halt. The missing capability was not testing knowledge but a
-      governance structure in which a "not ready" could stop a scheduled
-      go-live. Knowing a system is unready is worthless if the knowledge
-      cannot reach the decision with its force intact and the authority to
-      act on it; here the truth was present but powerless.#cn()
+      TSB had rehearsals, attestations and a board decision, but the assurance process did not establish what would happen at full load or when customers shifted to phone or branch services. The capability question is whether the people deciding can interpret evidence about those conditions and act on what remains untested.#cn()
     ],
     // -- Aftermath & Reform --
     [
-      TSB rebuilt its testing and migration governance, paid out and was
-      penalized, and the case entered the literature as a study in
-      technical-decision authority.#cn() Rebuilding governance rather than
-      merely the platform was the right diagnosis: the failure had been one
-      of who could say "stop" and be heeded, so the durable fix had to live
-      in the decision structure rather than the code. It is the financial-sector analog of
-      Healthcare.gov (Case 180): a large migration shipped without the testing
-      the institution knew it needed, because schedule pressure overrode a
-      technical signal that had no authority to win.
+      The FCA recorded 225,492 complaints and £32.7 million in redress during the year after launch. TSB's £330.2 million figure measures 2018 disruption charges and waived income, including costs beyond customer redress. Regulators imposed separate fines totaling £48.65 million. TSB reported changes in governance and oversight after the migration.#cn()
     ],
   ),
   beats: (
-    "TSB needed to migrate five million accounts off Lloyds onto Sabadell platform in one weekend",
-    "Nearly every component failed at relaunch; 1.9 million customers locked out, £330M cost, CEO resigned",
-    "Slaughter and May found reduced-scope load testing, unchallenged readiness certification, and no independent advice to the board",
-    "Slipped testing reached the board as attestations of readiness; governance had no mechanism to convert an incomplete test into a halt",
-    "TSB rebuilt testing and migration governance; FCA and PRA fined TSB £48.65m for governance and outsourcing failings",
+    "TSB moved most customer services to a new platform in one weekend",
+    "Digital access and linked-account controls failed after launch",
+    "Rehearsals and employee testing left gaps in scale and coverage",
+    "The board’s assurances did not establish readiness under real demand",
+    "Regulators reported substantial complaints, redress and penalties",
   ),
   references: (
-    [Slaughter and May, _Independent Review of the TSB Migration_ (2019) — the single-weekend cutover and the testing failures.],
-    [Slaughter and May (2019) and FCA materials — ~1.9 million customers locked out, £330M+ in costs, and the CEO's resignation.],
-    [Slaughter and May (2019) — inadequate load testing and an unchallenged readiness certification.],
-    [Financial Conduct Authority, Final Notice on TSB Bank plc (20 December 2022) — the £29.75m penalty (with the PRA's £18.9m) for planning, testing, risk-management and outsourcing failings.],
-    [House of Commons Treasury Committee, report on the TSB IT migration (2018).],
-    [Cf. Healthcare.gov (Case 180) and the migration-safety literature.],
+    [#link("https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf")[Slaughter and May independent review, §§2.13–2.21]],
+    [#link("https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf")[Slaughter and May independent review, §19.9–19.12] and #link("https://committees.parliament.uk/oralevidence/7906/html")[Parliamentary oral evidence, Q41–44].],
+    [#link("https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf")[Independent review, executive summary] and #link("https://www.tsb.co.uk/news-releases/slaughter-and-may.html")[TSB board’s response].],
+    [#link("https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf")[FCA final notice, §§2, 4 and 6]],
+    [#link("https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf")[Slaughter and May independent review, §§2 and 19]],
+    [#link("https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf")[FCA final notice], #link("https://www.tsb.co.uk/content/dam/tsb-public/documents/investors/financial-results-and-reports/2018/tsb-banking-group-ara-2018.pdf")[TSB’s 2018 accounts], and #link("https://www.bankofengland.co.uk/news/2022/december/tsb-fined-for-operational-resilience-failings")[Bank of England account of the penalties].],
   ),
   quote: [Inadequacies in the safeguards meant TSB went live with the platform before it was ready to do so.],
   quote-source: "Paraphrasing the FCA Final Notice to TSB Bank plc, 20 December 2022, paragraph 4.154",
   le-insight: [
-    TSB is the canonical case for schedule pressure overriding
-    technical signal in a regulated industry. The technical shortfalls existed. They reached the decision layer converted into attestations of readiness, and nothing in the governance made the conversion visible. The institutional architecture did not allow the technical
-    layer to halt the migration.
+    A readiness review depends on what a decision team can verify from tests and what it can do when evidence is incomplete. The proposed learning intervention is to rehearse that team judgment under realistic constraints.
   ],
   lens-approach: [
-    LENS uses TSB in LEN 7 as a corporate-governance case and in
-    LEN 8 for the institutional structure of technical-decision
-    authority. Studio projects compare TSB and Healthcare.gov.
+    Historical response: TSB changed technical controls and governance. LENS design exercise: give a decision team incomplete and conflicting test results, rehearse how to challenge readiness and delay or stage deployment, and test whether people identify representative risks and choose safe fallbacks on a new scenario.
   ],
   literature-items: (
     [Slaughter and May TSB Review (2019)],

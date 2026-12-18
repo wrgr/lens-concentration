@@ -84,8 +84,7 @@
       fatal January 1987 Yakima overdose came from an unrelated defect: a
       one-byte counter in the setup test wrapped to zero on every 256th
       pass, and on that pass the routine skipped setting the flag that
-      verifies collimator position. At least three patients died of the
-      radiation burns. Three of the six accidents were never definitively
+      verifies collimator position. Three patients died of complications attributed to the overdoses. Three of the six accidents were never definitively
       explained: AECL could not reproduce them, and its testing of a
       suspected microswitch was inconclusive.#cn()
     ],
@@ -176,12 +175,12 @@
     function takes its load, and can whatever now holds it see?*
   ],
   lens-approach: [
-    LENS frames Therac-25 as a *Design-Out* failure made visible through
-    Interface and Governance pathologies. Studio projects in LEN 5 ask
-    students to produce capability-load diagrams tracing every safety
-    function to a hardware backstop, a software check, or a trained
-    operator action with the information needed to perform it. LEN 7
-    examines incident reporting as governance.
+    Use the Tyler record to specify and test the therapist’s ability to interpret a
+    discrepant reading, choose a safe stop, and communicate the incident across shifts and
+    sites. In a simulator, vary ambiguous codes, monitor failures and time pressure, then
+    measure appropriate stops and handoff completeness on unfamiliar faults. Test
+    independent beam inhibition separately. The historical record does not show whether this
+    proposed practice would have changed the outcome.
   ],
   literature-items: (
     [Leveson, _Engineering a Safer World_ (2011) — STAMP for medical devices],
@@ -710,7 +709,7 @@
   year: "2017 – 2021",
   domains-list: ("healthcare", "clinical AI", "governance"),
   modes-code: "DGN",
-  impact: "External validation across 38,455 hospitalizations found AUROC 0.63 versus reported 0.76–0.83, missing ~67% of sepsis at the operational threshold; deployed in hundreds of hospitals without independent validation or FDA clearance",
+  impact: "An external study at one center examined 38,455 hospitalizations. Epic Sepsis Model v1 had an AUROC of 0.63 and missed about 67% of sepsis cases at the studied threshold.",
   kind: "failure",
   scale: "big",
   evidence-source: "peer-reviewed",
@@ -718,93 +717,29 @@
   lens-anchor: "D4+D3/PT6",
   leo-anchor: "LEO-4, LEO-5, LEO-3",
   summary: [
-    The Epic Sepsis Model was a proprietary machine-learning sepsis
-    prediction tool embedded in the Epic EHR and deployed in hundreds of
-    U.S. hospitals — the most widely operational clinical AI in American
-    medicine. Until Wong et al. (_JAMA Internal Medicine_ 2021) ran an
-    external validation across 38,455 hospitalizations, no independent
-    evaluation had been published. The reported AUROC was 0.63, well
-    below the 0.76–0.83 Epic had reported; at the operational threshold,
-    the model missed roughly two-thirds of sepsis cases, with a 12%
-    positive predictive value and substantial alert burden. The case is
-    not principally about the model's performance. It is about the
-    governance seam that let the deployment happen at scale without
-    independent validation: as an EHR-embedded proprietary feature, the
-    model sat outside the FDA's medical-device oversight regime, so the
-    machinery that would have surfaced its limitations at clearance was
-    never engaged. The post-deployment surveillance pattern (Vioxx,
-    Case 9) is the analog: the harm was the absence of a standing system
-    to check the tool once it was in the population's hands.
+    Epic’s original EHR sepsis prediction model was deployed in hundreds of hospitals. A
+    2021 external validation at one academic medical center found an encounter-level AUROC
+    of 0.63. At threshold 6, it missed about two-thirds of sepsis cases and had a 12%
+    positive predictive value. A later four-system study found better discrimination for the
+    revised v2 model, with persistent variation, low positive predictive value and alert
+    burden. Neither analysis establishes that installing the model changes patient outcomes.
+    For LENS, the diagnostic question is whether clinicians can use a validated alert in
+    time and whether the organization can detect when the alert becomes misleading or
+    burdensome.
   ],
   sections: (
-    [
-      By the late 2010s the Epic Sepsis Model was, by deployment count,
-      the most widely operational clinical AI in American medicine —
-      embedded in hundreds of hospitals as a default feature of the
-      dominant inpatient EHR. The tool was presented as a help to
-      clinicians trying to catch sepsis earlier in a workflow already
-      saturated with alerts. The model's design and validation
-      were proprietary and not externally evaluated.#cn()
-    ],
-    [
-      In 2021 Wong et al. published the first large external validation
-      in _JAMA Internal Medicine_: 38,455 hospitalizations at the
-      University of Michigan, with sepsis diagnosed using two consensus
-      definitions. The model achieved an AUROC of 0.63, materially below
-      Epic's reported 0.76–0.83. At the operational threshold for
-      bedside alerting, the model missed roughly two-thirds of sepsis
-      cases. The 12% positive predictive value meant most alerts were
-      false; the alert burden landed on clinicians who could not
-      distinguish the few real alerts from the many spurious ones.#cn()
-    ],
-    [
-      The governance seam is the structural lesson. Because the Epic Sepsis Model was distributed as a feature of an EHR rather than as a stand-alone clinical-decision-support device, it was never brought to the FDA for clearance — even though FDA's own 2022 guidance says a risk score for a specific condition does not qualify for the section 520(o)(1)(E) exclusion and is a device. The machinery that would normally require
-      independent validation, post-market surveillance, and demographic
-      stratification of performance was never engaged. The model's
-      deployment was a regulatory non-event because the regulatory regime
-      treated the EHR layer as out of scope. The clinical AI question and
-      the device-oversight question diverged.#cn()
-    ],
-    [
-      What surfaced the failure was post-deployment external validation —
-      the exact discipline that the clearance pathway omits. The Wong et
-      al. paper was disconfirmation in the form the system did not
-      otherwise provide. In October 2022 Epic overhauled the model —
-      changing the sepsis-onset definition, reducing its reliance on
-      antibiotic-order signals, and moving to a gradient-boosted model
-      (ESM v2) that hospitals must train on their own local data before
-      use; many had already turned the alert off, recalibrated, or
-      replaced it. Later multicenter validations of the updated model
-      reported stronger discrimination (AUROC roughly 0.82–0.92) but
-      persistent institution-to-institution variability, low positive
-      predictive value, and heavy alert burden — reinforcing that local
-      validation remains necessary. The corrective action
-      worked through publication, not through governance. That is the
-      gap: a tool can be deployed at hundreds of sites, alert at the
-      bedside for years, and still be disconfirmable only by an academic
-      paper rather than by the surveillance architecture the deployment
-      was supposed to have.#cn()
-    ],
-    [
-      The Epic case is the negative pair to TREWS (Case 20) and the
-      governance-seam analog to Radiology AI Miscalibration (Case 35).
-      Together they teach a typology: delegation done well as a paired
-      intervention with engineered interface and outcome-grounded
-      evidence (TREWS); delegation done badly as a proprietary
-      EHR-embedded model deployed outside the device-oversight regime
-      without independent validation (Epic); delegation halted on
-      rights grounds because the system was both ineffective and
-      rights-violating (SyRI); delegation marketed ahead of capability
-      (Watson for Oncology). The four together are the canonical AI
-      delegation typology.
-    ],
+    [Epic released ESM v1 in 2018 and implemented it in hundreds of hospitals. Its developer reported AUROCs of 0.76–0.83. That internal comparison used different outcome definitions and conditions from the subsequent external study.#cn()],
+    [Wong et al. examined 38,455 hospitalizations at Michigan Medicine. ESM v1 had a hospitalization-level AUROC of 0.63. At threshold 6, it identified 33% of sepsis cases and 12% of flagged patients had sepsis by the study definition. This single-center validation measured prediction performance and alert burden, not the effect of deployment on care.#cn()],
+    [FDA classification turns on a function’s intended use and how clinicians can independently review and act on its output. Later FDA guidance identifies patient-specific sepsis detection with a time-critical alert as an example of a device function. That guidance does not establish Epic’s historical product-specific clearance status or why the model was initially deployed without a published external validation.#cn()],
+    [Epic released ESM v2 in 2022 and enabled local tuning. A prospective study of 227,091 encounters across four health systems reported encounter-level AUROCs of 0.82–0.92, alongside variable performance, low positive predictive value and high alert burden. That is newer model evidence with explicit horizons, sites and denominators.#cn()],
+    [The historical case diagnoses a validation and implementation gap. A proposed learning engineering follow-up could ask clinicians to distinguish alerts requiring evaluation from ambiguous or low-value alerts in representative scenarios, then measure timely action, inappropriate antibiotics, workload and missed cases during a monitored rollout. TREWS (Case 20) provides a useful comparison of study design, not a head-to-head result.],
   ),
   beats: (
-    "Most-deployed clinical AI in U.S. medicine — embedded as a default Epic EHR feature; no independent validation",
-    "Wong et al. external validation: AUROC 0.63, missed ~67% of sepsis at threshold, 12% PPV, alert burden",
-    "Governance seam: EHR-embedded proprietary models fell outside FDA device oversight by classification, not by design",
-    "Disconfirmation came as a published external validation, not from a standing post-deployment surveillance regime",
-    "Negative pair to TREWS; part of the AI-delegation typology (Epic / SyRI / Watson / TREWS)",
+    "ESM v1 reached hundreds of hospitals before a major published external validation",
+    "Michigan Medicine validation found poor discrimination and many missed cases at threshold 6",
+    "Alert burden matters alongside discrimination",
+    "The revised model improved discrimination across four systems but varied by site",
+    "A workflow and outcome evaluation would test whether clinicians can act on the signal",
   ),
   approaches: (
     during: (
@@ -818,35 +753,32 @@
       [When disconfirming evidence arrives, treat it as a designed input: revise, recalibrate, or remove on a defined timeline, with the corrective action visible to the clinicians who used the tool.],
     ),
   ),
+  scope-limit: [
+    The 2021 study validates one model version at one center. Its comparator and outcomes
+    cannot isolate a workflow effect or establish regulatory status.
+  ],
   references: (
-    [Habib et al. (2021), commentary on Wong et al., _JAMA Internal Medicine_ — on the implications for proprietary clinical AI.],
-    [Wong et al. (2021), "External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients," _JAMA Internal Medicine_ 181(8):1065–1070, doi:10.1001/jamainternmed.2021.2626.],
-    [FDA, _Clinical Decision Support Software: Final Guidance_ (2022) — the post-Wong reframing of the EHR-embedded oversight question.],
-    [Ross, C. (2022), "Epic overhauls its sepsis algorithm," _STAT News_ (Oct 2022) — the ESM v2 redesign and the shift to locally-trained models.],
-    [Adams et al. (2022), _Nature Medicine_ — the paired positive case (20).],
+    [#link("https://doi.org/10.1001/jamanetworkopen.2026.0181")[Wong et al. (2026), model history and multicenter validation]],
+    [#link("https://doi.org/10.1001/jamainternmed.2021.2626")[Wong et al. (2021), ESM v1 external validation at Michigan Medicine]],
+    [#link("https://www.fda.gov/media/191560/download?attachment=")[FDA clinical decision support town hall (2026), example 11]],
+    [#link("https://doi.org/10.1001/jamanetworkopen.2026.0181")[Wong et al. (2026), ESM v2 encounter and prediction results]],
   ),
-  quote: [A deployment is not a validation. Deployment without independent validation is delegation without evidence.],
-  quote-source: "Editors' synthesis of Wong et al. (2021).",
+  quote: [
+    Validation at one hospital challenged the first model’s reported performance. The
+    revised model’s variation across four systems makes local evaluation a continuing
+    responsibility.
+  ],
+  quote-source: "Editors’ synthesis of Wong et al. (2021, 2026).",
   le-insight: [
-    The Epic Sepsis Model is the canonical case of consequential
-    clinical-AI delegation at scale without independent validation.
-    The structural lesson is not the model's poor performance; it
-    is the governance seam that let the deployment proceed without
-    the validation and surveillance machinery that the
-    medical-device pathway would have required, surfaced only by
-    post-deployment external work.
+    A locally validated model is one component of a clinician’s capacity to act. Distinguish
+    prediction, workflow performance and patient benefit. Study the complete handoff and
+    make local monitoring a deployment responsibility.
   ],
   lens-approach: [
-    Epic is the Domain 4 + Domain 3 / Problem Type 6 failure that
-    motivates the post-deployment-surveillance discipline LENS
-    teaches. Used in Domain 4 (Test and Evaluation) for measurement
-    architecture under proprietary opacity and the gap-attribution
-    LEO; in Domain 3 (Human-System Collaboration) for the
-    delegation-with-revocation LEO — Epic was delegated without a
-    pre-specified revocation criterion; and in Domain 5 (Navigating
-    Sociotechnical Constraints) for the cross-regime / platform
-    governance seam. Pairs directly against TREWS (Case 20) and
-    sits in the AI-delegation typology with SyRI and Watson.
+    Ask teams to pre-specify a representative clinician decision, local validation
+    thresholds and a way to verify that clinicians can interpret and act on alerts. Compare
+    the model-validation outcome here with TREWS’s within-deployment patient comparison.
+    Design a rollout study that can support a causal patient-benefit claim.
   ],
   literature-items: (
     [Wong et al. (2021), _JAMA Internal Medicine_],
@@ -855,7 +787,7 @@
   ),
   reflection-list: (
     [Identify a clinical AI tool deployed in your domain. Where in the regulatory architecture would independent validation have been required, and where could it slip the seam? What pre-specified disconfirming evidence would revoke the delegation?],
-    [Design the post-deployment surveillance deliverable that should accompany every deployment of consequential clinical AI — including embedded-in-EHR features that currently fall outside the device-oversight regime.],
+    [Design the post-deployment surveillance deliverable that should accompany every deployment of consequential clinical AI — including functions embedded in an EHR whose classification and intended use must be established.],
     [The disconfirmation in this case came from a single academic paper, not from a standing institutional architecture. What is the minimum surveillance machinery that would have surfaced the model's performance gap at the operational threshold without requiring the Wong et al. paper to exist?],
   ),
   courses: ("LEN 4", "LEN 7", "LEN 2"),
@@ -865,11 +797,11 @@
 #case(
   number: 6,
   slug: "racial-bias-in-pain-assessment-the",
-  title: "Racial Bias in Pain Assessment — The False-Belief Mechanism",
+  title: "Racial Bias in Pain Assessment — False Beliefs as a Candidate Mechanism",
   year: "2016",
   domains-list: ("clinical medicine", "medical education", "health equity"),
   modes-code: "TKN",
-  impact: "About half of surveyed white medical students and residents endorsed at least one false belief about biological differences between Black and White people; those who held more false beliefs rated Black patients' pain as less severe and recommended less accurate treatment",
+  impact: "About half of 222 White medical trainees endorsed at least one false biological belief. Higher endorsement was associated with differences in pain ratings and treatment recommendations in counterbalanced vignettes.",
   kind: "failure",
   scale: "big",
   evidence-source: "peer-reviewed",
@@ -877,99 +809,29 @@
   lens-anchor: "D4/PT5",
   leo-anchor: "LEO-4",
   summary: [
-    Hoffman, Trawalter, Axt, and Oliver (_PNAS_ 2016) surveyed medical
-    students and residents on a battery of false beliefs about
-    biological differences between Black and White people (e.g., "Black
-    people's skin is thicker," "Black people's nerve endings are less
-    sensitive"). About half endorsed at least one such belief. The
-    paper's experimental layer showed that respondents who endorsed
-    more false beliefs rated the pain of mock Black patients as less
-    severe than the same pain in mock White patients, and made less
-    accurate treatment recommendations. The mechanism the case
-    identifies is specific and unusually precise for a bias study: the
-    pain-assessment gap is traceable to a small set of nameable false
-    biological beliefs, not to diffuse implicit bias or
-    structural-only explanation. That precision is what makes
-    Hoffman the human-development case in the race-construct trio. The
-    capability deliverable is not awareness training; it is
-    curriculum that specifically disconfirms the named false beliefs
-    and instrumentation that surfaces when bedside ratings of pain
-    diverge by patient race.
+    Hoffman et al. (2016) studied whether false beliefs about biological differences between
+    Black and White people were associated with differences in pain assessment. Among 222
+    White medical students and residents, about half endorsed at least one false belief.
+    Participants evaluated ankle-fracture and kidney-stone vignettes with patient race
+    counterbalanced across cases. Higher belief endorsement was associated with lower pain
+    ratings and less accurate treatment recommendations for the Black patient relative to
+    the White patient. The study offers a specific target for clinical education. It
+    measured beliefs and simulated judgments, so it cannot establish that the beliefs
+    explain population-wide disparities or that a curriculum will improve patient care.
   ],
   sections: (
-    [
-      Pain assessment is a clinician's judgment, made repeatedly across
-      a day, on patients whose subjective report of pain has to be
-      translated into a numeric rating and a treatment decision. A
-      documented finding in the medical literature is that Black
-      patients in the United States are systematically under-treated
-      for pain across emergency-department, post-surgical, and
-      end-of-life settings. The bias has been measured at the
-      population level for decades; the mechanism was less precisely
-      named.#cn()
-    ],
-    [
-      Hoffman et al. (2016) administered a battery of statements about
-      biological differences between Black and White people to
-      222 white medical students and residents — some true, some false (e.g.,
-      "Black people's skin is thicker," "Black people's blood
-      coagulates more quickly," "Black people's nerve endings are less
-      sensitive"). About half of respondents endorsed at least one
-      false belief; a smaller subset endorsed several. The experimental
-      layer of the study presented respondents with two mock patient
-      cases identical except for race, asked them to rate the
-      patients' pain, and asked them to recommend treatment.#cn()
-    ],
-    [
-      The pattern was that respondents who endorsed more false beliefs
-      rated the pain of the Black mock patient as less severe than the
-      pain of the White mock patient, and recommended less accurate
-      treatment for the Black mock patient. Respondents who endorsed
-      fewer false beliefs showed the opposite pattern, rating the Black mock
-      patient's pain as slightly higher. The case is unusual
-      in identifying a specific cognitive mechanism — a small set of
-      named false biological beliefs — that mediates a documented
-      population-level disparity. Most bias studies leave the
-      mechanism diffuse; Hoffman names it precisely enough that a
-      curriculum or assessment can target it.#cn()
-    ],
-    [
-      What the case teaches at the construct layer is that the
-      capability deliverable in medical education is not generic
-      "implicit bias" awareness — it is curriculum that specifically
-      disconfirms the named false beliefs, with assessment instruments
-      that test whether the beliefs were actually disconfirmed.
-      Operationally, the deliverable is a bedside instrument or
-      surveillance pattern that surfaces when pain ratings diverge by
-      patient race in ways that survive case-mix adjustment. The
-      Hoffman finding makes both deliverables specifiable in a way
-      that more diffuse bias findings did not.#cn() The mechanism has
-      since proven portable in a way that extends the deliverable:
-      Omiye et al. (2023, _npj Digital Medicine_) found that four commercial large language models reproduce false beliefs Hoffman catalogued — about skin thickness and pain threshold — alongside race-corrected kidney and lung outputs, when queried with medical prompts, so the
-      disconfirmation task now reaches past the medical-school
-      curriculum to the AI systems entering the same clinical
-      workflows.#cn()
-    ],
-    [
-      Hoffman pairs with pulse oximetry (Case 26) and eGFR
-      (Case 25) in the race-construct trio. The three cases are the
-      same surface harm — minority patients systematically under-served
-      across a clinical decision — attributable to three distinct
-      layers of the system: the construct definition (eGFR), the
-      validation architecture (pulse oximetry), and the
-      human-development mechanism (Hoffman). The trio is the
-      case-grounded basis for the subobjective *Gap attribution* (4.2): distinguishing
-      capability gaps attributable to human development, system
-      design, and organizational performance, and selecting
-      measurement that isolates the intended cause.
-    ],
+    [Assessing acute pain requires interpreting patient reports and choosing a safe treatment in context. Clinical disparities can reflect clinician beliefs, workload, institutional practice and access to treatment. Each level needs evidence appropriate to its role.#cn()],
+    [Hoffman et al. Study 2 analyzed 222 White medical students and residents. Participants read gender-matched Black and White patient cases, one ankle fracture and one kidney stone, with patient race and medical case counterbalanced. The researchers measured endorsement of false beliefs separately from pain ratings and treatment recommendations.#cn()],
+    [Endorsement moderated the association between patient race and judgments. Lower endorsers rated the Black patient’s pain higher and showed no treatment recommendation bias. The researchers varied the assigned race in the vignettes but did not manipulate belief endorsement. The same authors reported that the association was present in their White sample and was not observed in their pooled non-White sample.#cn()],
+    [A prospective learning intervention could use case practice, specific feedback correcting unsupported beliefs, and structured opportunities to explain a treatment decision. Compare with existing training on novel cases after a delay. Measure calibration against patient-reported pain, treatment reasoning and responses to supervision and workflow constraints. Evaluate actual care separately and involve patients in defining what respectful assessment entails.],
+    [The case pairs with pulse oximetry (Case 26) and eGFR (Case 25). They illustrate different candidate sources of a superficially similar disparity: clinical judgment, instrument validation and construct definition. LENS uses these distinctions to select evidence and avoid treating all gaps as training needs.],
   ),
   beats: (
-    "Documented pain-undertreatment disparity for Black patients in U.S. clinical settings; mechanism less precisely named",
-    "Hoffman et al. survey medical trainees on a battery of false biological-difference beliefs; ~half endorse at least one",
-    "Experimental layer: respondents who endorse more false beliefs rate Black mock patients' pain as less severe and treat less accurately",
-    "Mechanism is specific and nameable: a small set of false beliefs, not diffuse implicit bias — curriculum and instrumentation can target it",
-    "Trio with eGFR (construct) and pulse oximetry (validation): same surface harm at three distinct layers — gap attribution is the deliverable",
+    "Pain assessment connects a patient’s report to clinical judgment and action",
+    "Hoffman et al. measured belief endorsement and used counterbalanced pain vignettes",
+    "Associations in White trainees suggest a specific candidate contributor",
+    "Targeted case practice and feedback are an intervention hypothesis",
+    "Retention and patient experience require separate evaluation",
   ),
   approaches: (
     during: (
@@ -978,41 +840,36 @@
       [Identify the layer of the gap before designing the remediation: construct, validation, or human-development. A construct fix cannot remediate a clinician-belief fix and vice versa.],
     ),
     after: (
-      [Re-administer the Hoffman survey periodically as a curriculum-evaluation instrument; a curriculum that does not move the false-belief endorsement rate is not closing the mechanism the paper identifies.],
+      [Re-administer the Hoffman survey periodically as a curriculum-evaluation instrument; pair changes in belief endorsement with independently assessed clinical reasoning and transfer.],
       [Track whether the bedside pain-rating disparity narrows in cohorts that received the disconfirming curriculum, with reporting at intervals long enough for selection effects to settle.],
       [Cross-reference the human-development result against the construct (eGFR) and validation-architecture (pulse oximetry) layers, so the overall equity capability of the clinical system is not assessed only at the layer the institution finds easiest to instrument.],
     ),
   ),
+  scope-limit: [
+    The findings come from simulated judgments and measured beliefs in a specific trainee
+    sample. They establish neither national causal mediation nor the effect of a debiasing
+    intervention.
+  ],
   references: (
-    [Anderson, Green, & Payne (2009), "Racial and ethnic disparities in pain: causes and consequences of unequal care," _Journal of Pain_ 10(12):1187–1204 — the population-level disparity.],
-    [Hoffman, Trawalter, Axt, & Oliver (2016), "Racial bias in pain assessment and treatment recommendations, and false beliefs about biological differences between blacks and whites," _PNAS_ 113(16):4296–4301, doi:10.1073/pnas.1516047113.],
-    [Sabin & Greenwald (2012), "The influence of implicit bias on treatment recommendations for 4 common pediatric conditions," _American Journal of Public Health_ — the diffuse-mechanism backdrop the Hoffman precision improves on.],
-    [Vyas, Eisenstein, & Jones (2020), _NEJM_ — connecting race-in-clinical-algorithms to race-in-clinical-judgment.],
-    [Omiye, Lester, Spichak, Rotemberg, & Daneshjou (2023), "Large language models propagate race-based medicine," _npj Digital Medicine_ 6:195 — commercial LLMs reproduce the Hoffman false beliefs.],
+    [#link("https://pubmed.ncbi.nlm.nih.gov/19944378/")[Anderson, Green and Payne (2009), review of pain disparities]],
+    [#link("https://pmc.ncbi.nlm.nih.gov/articles/PMC4843483/")[Hoffman et al. (2016), Study 2 methods and results]],
+    [#link("https://batten.virginia.edu/sites/default/files/2019-09/Trawalter%20Hoffman%20Oliver%20%20Axt.pdf")[Trawalter et al., analyses by trainee race]],
   ),
-  quote: [The mechanism the paper names is precise enough to teach against. Awareness training is not a curriculum; a curriculum has to disconfirm something specific.],
-  quote-source: "Editors' synthesis of Hoffman et al. (2016).",
+  quote: [
+    The belief association identifies a specific instructional target. Testing that target
+    requires novel cases, delayed performance and evidence from real clinical work.
+  ],
+  quote-source: "Editors’ synthesis of Hoffman et al. (2016).",
   le-insight: [
-    Hoffman et al. is the human-development case in the
-    race-construct trio. The pain-assessment disparity in
-    medical settings is mediated, in measurable part, by a
-    nameable set of false biological-difference beliefs held by
-    clinicians in training. The capability deliverable is
-    curriculum that specifically disconfirms the beliefs and
-    instrumentation that surfaces the bedside rating gap when
-    it persists.
+    Specific false beliefs give designers something observable to assess and address. The
+    task is equitable clinical judgment across cases. Vignette evidence cannot by itself
+    establish bedside transfer or exclude organizational causes.
   ],
   lens-approach: [
-    Hoffman is the human-development case in the race-construct
-    trio (Cases 25, 26 and 6). LENS uses it in Domain 4 (Test and
-    Evaluation) for the subobjective *Gap attribution* (4.2) — the gap is in
-    the clinician's training, not the construct or the device —
-    and in Domain 2 (Learning Engineering Design) for the
-    curriculum-design implication. The trio together is the
-    case-grounded basis for *Gap attribution*: same surface
-    harm, three distinct layers, three distinct remediations.
-    Adjacent to the lending pair (Cases 186–113) at the
-    construct layer.
+    Build a prospective comparison of targeted case practice and existing training.
+    Pre-specify the case reasoning, treatment decision and delayed transfer evidence.
+    Observe patient reports, supervision and treatment access before interpreting
+    differences in clinical outcomes.
   ],
   literature-items: (
     [Hoffman, Trawalter, Axt, & Oliver (2016), _PNAS_],

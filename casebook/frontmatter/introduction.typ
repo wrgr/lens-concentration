@@ -93,12 +93,12 @@
   {
     set par(leading: 0.55em)
     text(font: sans, size: 8.5pt, fill: navy)[
-      *01.* Systems don't fail because the technology breaks. They fail because someone couldn't do what the system required. #parbreak()
-      *02.* We engineer every parameter of a system except the people. #parbreak()
-      *03.* Capability is not a soft problem. It is a systems engineering problem. #parbreak()
-      *04.* Decision-grade evidence. Not opinions about training. #parbreak()
-      *05.* Capability without agency is automation. The goal is operators who can perform, adapt, and lead — not comply. #parbreak()
-      *06.* Sometimes the constraints make the goal unreachable. Saying so early is a result, not a failure.
+      *01.* Begin with work that matters and the people affected. #parbreak()
+      *02.* Examine what people can do and what the system makes possible. #parbreak()
+      *03.* Compare explanations before selecting an intervention. #parbreak()
+      *04.* Separate a good output, supported performance, learning and impact. #parbreak()
+      *05.* Preserve opportunities to act, challenge and recover. #parbreak()
+      *06.* A justified decision to change direction or stop is a result.
     ]
   }
 )
@@ -108,46 +108,32 @@
 #set par(justify: true, leading: 0.62em, first-line-indent: 0pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  The cases in this book are not, individually, hard to understand. A pilot
-  recovered from a stall the wrong way. A nurse could not stop a doctor
-  who skipped a step. A safety operator was watching television on her
-  phone when a pedestrian crossed the road. A captain shot down a
-  civilian airliner because the radar data and the operational framing
-  pointed in opposite directions, and the framing won. The proximate
-  cause is usually obvious. The first investigator on the scene almost
-  always finds it within hours.
+  A person can know what to do and still lack the information, tools or
+  authority to do it. A system can deliver its intended output while
+  leaving people unable to recognize an exception or recover from an
+  error. This book asks how people and systems can accomplish valued
+  work together, and who gains or loses agency, opportunity or well-being.
 
-  What is hard to understand — and what this book exists to make legible —
-  is the system that produced the gap into which each incident fell. In
-  every case the proximate actor was operating inside an architecture of
-  training, procedure, authority, measurement, and incentive that had,
-  for years, been quietly degrading. The pilot had never trained to
-  recover a stall at cruise altitude. The nurse had no procedural path
-  to intervene. The safety operator had been hired into a role nobody
-  had figured out how to make performable. The radar operator had been
-  trained to a tempo and a presumption that the system above him no
-  longer shared with the system around him.
+  Some cases document an effort to develop and assess capability. Others
+  show where a learning-engineering response could directly address a
+  documented failure: name the task, the enabling system conditions and
+  the evidence that would test the response. The proposed response is a
+  design hypothesis. Cases about capability design, failure diagnosis and
+  comparison help establish when instruction is the wrong or incomplete remedy.
 ]
 
 #v(8pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  Each of these architectures was designed. Each was funded.
-  Each was reviewed. Each carried, written somewhere in its specifications,
-  the assumption that the people inside it would be able to do what the
-  system required of them when the system required it. That assumption
-  is what this book calls the *capability parameter*. It is a property
-  of the entire sociotechnical system, not of any individual operator.
-  Capability lives at the *interface* between what a system requires of
-  its operators and the impact the system has to deliver — and when
-  that interface is wrong, the gap may originate in human development,
-  in system design, in organizational performance, or in the
-  interaction among them. Distinguishing which is itself a measurement
-  and engineering problem; the casebook calls it *gap attribution*,
-  and treats it as the diagnostic move that the rest of the discipline
-  depends on. When the interface fails — wherever the source — the
-  consequences are paid in lives, in dollars, in trust, and in time
-  the institution will never recover.
+  Capability is the capacity of a person, team or human–system
+  arrangement to accomplish valued work under stated conditions. A gap
+  can originate in human development, system design, organizational
+  performance, or their interaction. *Gap attribution* means testing those
+  explanations. A good output can coexist with fragile performance; better
+  immediate performance can coexist with unchanged learning. Follow the
+  source, denominator and conditions attached to each claim. See the
+  #link("https://capabilitymatters.org/show-your-work/")[Capability Matters working paper]
+  for the definitions and evidence framework.
 ]
 
 #v(8pt)
@@ -170,72 +156,51 @@
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  The Institute of Medicine's *To Err Is Human* (1999) estimated that
-  preventable medical error caused between forty-four thousand and
-  ninety-eight thousand deaths a year in the United States — already, at
-  the lower bound, a top-ten cause of death. The report catalyzed a
-  generation of patient-safety work: surgical checklists, central-line
-  bundles, team training, computerized order entry. Some of those
-  interventions are documented in this book's What Works chapters as
-  successes.
-  And yet in 2016 Makary and Daniel returned to the question from the
-  same institution that produces this casebook and estimated that
-  medical error kills more than two hundred fifty thousand people a
-  year in the United States, which would rank it third among causes of
-  death #cite-num(1). That estimate is substantively contested on
-  methodological grounds, and Case 8 sets out the dispute; what is not
-  contested is that the count has not moved the way the reform arc
-  promised.
+  The Institute of Medicine's *To Err Is Human* estimated 44,000–98,000
+  deaths annually from medical error using earlier hospital studies. In
+  2016 Makary and Daniel estimated more than 250,000, a figure that would
+  rank third if compared directly with the national cause-of-death list
+  #cite-num(1). The methods and definitions are disputed; a later review
+  of deaths assessed directly for preventability reported a much lower
+  estimate. These estimates are not a time series. Their difference is
+  a reason to inspect what was measured, who was included, and how the
+  results were extrapolated.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  The interval between the IOM report and the Makary update is
-  approximately the canonical gap implementation science has identified
-  between research evidence and clinical practice: about seventeen
-  years #cite-num(2), with only about fourteen percent of research
-  findings reaching practice at all #cite-num(3). Both are estimates
-  rather than measurements — the first a lag timed across nine mostly
-  primary-care services, the second derived from assumed attrition
-  along the publication-to-guideline pipeline — and Case 13 shows the
-  derivation. They are the right order of magnitude and the wrong kind
-  of number to quote precisely. The system
-  to surface them, vet them, deploy them, sustain them, and measure
-  their effect at the scale at which they would matter has never been
-  built as an institution. It has been built as a series of grants. The
-  difference is the point.
+  Estimates of the time from research to practice depend on what counts
+  as a start and a finish. The often repeated seventeen-year estimate
+  #cite-num(2) and fourteen-percent figure #cite-num(3) come from specific
+  definitions and assumptions. They illustrate a problem of translation
+  and sustainment; they do not measure the fate of every finding.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  This is not only a healthcare problem. The U.S. Navy lost seventeen
-  sailors in two avoidable destroyer collisions in 2017 after cutting
-  its Surface Warfare Officers School course down to self-study
-  CD-ROMs in 2003 #cite-num(4). The world's most expensive aircraft
-  program flew at a 44% mission-capable rate in FY2025, down from 67%
-  in FY2021, because the platform was fielded faster than the
-  maintainer pipeline could be built #cite-num(5). One hundred million dollars of educational
-  infrastructure dissolved in fourteen months because the institution
-  building it did not engineer the governance and trust that the
-  technology presupposed #cite-num(6). A standardisation algorithm
-  downgraded some 39% of England's teacher-estimated A-level grades in
-  a single afternoon and was withdrawn four days later, because the
-  agency had tested whether the calculation worked and not what it
-  would do to the individuals it was calculating #cite-num(7).
+  Two U.S. Navy destroyer collisions in 2017 killed seventeen sailors.
+  Training mattered, but classroom and simulator instruction had
+  resumed in 2010. The investigations identified different immediate
+  and contributing causes, including procedures, oversight and bridge-team
+  action #cite-num(4). The F-35 fleet's mission-capable rate declined
+  from 67% in FY2021 to 44% in FY2025. GAO documents software delays,
+  parts shortages and maintenance constraints; these figures do not
+  isolate maintainer preparation #cite-num(5). inBloom's closure shows
+  why funding and technical design do not establish political consent or
+  useful implementation #cite-num(6). In England, standardization lowered
+  about 39% of teacher-estimated A-level entries. The reversal awarded
+  the higher of the teacher estimate or calculated grade #cite-num(7).
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  None of these failures is a failure of effort. None is a failure of
-  intelligence. Each is a failure of the capability infrastructure to
-  match the system it was operating. In each case, the gap was
-  diagnosable in advance. In most cases, it was actually diagnosed in
-  advance, by someone — and the diagnosis did not produce the
-  remediation. The cost of the unrepaired diagnosis is why
-  *capability* matters.
+  A failure identifies a question to investigate. Some cases show that
+  people lacked practice, feedback or assessment. In others the binding
+  constraint was a technical safeguard, a decision right, or an
+  institution's unwillingness to act. The distinction shapes the next test.
 ]
 
 // -------------------------------------------------------------------
@@ -244,82 +209,52 @@
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  Crew Resource Management did not exist as a discipline in 1976. In
-  March 1977 two 747s collided on a foggy runway at Tenerife and 583
-  people died. Within five years United Airlines had operationalized
-  the first CRM curriculum #cite-num(8); within twenty years the
-  Commercial Aviation Safety Team had built the closed-loop
-  hazard-identification system that lets the FAA know whether CRM is
-  still working #cite-num(9). U.S. commercial aviation fatality risk
-  fell 83% over 1998–2008 and fatalities per hundred million
-  passengers fell 95% across the longer arc #cite-num(10) — a
-  portfolio result across some seventy safety enhancements, of which
-  CRM is one and from which its separate contribution has never been
-  isolated. Case 117 is careful about this, and so should the reader
-  be: the arc is evidence that the discipline paid, not a measurement
-  of what any one part of it bought. CRM works not because it
-  taught individual airmanship — pilots were already excellent — but
-  because it redesigned the *system of interaction* in the cockpit:
-  the authority gradient, the communication protocol, the standard
-  brief and debrief. The discipline treated team coordination as an
-  engineerable property of the system.
+  After Tenerife and other accidents, NASA and industry studied
+  how crews communicated and made decisions. United Airlines was an
+  early adopter of Crew Resource Management (CRM) training #cite-num(8).
+  CRM makes coordination a capability to practice and assess. The
+  Commercial Aviation Safety Team (CAST) separately uses incident and
+  operational data to identify hazards and track a portfolio of safety
+  interventions #cite-num(9). U.S. commercial aviation fatality risk fell
+  83% over 1998–2008 #cite-num(10). That portfolio trend does not isolate
+  CRM's contribution. Case 117 distinguishes evidence of team behavior
+  from evidence about aviation safety at population scale.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  The same pattern shows up in every domain where the cost of failure
-  has been high enough to fund the discipline. The Kemeny Commission
-  reported in October 1979 that the industry should set and police its
-  own standards of excellence; by December — eight months after Three
-  Mile Island — the U.S. nuclear industry had stood up the Institute of
-  Nuclear Power Operations, because every utility had recognized that an
-  accident at any single plant would affect every operator's license to
-  operate #cite-num(11). INPO and the National Academy for Nuclear
-  Training, founded in 1985, have presided over more than four decades
-  without an INES Level 4-or-above accident at a U.S. commercial
-  reactor. The
-  comparison with the surface Navy, which cut its training during the
-  same era, is the cleanest available test of what happens when
-  capability is engineered versus when it is deferred.
+  After Three Mile Island, the nuclear industry established the Institute
+  of Nuclear Power Operations and later the National Academy for Nuclear
+  Training #cite-num(11). Their qualification and oversight arrangements
+  are useful design comparisons. Differences in missions, exposure,
+  technology and oversight prevent a causal comparison of their safety
+  record with the surface Navy's.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  Healthcare has its own version of this arc, but only partially. Peter
-  Pronovost's central-line checklist, paired with the nurses'
-  authority to enforce it, drove bloodstream infections to near zero
-  across 103 Michigan ICUs and saved an estimated fifteen hundred lives
-  in eighteen months #cite-num(12). Atul Gawande's nineteen-item
-  surgical safety checklist, paired with three required pauses in the
-  operative timeline, cut the death rate from 1.5% to 0.8% across
-  eight hospitals in eight countries #cite-num(13) — though a later
-  province-wide Ontario rollout found no significant mortality
-  benefit, which is the transfer problem this book keeps returning to.
-  TeamSTEPPS, jointly developed by AHRQ and DoD, translated decades of
-  high-reliability research from aviation and the military into
-  clinical practice in
-  years rather than decades — because the implementation infrastructure
-  was funded as part of the intervention rather than as an afterthought
-  #cite-num(14).
+  Across 103 Michigan ICUs the median rate of catheter-related
+  bloodstream infection reached zero after a bundle that included a
+  checklist, supplies, training, feedback and a way for nurses to stop
+  unsafe procedures #cite-num(12). It was a prospective cohort; the
+  study does not separate those components. Death rates fell after a
+  surgical checklist was introduced at eight hospitals, while a later
+  Ontario rollout did not find a significant mortality benefit
+  #cite-num(13). TeamSTEPPS offers another way to put team practice,
+  feedback and implementation support together #cite-num(14).
+  Each example calls for a separate test of how the design transfers.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  These are not stories about individual hospitals or individual ships.
-  They are stories about the difference between a domain that has
-  organized itself to engineer capability and one that has not. The
-  pattern is consistent across all of them: a catastrophe makes the
-  capability gap visible; an institution is built that treats the gap
-  as the institution's responsibility; the institution funds the
-  measurement architecture that lets it know whether the gap is closing;
-  and twenty years later the death rate is half what it was. The
-  intervention is always paired. A technical artifact — a checklist, a
-  brief, a cord — combined with a cultural artifact — protected
-  authority to use it, a no-blame protocol, a credible governance body.
-  Neither alone moves the curve. Both together move it dramatically.
+  In each case, ask how the team put practice, usable tools, feedback and
+  authority together. Look for evidence that those elements were present
+  in use, and for outcomes that matter to patients, crews and other
+  people affected. Treat a plausible mechanism as the beginning of a
+  test rather than a universal explanation.
 ]
 
 // -------------------------------------------------------------------
@@ -469,7 +404,7 @@
   agency — the room the system leaves its operators to think,
   decide, and lead — as a design constraint on every intervention,
   including those in which AI is the partner. The paired risk runs
-  the same direction: an AI collaborator can accelerate the flywheel
+  the same direction: an AI collaborator can accelerate iteration
   or quietly offload the thinking, and which one it does is a
   design and governance decision, not a property of the tool.
 ]
@@ -528,29 +463,27 @@
   architecture that lets an institution know whether its interventions
   worked, examining the human and AI roles inside the designed system,
   and running the loop end-to-end on a real problem — is the same
-  discipline the casebook applies to every case it reads. The cases
-  that return as success stories in the What Works chapters are the
-  cases whose institutions completed the loop. The What Fails chapters
-  hold the cases whose institutions did not — or did not loop fast
-  enough.
-  Unpacking the case *is* the method: identify, instrument, and close
-  the next such loop before the next case is written.
+  discipline the casebook applies to every case it reads. The cases give readers different places to enter that work.
+
+  The #link("https://capabilitymatters.org/approach/")[LENS approach]
+  starts with a challenge: Understand → Map → Design → Build → Instrument → Experiment → Evaluate.
+  Return from Evaluate to Understand. *8. Refine* sits at the center.
+  Revisit any step when evidence changes an assumption. One cycle develops what people can do through practice and
+  feedback. The other changes what the system makes possible through design
+  and testing. Human flourishing guides the choice of goals and outcomes.
 ]
 
 // -------------------------------------------------------------------
 #v(20pt)
-#text(font: sans, size: 8pt, tracking: 1.6pt, fill: gold, upper("V  ·  the analytic lens  ·  the five capabilities the cases turn on"))
+#text(font: sans, size: 8pt, tracking: 1.6pt, fill: gold, upper("V  ·  the analytic lens  ·  the five LENS competencies"))
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  The cases in this book turn on five capabilities. They are the
-  analytic lens the casebook reads each case through, and the cases
-  that follow are tagged to them: where capability was absent, one or
-  more of these five was the capability that was missing; where it was
-  engineered, one or more of these five was the capability that was
-  built. Named as the five LENS Educational Objectives — the
-  concentration tier of the program's objectives — they are also what
-  the discipline sets out to teach.
+  The five LENS competencies describe what practitioners learn to do.
+  The case tags connect a documented problem or intervention to one or more
+  of these practices. The LENS Educational Objectives name the corresponding
+  objectives at the concentration level. The tags guide analysis and do not
+  imply that investigators or participants used the LENS framework.
 ]
 
 #v(8pt)
@@ -653,7 +586,7 @@
 #v(10pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  Three phrases recur across those five capabilities and across the
+  Three phrases recur across those five competencies and across the
   cases that follow: *within and across disparate systems* (the scope
   at which capability is actually engineered), *speed and scale* (the
   operational tempo the discipline must match), and *gap attribution
@@ -703,44 +636,21 @@
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  Two analytic threads run across the topical parts. The first is the
-  failure-mode taxonomy carried on every case header: training gap,
-  capability designed out, normalization of deviance, interface
-  failure, governance failure, and knowledge loss. The taxonomy is not
-  a theory. It is a finding: six categories that account for almost
-  every well-documented case in the literature of preventable failure
-  in complex sociotechnical systems, and that recur across every part
-  of this book. The second is the *paired intervention*. Every success
-  case in the dataset shares it: a technical artifact paired with a
-  cultural authority; a measurement instrument paired with a governance
-  body that listens to it; a curriculum paired with the institutional
-  architecture to sustain it. The pattern is that the cases that moved
-  the curve shipped both halves together. What the record does not
-  establish is which half carried the result: these interventions were
-  installed as bundles, and the trials that measured them could not
-  decompose them. That is the strongest empirical pattern in the book,
-  stated at the strength the evidence supports, and it informs the LENS
-  commitment to co-optimization across technical and human design.
+  The case headers identify recurring failure modes, including gaps in
+  training, interfaces, governance and institutional knowledge. Use the
+  labels to ask where to look for evidence. Several interventions combine
+  changes to tools, practice and organizational support. Where an evaluation
+  studies the package as a whole, the observed result belongs to the package
+  and setting studied.
 ]
 
 #v(6pt)
 
 #text(font: sans, size: 9.5pt, fill: text-dark)[
-  *Cases have more than one cause, and the book says so.* Each case
-  names a primary reading — the one its LENS anchor is drawn from, and
-  the one the Lens page teaches. It is rarely the only reading the
-  record supports. Where rival explanations survive the evidence and
-  imply different things to check before the pattern is carried
-  somewhere else, they are set out in a *Competing readings* block at
-  the end of the narrative; where a case demonstrably fails to show
-  something it is often made to show, that boundary is stated as *What
-  this case does not show*. Neither block is a caveat attached to a
-  claim we did not want to defend — an error is corrected in the case,
-  not annotated. They are there because a reader who takes one cause
-  away from a failure with four interlocking ones has learned the wrong
-  lesson, and because a student who meets the alternatives here will
-  not be ambushed by them later. Therac-25, the opening case, carries
-  both blocks as the worked example.
+  Each case offers a primary reading for discussion. *Competing readings*
+  identifies interpretations that would lead to different design or evaluation
+  decisions. *What this case does not show* sets the limits on the claim and
+  its transfer to other settings. Therac-25, the opening case, illustrates both.
 ]
 
 #v(6pt)

@@ -15,7 +15,7 @@
 
 #import "theme.typ": *
 #import "components.typ": *
-#import "selection.typ": main-slugs
+#import "selection.typ": main-slugs, teaching-roles
 #import "quarantine.typ": quarantine-slugs
 
 #let case(
@@ -89,7 +89,9 @@
     // complete standalone edition, not as a separate supplement PDF.)
   } else {
 
-  // Shared header: case number / domains / year, title, mode line, impact.
+  let teaching-role = teaching-roles.at(slug, default: none)
+
+  // Shared header: case number / domains / year, title, role, mode line, impact.
   let header-block = {
     grid(
       columns: (auto, 1fr, auto),
@@ -103,6 +105,10 @@
     text(font: serif, size: title-size, fill: navy, title)
     v(1pt)
     mode-line(modes-code)
+    if teaching-role != none {
+      v(1pt)
+      eyebrow(teaching-role, color: teal)
+    }
     // -- Prominent disclosures under the case heading, when set:
     //    COI disclosure (editor authorship / institutional adjacency) and
     //    evidence-tier flag (journalism / preprint / practice-synthesis tier).

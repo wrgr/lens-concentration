@@ -540,22 +540,11 @@
   year: "1981 – present",
   domains-list: ("aviation",),
   modes-code: "THN",
-  impact: "CAST adopted the White House Commission's 80% fatality-risk reduction target and reported 83% for 1998–2008 — a portfolio result across 70 selected safety enhancements, credited by CAST and the FAA to CAST's work \"along with new aircraft, regulations and other activities\"; CRM's separate contribution is not isolated in any published estimate, and CRM predates the measurement window by seventeen years",
+  impact: "CRM formalized team coordination and recurrent practice; FAA reports an 83% fall in U.S. commercial aviation fatality risk over 1998–2008 across a portfolio of safety changes",
   diagram: dgm.dgm-crm,
   kind: "intervention",
   summary: [
-    In March 1977, two 747s collided in fog at Tenerife and 583 people
-    died — in part because a KLM flight engineer's twice-voiced doubt about
-    the runway was overridden by his captain. The failure was not of skill
-    but of the system by which skill in one seat reached another. Crew
-    Resource Management, formalized by United Airlines in 1981,
-    re-engineered the cockpit as a coordinated team: explicit communication
-    protocols, named authority gradients, structured briefings. Sixteen years later the Commercial Aviation Safety Team (CAST) added
-    closed-loop analysis of operational data to find and fix hazards before
-    they caused accidents. The pairing — cultural redesign plus continuous
-    evidence — helped drive the 83% reduction in U.S. commercial-aviation fatality
-    risk between 1998 and 2008 that CAST achieved alongside new aircraft and
-    regulation, work that earned CAST the 2008 Collier Trophy.
+    The 1977 Tenerife collision drew attention to coordination, communications and authority in the cockpit. Crew Resource Management (CRM), introduced by United Airlines in 1981, made briefings, explicit communication, cross-checking and speaking up part of what crews practice. Later FAA guidance called for reinforcement and assessment in operationally relevant exercises. The separate Commercial Aviation Safety Team (CAST) analyzed operational hazards and tracked safety enhancements. The FAA reported an 83% fall in U.S. commercial aviation fatality risk over 1998–2008 and credited CAST's work alongside aircraft, regulatory and other changes. The trend covers the whole portfolio and does not measure CRM's specific contribution.
   ],
   sections: (
     // -- Background --
@@ -598,65 +587,34 @@
     ],
     // -- The Evidence --
     [
-      Sixteen years on, the Commercial Aviation Safety Team added the
-      missing second half: closed-loop hazard identification on operational
-      data, prioritized enhancements, tracked implementation, and measured
-      outcomes. CAST set an 80% fatality-reduction target and exceeded it,
-      reaching 83% across 1998–2008 — work recognized with the 2008 Collier Trophy.
-      Over twenty years, fatalities per 100 million passengers fell roughly
-      95%. The loop closed on itself: data surfaced the next hazard,
-      enhancements were prioritized against it, and the measured outcome fed
-      back into the priorities, so improvement continued rather than
-      plateauing once the cultural change had taken hold.#cn()
+      CAST set an 80% fatality-risk reduction target, prioritized safety enhancements and tracked implementation. The FAA reported an 83% decline in U.S. commercial aviation fatality risk between 1998 and 2008 and credited CAST work alongside new aircraft, regulation and other changes. The figure measures the outcome of a broad aviation safety portfolio. It does not separately evaluate CRM or estimate the effect of any one intervention.#cn()
     ],
     // -- What Transferred --
     [
-      CRM and CAST together define what a mature capability-engineering
-      apparatus looks like: a cultural redesign, and sixteen years later a
-      continuous-evidence loop to steer it. What the record does not show
-      is what either contributed on its own. CRM ran without CAST from
-      1981; the 83 percent figure covers 1998–2008; and CAST and the FAA
-      credit it to a portfolio of seventy selected enhancements alongside
-      new aircraft and regulation. The model
-      has been exported to surgery, firefighting, and other
-      high-consequence domains, and is now the template for redesigning
-      human roles in AI-augmented systems. What transferred was not the
-      specific protocols but the design logic itself — that coordination is
-      an engineerable system property and that the cultural change needs a
-      measurement loop to keep it honest over time.#cn() The 83% is a portfolio figure, and its CFIT share belongs to the safety enhancements treated in Case 120 (the TAWS mandate) and Case 123 (the FSF task forces); CRM's own share is not separately measured in that data.
+      CRM and CAST operate at different levels. CRM gives crews opportunities to practice and demonstrate team behavior. CAST surfaces industry hazards and tracks interventions. Similar design principles have been used in other high-consequence settings, but local teams and workflows require their own measures. Assess briefing quality, cross-checking and escalation on unfamiliar crew scenarios, and separately track operational safety outcomes.#cn()
     ],
   ),
   beats: (
     "Tenerife showed crashes came from crew coordination breakdowns, not individual lack of flying skill",
     "United formalized CRM in 1981 with protocols, authority gradients, and structured briefings as procedure",
     "Engineered the interaction system so junior challenges had a named, authorized route to the decision",
-    "CAST closed-loop hazard work helped cut fatality risk 83 percent; Collier Trophy in 2008",
+    "Fatality risk fell 83 percent across a portfolio of U.S. aviation safety changes",
     "Design logic of paired cultural change plus measurement loop exported to surgery and AI systems",
   ),
   references: (
     [Spanish CIAIAC / ALPA reports on the 1977 Tenerife collision — the overridden crew challenge.],
     [Helmreich, Merritt & Wilhelm (1999), "The Evolution of Crew Resource Management Training in Commercial Aviation," _International Journal of Aviation Psychology_.],
-    [FAA Advisory Circular 120-51E, _Crew Resource Management Training_ — CRM protocols and authority-gradient training.],
-    [CAST/FAA Safety Enhancement reports (2016, 2018) — the closed-loop data process and the 83% reduction.],
+    [#link("https://www.faa.gov/sites/faa.gov/files/2022-11/AC120-51e.pdf")[FAA AC 120-51E, Crew Resource Management Training] — recurrent practice, reinforcement and assessment.],
+    [#link("https://www.faa.gov/newsroom/out-front-airline-safety-two-decades-continuous-evolution")[FAA, Out Front on Airline Safety] — CAST and the portfolio fatality-risk trend.],
     [Collier Trophy citation (2008); Kanki, Helmreich & Anca (2010), _Crew Resource Management_.],
   ),
   quote: [CRM succeeded because it treated crew coordination as an engineerable property of the system.],
   quote-source: "Paraphrasing Helmreich & Foushee, in Kanki et al., Crew Resource Management (2010)",
   le-insight: [
-    CRM is the canonical evidence that capability is engineerable at the
-    system level, not just the individual. Tenerife was not solvable by
-    hiring better pilots — only by changing the authority structure
-    inside the cockpit. CRM paired a procedural change with a cultural
-    change in how the procedure was authorized, and CAST added the
-    evidence loop sixteen years later. The pairing is the design lesson;
-    which part carried the fatality-rate fall is not something a
-    portfolio result can separate.
+    CRM is a documented learning engineering intervention because the target is observable team behavior, rehearsed and assessed as part of crew work. CAST illustrates a separate way to use evidence across the industry. The two levels of measurement answer different questions.
   ],
   lens-approach: [
-    LENS treats CRM/CAST as the anchor success case across the curriculum. LEN 1 uses it as the problem-framing exemplar; LEN 4 uses
-    CAST as the model closed-loop evidence system; LEN 2 uses CRM as the
-    template for redesigning human roles in automated environments — the
-    logic now being applied to AI-augmented systems.
+    Use CRM to specify and assess a team's coordination in practice and unfamiliar simulator scenarios. Use CAST to study how hazard data reaches people who can act, how implementation is tracked and how the portfolio is reviewed. Pair team measures with safety measures when adapting the approach to a new domain.
   ],
   literature-items: (
     [Kanki, Helmreich & Anca, _Crew Resource Management_ (2010)],
@@ -864,7 +822,7 @@
   year: "1976 – present",
   domains-list: ("aviation",),
   modes-code: "TKN",
-  impact: "NASA-administered confidential reporting system; more than 2M reports received; the architecture other evidence-driven safety systems copied",
+  impact: "NASA-administered protected reporting system; more than 2.3 million reports received and 8,150 safety alerts issued by April 2026",
   diagram: dgm.dgm-flow(
     ("operator", "confidential\nreport", "ASRS DB", "analyst", "FAA action"),
     framing: "non-punitive use is the commitment that makes it work",
@@ -872,18 +830,7 @@
   ),
   kind: "intervention",
   summary: [
-    The Aviation Safety Reporting System, run by NASA on behalf of the FAA
-    since 1976, accepts confidential reports from pilots, controllers,
-    mechanics, and cabin crew about incidents, near-misses, and safety
-    concerns. Its decisive feature is institutional, not technical:
-    reporting an event to ASRS confers immunity from FAA enforcement for
-    the conduct reported, within specified limits, making honest reporting
-    the rational choice. Over nearly fifty years and more than two million
-    reports, ASRS has become one of the world's largest sources of aviation-safety and human-factors information, surfacing patterns — automation surprise,
-    runway incursions, fatigue effects — before they reached formal
-    investigation thresholds. The architecture has been emulated across
-    domains, and is the canonical success case for an evidence system
-    paired with a credible commitment to non-punitive use.
+    NASA's Aviation Safety Reporting System (ASRS) accepts voluntary reports of near misses, incidents and safety concerns, de-identifies them and shares findings with people who can act. The FAA generally does not use ASRS reports in enforcement, and it can waive sanctions for qualifying violations independently detected. NASA analysts turn reports into safety alerts and learning material. By April 2026, NASA reported more than 2.3 million submissions and 8,150 alert messages. Counts show reach, and the reports offer leads about hazards. The voluntary, unverified data do not estimate how often those hazards occur.
   ],
   sections: (
     // -- Background --
@@ -900,43 +847,15 @@
     ],
     // -- The Intervention --
     [
-      In 1976 the FAA and NASA created the Aviation Safety Reporting
-      System, a confidential channel for pilots, controllers, mechanics,
-      and cabin crew to report incidents, near-misses, and concerns. NASA —
-      not the regulator — administers it, and reporting an event confers
-      immunity from FAA enforcement for the conduct reported, subject to
-      specified limits. Putting a neutral party between the reporter and the
-      enforcer directly addressed the backward incentive — an operator now
-      had a positive reason to report, because doing so converted potential
-      jeopardy into protection.#cn()
+      NASA administers the confidential reporting channel independently of FAA enforcement. The FAA generally does not use ASRS reports or derived information in enforcement. If an independent source establishes a violation, an eligible reporter may receive a waiver of the sanction when specified conditions are met. A violation can still be found. The protections are intended to make reporting more likely.#cn()
     ],
     // -- How It Worked --
     [
-      The system pairs a technical artifact (the reporting form and a
-      searchable database) with a cultural commitment (protected,
-      non-punitive use). The immunity provision makes reporting the
-      rational choice for the operator, and NASA's role as a neutral third
-      party makes the protection credible. The two were designed together and
-      have never been separated: the FAA established the program itself in
-      April 1975 and within four months signed the agreement handing
-      collection to NASA, having judged that its own enforcement role
-      would suppress the reporting the program depended on. That is design
-      reasoning on the record rather than a test of either half alone. The credibility of the protection is what does the work — a
-      promise of non-punishment from the regulator itself would be doubted,
-      so routing it through NASA is what makes operators trust it enough to
-      report.#cn()
+      Analysts screen reports, remove identifying information and decide whether hazards warrant an alert or inclusion in a lesson. The FAA established the reporting program in 1975, and the FAA–NASA agreement gave report collection to NASA. The reporting form, independent administration and protected use work together. The record does not isolate the contribution of any one part to reporting behavior.#cn()
     ],
     // -- The Evidence --
     [
-      Over nearly fifty years ASRS has accumulated more than two million
-      reports — the largest single repository of aviation-safety
-      information in the world. Patterns such as automation surprise,
-      runway incursions, and fatigue effects were first identified at scale
-      through ASRS data before they crossed formal investigation
-      thresholds. Surfacing a pattern before it reaches an accident is the
-      whole point — the value of the system is the hazards it lets the
-      industry act on while they are still near-misses, not the reports it
-      collects after the fact.#cn()
+      In April 2026, NASA reported more than 2.3 million submissions and 8,150 safety alert messages. Reports offer detail that formal accident statistics may miss. NASA warns that the data reflect what people chose to report and are not independently verified. The alert count measures dissemination; evaluating a learning outcome requires tracing a particular alert or lesson to adoption and changed practice.#cn()
     ],
     // -- What Transferred --
     [
@@ -952,16 +871,16 @@
   ),
   beats: (
     "Valuable safety data lives with operators; punitive systems give them strongest reason to stay silent",
-    "FAA and NASA created a confidential channel in 1976 conferring immunity for reported conduct",
-    "A neutral third party paired with immunity made non-punitive protection credible enough to trust",
-    "Over two million reports surfaced automation surprise, runway incursions, and fatigue before accidents",
+    "FAA and NASA created a confidential channel in 1976 protecting reports and conditionally waiving sanctions",
+    "A neutral third party paired with limited sanctions protection made non-punitive protection credible enough to trust",
+    "NASA reported more than 2.3 million submissions and 8,150 alerts by April 2026",
     "Patient safety, maritime CHIRP, rail, and nuclear systems emulated the protected-reporting design pattern",
   ),
   references: (
     [Reason, J. (1997), _Managing the Risks of Organizational Accidents_ — non-punitive reporting as a model (paraphrased).],
-    [NASA ASRS Program documentation and annual reports — system design, immunity provision, and report volume.],
-    [FAA Advisory Circular 00-46F, "Aviation Safety Reporting Program" — the program's establishment in April 1975, the FAA–NASA Memorandum of Agreement of 15 August 1975, and the immunity provisions.],
-    [NASA ASRS technical reports (Connell et al.) — patterns first surfaced via ASRS data.],
+    [#link("https://asrs.arc.nasa.gov/overview/immunity.html")[NASA ASRS enforcement and waiver policy]],
+    [#link("https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1039459")[FAA AC 00-46F, Aviation Safety Reporting Program]],
+    [#link("https://asrs.arc.nasa.gov/publications/callback/cb_555.html")[NASA ASRS fifty-year account] and #link("https://asrs.arc.nasa.gov/overview/caveats.html")[database caveats].],
     [Dekker, S. (2012), _Just Culture_ — the cultural commitment to non-punitive use.],
     [CHIRP and patient-safety reporting-system documentation — cross-domain emulation.],
   ),
@@ -977,6 +896,8 @@
     operational-safety dataset other domains have tried to copy.
   ],
   lens-approach: [
+    ASRS is evidence and learning infrastructure. For a direct learning engineering follow-through, trace a specific alert into a revised job aid or training scenario and compare operator responses before and after introduction.
+
     LENS uses ASRS in LEN 4 as the primary positive case for evidence architecture and in LEN 8 for institutional commitment
     to non-punitive learning. Studio projects design ASRS-equivalents
     for new domains.
@@ -994,12 +915,12 @@
   approaches: (
     during: (
       [Pair a simple reporting artifact (a form and searchable database) with a credible commitment to non-punitive use, since the channel without the protection collects nothing of value.],
-      [Confer immunity for reported conduct so that reporting becomes the rational choice, directly reversing the incentive that otherwise keeps the most valuable data hidden.],
+      [Specify who can see reports, when sanctions may be waived and how the policy is enforced.],
       [Route the protection through a neutral third party rather than the enforcer, so operators trust the non-punitive promise enough to report against their own interest.],
     ),
     after: (
       [Analyze the accumulated reports to surface patterns — automation surprise, runway incursions, fatigue — and act on them while they are still near-misses rather than accidents.],
-      [Protect the immunity provision over time, since a single high-profile punishment of a reporter would collapse the trust the whole system depends on.],
+      [Review whether reporters trust the protections and whether safety messages lead to revised practice.],
       [Export the protected-reporting design, not just the database, to new domains, adapting the neutral-party structure wherever valuable safety data sits with operators who fear punishment.],
     ),
   ),
@@ -1014,11 +935,11 @@
 #case(
   number: 120,
   slug: "egpws-taws-closing-the-cfit-category-in",
-  title: "EGPWS / TAWS — Closing the CFIT Category in Commercial Aviation",
-  year: "1996 – 2002",
+  title: "EGPWS / TAWS — Earlier Terrain Warnings in Commercial Aviation",
+  year: "1996 – 2005",
   domains-list: ("aviation", "safety engineering", "human factors"),
   modes-code: "HKG",
-  impact: "AlliedSignal's Enhanced Ground Proximity Warning System (EGPWS, 1996; now Honeywell's), mandated by the FAA as Terrain Awareness and Warning System (TAWS) for U.S.-registered turbine aircraft beginning in 2000 and broadly worldwide by 2002, converted controlled flight into terrain (CFIT) — historically one of the largest categories of commercial-aviation fatalities — into a category whose rate in equipped fleets has fallen sharply; CFIT events on properly equipped and operating airliners are now rare",
+  impact: "A forward-looking terrain warning gave crews more time to act; the FAA issued its rule in 2000 and phased in U.S. requirements through 2005",
   kind: "intervention",
   scale: "big",
   evidence-source: "investigation",
@@ -1043,8 +964,7 @@
     permitting forward-looking terrain-avoidance alerting. The
     FAA mandated EGPWS-class equipment (formally TAWS) on
     U.S.-registered turbine aircraft beginning March 2000, with
-    full compliance required by 2005; ICAO and most national
-    regulators followed. The published outcome record is that
+    requirements phased through 2005. The published outcome record is that
     CFIT in EGPWS-equipped commercial fleets has become rare —
     NTSB, FAA, and Flight Safety Foundation analyses consistently
     report a sharp decline. The hedge that survives: residual
@@ -1089,9 +1009,7 @@
       and provide alerts well before terrain contact is
       imminent. The FAA codified the capability in the
       Terrain Awareness and Warning System (TAWS) regulation,
-      requiring TAWS-class equipment on U.S.-registered turbine aircraft with six or more passenger seats under a rule published 29 March 2000 and effective 29 March 2001, binding new-build aircraft from March 2002 and the whole fleet by March 2005. ICAO and
-      most national regulators followed with parallel
-      mandates.#cn()
+      requiring TAWS-class equipment on U.S.-registered turbine aircraft with six or more passenger seats under a rule published 29 March 2000 and effective 29 March 2001, with U.S. compliance dates that differed by operation and aircraft vintage.#cn()
     ],
     [
       The published outcome record across NTSB accident
@@ -1125,14 +1043,14 @@
       case teaches the cue/alert intervention at its most
       durable, with the qualification that the capability
       depends on the standard being honored in operation, not
-      on the equipment being installed.#cn() TAWS is CAST Safety Enhancement 1, so the CFIT decline reported here is a component of the 83% portfolio result quoted in Case 117, arrived at through the industry coordination described in Case 123.
+      on equipment and response procedures being in place.#cn() TAWS was one CAST safety enhancement among several. The U.S. portfolio trend in Case 117 cannot isolate the effect of TAWS.
     ],
   ),
   beats: (
     "CFIT historically among the largest commercial-aviation fatality categories; Erebus 1979 (257), Cali 1995 (159) canonical",
     "GPWS (Bateman, 1970s) reduced CFIT but produced late warnings and was blind to terrain ahead of the aircraft",
     "EGPWS (Honeywell, 1996) added digital terrain database + position; forward-looking alerts up to a minute before terrain contact",
-    "FAA TAWS mandate March 2000 (full by 2005); ICAO and most national regulators follow",
+    "FAA issued its TAWS rule in March 2000 and phased in requirements through 2005",
     "CFIT in EGPWS-equipped fleets falls sharply; residual events involve disabled equipment, procedure deviation, or terrain outside database",
   ),
   approaches: (
@@ -1144,7 +1062,7 @@
     after: (
       [Carry the system-in-operation hedge into communication: the capability depends on EGPWS being operational, not inhibited, and on the crew acting on the alert. Inhibition discipline is part of the deliverable.],
       [Maintain the terrain database as a continuously updated artifact; the equipment as installed is only as good as the database it queries, and rapidly changing obstacle environments (wind turbines, structures) are a known frontier.],
-      [Treat residual CFIT events as evidence about the operational discipline, not as evidence against the intervention; the system that has reduced a fatality category to rare uncommon events is doing the work the case claims.],
+      [Investigate residual terrain accidents and near misses for equipment, database, alert interpretation and response failures. Use them to test whether the intervention works across its intended conditions.],
     ),
   ),
   references: (
@@ -1153,6 +1071,7 @@
     [Federal Aviation Administration (2000), 14 CFR §§ 91.223, 121.354, 135.154 — Terrain Awareness and Warning System (TAWS) equipage requirement.],
     [Flight Safety Foundation (1998 – 2000), CFIT / ALAR Task Force reports — operational and outcome analyses motivating mandate.],
     [Bateman, C. D. (1999), "The Introduction of Enhanced Ground Proximity Warning Systems (EGPWS) into Civil Aviation Operations Around the World," in _Proceedings of the 11th Annual European Aviation Safety Seminar_, Flight Safety Foundation, pp. 259–274 — developer history.],
+    [#link("https://www.govinfo.gov/content/pkg/FR-2000-03-29/pdf/00-7595.pdf")[FAA TAWS rule, §§91.223, 121.354 and 135.154]],
   ),
   quote: [The capability depends on the standard being honored in operation, not on the equipment being installed.],
   quote-source: "Editors' synthesis of FAA TAWS rule history and FSF ALAR analyses.",
@@ -1166,6 +1085,8 @@
     deviation, and the hedge is the case.
   ],
   lens-approach: [
+    TAWS is a documented performance-support intervention. Its learning engineering application is to design and test the crew response to the earlier cue. Measure alert interpretation, escape initiation, altitude margin and misuse of the terrain display in realistic simulator conditions.
+
     EGPWS / TAWS is the aviation cue/alert intervention case
     (induced 3.1; LENS D4/PT5) — Domain 4 for cue-design-as-
     deliverable; Domain 3 for the operator-cue boundary. Pair
@@ -1178,7 +1099,7 @@
   ),
   reflection-list: (
     [Identify a failure mode in your domain where operator perception of an external variable is the limiting factor. What is the analog of the digital terrain database — the engineered representation of the variable — and what lead time would the cue need to be actionable?],
-    [Specify the regulatory or institutional mandate path you would expect: EGPWS reached the market in 1996, was mandated in 2001, and was fully equipaged by 2005. Five years from commercial availability to full equipage is a useful planning datum for a fleet-scale capability mandate.],
+    [Specify the regulatory or institutional mandate path you would expect: EGPWS reached the market in 1996, was mandated in 2001, and was fully equipaged by 2005. The period from commercial availability to phased compliance is a useful planning datum for a fleet-scale capability mandate.],
     [The system-in-operation hedge is binding. What inhibition discipline would your program require so that the engineered recovery layer is operating when the failure mode appears, and how would you instrument that the discipline is being honored?],
   ),
   courses: ("LEN 3", "LEN 5", "LEN 7"),

@@ -58,10 +58,10 @@
       v(3pt)
       text(font: sans, size: 7.5pt, tracking: 1.4pt, fill: text-muted, upper("Learning Design and Technology"))
       v(10pt)
-      text(font: sans, size: 7pt, tracking: 1.2pt, fill: teal, upper("Edition · August 2026"))
+      text(font: sans, size: 7pt, tracking: 1.2pt, fill: teal, upper("Revised draft · November 2026"))
       v(2pt)
       text(font: sans, size: 7pt, style: "italic", fill: text-muted,
-        "An ongoing artifact of the LENS Practice Flywheel — Identify, Activate, Prototype, Analyze, Transition.")
+        "A companion to the LENS approach to developing capability.")
     })
   }
 )
@@ -101,7 +101,7 @@
       *Learning Engineering for Next-Generation Systems:
       Capability Matters* \
       A Casebook. \
-      First edition, 2026. \
+      First edition, 2026. Revised reading draft, November 2026. \
       Edited by William Gray-Roncal, PhD and James Diamond, PhD. \
       Compiled for the LENS concentration within the Learning Design
       and Technology program at the Johns Hopkins University School
@@ -123,9 +123,8 @@
 
     text(font: sans, size: 8.5pt, fill: text-dark)[
       This casebook was assembled using AI tools as part of an
-      iterative learning-engineering process — the same Practice
-      Flywheel (Identify → Activate → Prototype → Analyze → Transition)
-      that the volume's case studies argue for. The methodology
+      iterative learning-engineering process informed by the LENS
+      approach. The methodology
       treats AI as the dual entity the curriculum names it: a
       creative partner that accelerated drafting, cross-referencing,
       layout, and citation lookup, and an epistemic risk that had
@@ -134,10 +133,10 @@
       rubric: that the sources cited exist and are findable, that the
       quoted attributions are fairly represented, and that the case is
       an accurate account of the incident and the investigation it
-      draws on. Refinement is iterative and ongoing. Items where the
-      source could not be confirmed are marked "Paraphrasing…" so the
-      attribution is honest about what is the author's reconstruction
-      and what is verbatim from the record.
+      draws on. This revised draft incorporates targeted checks of the
+      central claims and material disagreements. Refinement continues.
+      Quotations should be traceable to the record. An editorial synthesis
+      is identified as such and is not a substitute for a source.
     ]
 
     v(6pt)

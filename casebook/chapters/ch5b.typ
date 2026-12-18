@@ -19,11 +19,11 @@
 #case(
   number: 154,
   slug: "inl-turbine-control-upgrade-low-burden",
-  title: "INL Turbine-Control Upgrade — Verification and Validation as the Cutover Deliverable",
+  title: "INL Turbine-Control Upgrade — Testing the Operator Interface",
   year: "2014",
   domains-list: ("nuclear power", "control-room modernization", "human factors"),
   modes-code: "GKH",
-  impact: "An INL paper set out the NUREG-0711 human-factors process for a paired plant-process-computer and turbine-control-system upgrade — iterative usability testing, integrated system validation in a full-scope training simulator, a stand-alone operator training program built with the training organization, and validation scenarios reviewed by trainers and procedure writers to confirm the operating procedures need no modification",
+  impact: "Licensed operators evaluated turbine-control prototypes in a simulator. Their observations informed design changes before formal validation.",
   kind: "intervention",
   scale: "small",
   evidence-source: "program-report",
@@ -31,136 +31,56 @@
   lens-anchor: "D1/PT1",
   leo-anchor: "LEO-1, LEO-4",
   summary: [
-    Nuclear-plant control-room modernization is one of the canonical
-    C7 problems — legacy analog systems that have to be replaced
-    with digital equivalents inside a regulatory regime that demands
-    the safety case survive the transition. The Idaho National
-    Laboratory's Light Water Reactor Sustainability (LWRS) program
-    has produced a body of technical reports and conference papers
-    documenting the verification-and-validation work behind specific
-    upgrades. The case here is a specific method: for a paired plant-process-computer and turbine-control-system upgrade, the operators are trained on the new interfaces through a stand-alone program built with the training organization, and the validation scenarios are reviewed by trainers and procedure writers to confirm the operating procedures need no modification. The retraining is planned into the cutover, not avoided by it. That specification is the
-    small-tier complement to the big-tier LWRS program case the
-    corpus also tracks: the program produces specific design-V\&V
-    case studies, not only program-level claims. The decisive
-    hedge is not the sourcing — a reviewed conference paper in the
-    Human Factors and Ergonomics Society's annual-meeting proceedings,
-    alongside the program's own technical reporting — but what it reports.
-    It reports a process, prospectively and in the future tense, and no
-    outcome: the process was, at publication, "currently being implemented
-    at a U.S. nuclear utility with four plants slated for control room
-    modernization," with details and lessons learned to be published in
-    later papers.
+    Idaho National Laboratory and a utility used simulator workshops to refine
+    a digital turbine-control interface. A crew of three experienced licensed
+    operators worked with the existing interface and a dynamic prototype.
+    The team used performance observations and operator feedback to identify
+    problems and refine the design. A related conference paper specified
+    operator training and integrated validation for a paired upgrade as
+    planned work. The project shows how teams can design the interface and
+    assess the conditions for operator performance together.
   ],
   sections: (
-    [
-      The nuclear-plant control room is the C7 transition problem
-      with the safety-case constraint at the front: the regulator
-      and the licensee both need to know that the upgraded
-      digital control behaves equivalently to the legacy analog
-      under the operating envelopes the safety case covers, and
-      that the operator does not lose capability in the cutover.
-      The LWRS program at INL exists to produce that evidence
-      across the U.S. fleet's modernization needs. The specific
-      study here is one of the program's small-tier deliverables:
-      a human-factors verification of a turbine-control-system
-      upgrade.#cn()
-    ],
-    [
-      The relevant specification the case rests on is that operators are trained on the new digital interfaces through a stand-alone program developed with the training organization, and that the validation scenarios are reviewed by trainers and procedure writers to ensure the operating procedures do not require modification. That is the substantive human-factors-V\&V claim: retraining is a named deliverable of the cutover, and the procedure set is what the validation is asked to hold constant. The paper is a per-subsystem process account rather than a whole-control-room finding, and the LWRS program treats
-      these small-tier evaluations as the building blocks of the
-      larger fleet-modernization safety case.#cn()
-    ],
-    [
-      The case is the small-tier complement to the big-tier LWRS
-      program case the corpus also tracks. The big-tier case
-      states the program-level claim: that nuclear plants can be
-      modernized into digital control rooms with the safety case
-      maintained. The small-tier case is the per-subsystem
-      evidence that the program-level claim has to rest on — the
-      individual design-V\&V deliverables that, in aggregate,
-      give the regulator and the licensee a reason to accept the
-      modernization. Without the small-tier evidence the
-      program-level claim is unfounded; without the program-level
-      coordination the small-tier evidence does not roll up.#cn()
-    ],
-    [
-      What has to stay visible is what the paper does not contain.
-      The sourcing is sound — a reviewed HFES conference paper,
-      alongside the program's own technical reporting — but it reports
-      a planned process rather than an outcome, conditional on the specific subsystems, plant, and operator population; whether
-      the finding generalizes to other subsystems in the same
-      plant, to other plants in the fleet, or to other digital
-      control products is the open question that the LWRS program
-      itself acknowledges and continues to study, and it stays open
-      until the program publishes the follow-on results.#cn()
-    ],
-    [
-      What the case adds at the LENS layer is the small-tier
-      example of verification-as-deliverable inside a regulated
-      transition. The Domain-1 frame applies: the human-factors
-      analysis of the operator's task under the digital cutover
-      is a systems-analysis artifact that the regulatory regime
-      consumes as part of its acceptance decision. The Domain-4
-      frame applies because the V\&V evidence is itself the
-      measurement instrument the program rests on. The case is a
-      paired small-tier companion to Case 116 (Eurocat ATM) and
-      sits inside the C7 thread alongside the big-tier failures.
-    ],
+    [An upgrade changes what operators see and how they act. The utility and
+    INL brought operators, trainers, designers and engineers together to
+    examine that change in a simulator.#cn()],
+    [The team used static review followed by a dynamic workshop. One crew
+    worked with the existing system and then the prototype. Observations,
+    logs, surveys and discussion helped the team identify usability issues.#cn()],
+    [The workshops refined the interface and prepared it for formal verification
+    and validation. The crew and scenarios supplied design evidence within the
+    simulator setting.#cn()],
+    [The related conference paper specified a stand-alone training program to
+    be developed with the training organization and review of scenarios with
+    trainers and procedure writers. These were implementation plans.#cn()],
+    [A field decision would also need representative crews, validated
+    procedures, and assessment of performance after training and cutover.],
   ),
   beats: (
-    "Nuclear control-room modernization — safety case must survive the analog-to-digital transition",
-    "INL LWRS program produces per-subsystem human-factors V&V studies as small-tier deliverables",
-    "PPC and turbine-control upgrade: stand-alone operator training program, scenarios reviewed to confirm procedures need no modification",
-    "Small-tier per-subsystem evidence is the building block of the program-level fleet-modernization claim",
-    "The paper reports a process, not an outcome; generalization to other subsystems, plants, and products stays open",
-  ),
-  approaches: (
-    during: (
-      [Treat each subsystem upgrade as a per-subsystem human-factors V&V deliverable, not as a sub-task of the larger control-room modernization claim.],
-      [Specify the operator-task analysis the cutover has to satisfy before the upgrade ships, so the V&V evidence has a target the regulator can audit.],
-      [Document the conditioning factors — plant, operator population, subsystem boundary — explicitly, so the generalization question is honestly framed in the report.],
-    ),
-    after: (
-      [Roll the per-subsystem V&V studies into the program-level fleet-modernization safety case deliberately; the program-level claim cannot rest on un-rolled-up small-tier evidence.],
-      [Carry the process-not-outcome limit into any downstream citation; what the paper specifies is a method, conditional on the studied subsystem and population.],
-      [Track durability of the low-retraining finding under personnel rotation, procedure updates, and subsequent upgrades; the cutover is not finished when the digital system is in service.],
-    ),
+    "Digital modernization changes the work operators must do",
+    "Operators and designers review prototype displays together",
+    "A simulator workshop exposes usability issues",
+    "Formal validation and training remain distinct deliverables",
+    "Field readiness requires evidence beyond the workshop",
   ),
   references: (
-    [Ronald L. Boring (2014), "Human Factors Design, Verification, and Validation for Two Types of Control Room Upgrades at a Nuclear Power Plant," Proceedings of the Human Factors and Ergonomics Society Annual Meeting 58(1), pp. 2295–2299, doi:10.1177/1541931214581478 — the NUREG-0711 process for the paired plant-process-computer and turbine-control-system upgrade. Step 4 of the paper's implementation sequence is the source of the training claim verbatim: "A stand-alone training program will be developed in cooperation with the training organization. In addition, the scenarios will be reviewed by trainers and procedure writers to ensure that the operating procedures do not require modifications." The future tense is the paper's own.],
-    [Idaho National Laboratory, Light Water Reactor Sustainability Program reports on control-room modernization — series available via OSTI.],
-    [Nuclear Regulatory Commission (NUREG-0711), "Human Factors Engineering Program Review Model" — the regulatory framework the V&V deliverables are produced against.],
-    [O'Hara et al. (2008), "Human Factors Considerations with Respect to Emerging Technology in Nuclear Power Plants," NUREG/CR-6947 — peer-adjacent framing.],
+    [#link("https://lwrs.inl.gov/content/uploads/11/2024/03/LWRS_2014_M2_Report_Design_Phase_Control_Room_Modernization_Final_Release.pdf")[INL, Design Phase of Control Room Modernization (2014), section 2].],
+    [INL (2014), sections 2.4–2.5 and 3, workshops and measures.],
+    [INL (2014), section 4, design findings and lessons.],
+    [#link("https://doi.org/10.1177/1541931214581478")[Boring (2014), Human Factors Design, Verification, and Validation for Two Types of Control Room Upgrades at a Nuclear Power Plant], implementation sequence.],
   ),
-  quote: [The program-level claim cannot rest on un-rolled-up small-tier evidence. The per-subsystem V&V is the building block of the modernization safety case.],
-  quote-source: "Editors' synthesis of INL LWRS reporting.",
-  le-insight: [
-    The INL turbine-control paper is a small-tier C7 verification-as-deliverable case inside the LWRS nuclear-modernization program: the human-factors V\&V process carries the cutover, training included. The paper reports
-    the process and not its outcome, and the generalization beyond the
-    studied subsystem is the open question the program itself keeps
-    open.
-  ],
-  lens-approach: [
-    INL turbine-control upgrade is the C7 small-tier
-    transition case (induced 7.1; LENS D1/PT1).
-    LENS uses it in Domain 1 (Systems Analysis) for LEO-1 —
-    the operator-task analysis under the digital cutover is
-    the systems-analysis artifact the regulator consumes —
-    and in Domain 4 (Test and Evaluation) for LEO-4, since
-    the V\&V evidence is itself the measurement instrument
-    the program rests on. Pair with Case 116 (Eurocat) for
-    the small-tier C7 thread and with the LWRS big-tier
-    program case already in the corpus.
-  ],
-  literature-items: (
-    [INL LWRS turbine-control upgrade study (2014)],
-    [NUREG-0711 — Human Factors Engineering Program Review Model],
-    [O'Hara et al. (2008), NUREG/CR-6947 — emerging-tech HF considerations],
-  ),
+  scope-limit: [The workshop does not establish training gains, fleet-wide
+    transfer, or a post-cutover safety effect.],
+  le-insight: [Operator participation made gaps in the interface observable
+    before cutover. Learning engineering can use those observations to specify
+    practice and assessment alongside interface changes.],
+  lens-approach: [Map what operators need to recognize and communicate. Build
+    and instrument representative simulator tasks, then evaluate what changes
+    when the interface, procedures or practice change. Use those results to
+    refine the design and define the formal validation plan.],
   reflection-list: (
-    [Identify a control-system upgrade in your context whose cutover burden on the operator is the decisive constraint. What is the per-subsystem V&V deliverable that would settle the burden question, and what is its scope?],
-    [Specify the rollup logic from per-subsystem V&V evidence to a program-level modernization claim. The INL pattern teaches because the small-tier studies are the building blocks of a fleet-level claim — what would the equivalent be in your context?],
-    [The paper specifies a process and reports no outcome from it. What evidence (measured retraining burden, multi-plant replication, durability tracking under personnel rotation) would you require before treating the low-retraining expectation as a finding at all?],
+    [What evidence would let you tell a misleading display from an unfamiliar task?],
+    [What would the team need to observe before it could make a cutover decision?],
   ),
   courses: ("LEN 1", "LEN 3", "LEN 6"),
 )
@@ -173,26 +93,11 @@
   year: "1950s – present",
   domains-list: ("industrial",),
   modes-code: "NG",
-  impact: "Front-line signalling authority surfaces defects at the source within the work cycle; most activations never stop the line; the system exported globally with mixed fidelity",
+  impact: "A front-line signal summons a team leader during the work cycle; fixed-position stop allows a response before the line stops",
   diagram: dgm.dgm-andon,
   kind: "intervention",
   summary: [
-    The andon cord lets any assembly-line worker signal a defect. Under the
-    fixed-position stop system the line keeps moving: the pull lights the
-    station's andon and calls the team leader, and only a problem still
-    unresolved when the vehicle reaches the end of the work position stops
-    the line. Most activations stop nothing. The cord is trivially cheap;
-    the guaranteed response behind it is the design. What American
-    automakers imported in the 1980s and 1990s was the cord. What they
-    did not import was the response behind it: team leaders staffed on
-    the floor at a ratio that leaves them free to answer inside a cycle,
-    buffers thin enough that a defect cannot be parked downstream, and
-    standardized work to judge the anomaly against. Toyota's own accounts
-    add a cultural layer — no-blame root-cause analysis and the codified
-    "Five Whys" — and the two are entangled in every plant where the
-    system works. No study separates them. The Andon Cord is the
-    manufacturing counterpart of the Keystone nurse-authority
-    intervention (Case 19), and carries the same evidentiary limit.
+    In Toyota’s fixed-position system, a worker who detects a departure from standardized work can call for help. The signal summons the team leader while the line continues to move. The leader can resolve the problem within the work cycle or let the affected line segment stop at the designated position. At NUMMI, managers described frequent calls that did not stop the line. Some workers interviewed by Paul Adler described pressure to reset the cord without investigating. The case shows how a signal, response capacity, standardized work and permission to surface problems shape what workers can do. The contribution of each part to production quality is not separately measured.
   ],
   sections: (
     // -- Background --
@@ -220,7 +125,7 @@
       things that suppress reporting — the dread of halting production over a
       small problem, and the confusion of restarting a half-finished job.
       What the front-line worker holds is the authority to *summon*, backed
-      by a guaranteed response. The stop is the escalation, not the act.#cn()
+      by a design that calls for a response inside the work cycle. A stop is a possible escalation.#cn()
     ],
     // -- How It Worked --
     [
@@ -233,25 +138,11 @@
       gives the anomaly something to be measured against. Toyota's
       accounts add a cultural layer on top of these — no-blame
       root-cause analysis and the codified "Five Whys" — and
-      practitioners generally credit it. In every plant where the system
-      works the structural conditions and the cultural ones are present
-      together, and the record does not separate them.#cn()
+      practitioners generally credit it. The published accounts do not separate the contributions of staffing, work standards and the local treatment of workers who raise problems.#cn()
     ],
     // -- The Evidence --
     [
-      The evidence is thinner than the story. Toyota's Georgetown plant is
-      widely reported to log andon activations in the thousands per day
-      against a handful per week at comparable U.S. plants — figures that trace
-      to a 2007 BBC report and a since-removed plant-tour page, not to
-      audited data. NUMMI is the usual proof: GM's Fremont plant closed in
-      1982; the joint venture reopened it in 1984 with approximately 85 percent of the same laid-off UAW workforce and came within reach of Takaoka's quality.
-      But NUMMI changed everything at once — Toyota management, team
-      structure, worker-authored standardized work, a no-layoff commitment,
-      and training trips to Takaoka. No study isolates the cord's marginal
-      contribution, and much of the mechanism narrative traces to Toyota's
-      own account of itself. The claim the record supports is narrow: a
-      reporting channel with a guaranteed, non-punitive response gets used,
-      and one without such a response does not.#cn()
+      Evidence about use differs within the same plant. In Adler's NUMMI field study, plant manager Gary Convis described many pulls resolved without a stop. Worker critics reported pressure to avoid pulls and team leaders resetting the cord without checking the reason. These accounts show how response practice could depart from the formal design. They do not estimate how common such departures were or the isolated effect of the cord.#cn()
     ],
     // -- What Transferred --
     [
@@ -278,10 +169,11 @@
     [Liker, J. (2020), _The Toyota Way_ (2nd ed.) — the andon cord, the cultural pairing, and the American imitation (paraphrased).],
     [Shingo, S. (1989), _A Study of the Toyota Production System_ — the technical mechanism.],
     [Spear, S. & Bowen, H. (1999), "Decoding the DNA of the Toyota Production System," _HBR_ — the response protocol and embedded learning.],
-    [Adler, P. (1993), "Time-and-Motion Regained," _HBR_ 71(1) — NUMMI observed from the floor; the rehired workforce, the team structure, and the standardized-work practice that changed alongside the signalling system.],
+    [#link("https://faculty.marshall.usc.edu/Paul-Adler/research/NUMMI%28ROB%29-1.pdf")[Adler, The Learning Bureaucracy: New United Motors Manufacturing, Inc.] — manager and worker accounts of responding to andon calls.],
     [Womack & Jones (1996), _Lean Thinking_ — diffusion and the limits of surface imitation.],
     [Rother, M. (2009), _Toyota Kata_ — the routines that sustain the practice.],
     [NASA Engineering and Safety Center / NHTSA (2011), _Technical Assessment of Toyota Electronic Throttle Control Systems_ — the unintended-acceleration review underlying the scope limit.],
+    [#link("https://www.lean.org/downloads/35.pdf")[John Shook’s first-person NUMMI account] — standardized work and the fixed-position response.],
   ),
   quote: [The cord costs almost nothing. Everything that makes it work — a responder with time to answer, a buffer thin enough that the signal cannot be absorbed — is the part that costs.],
   quote-source: "Editors' synthesis",
@@ -296,6 +188,8 @@
     settles.
   ],
   lens-approach: [
+    Andon is documented performance support with an embedded opportunity to learn from problems. To test that learning mechanism, sample pulls and measure correct recognition, response quality, repeat defects and whether observations lead to revised work. Include worker accounts of pressure to suppress or reset signals.
+
     LENS uses the Andon Cord in LEN 2 as the worked example of a
     signalling channel designed together with its response, in LEN 8 for
     cross-domain transfer — where the student's task is to price the
@@ -528,7 +422,7 @@
   year: "2021 – present",
   domains-list: ("tech",),
   modes-code: "TH",
-  impact: "Twenty million GitHub Copilot users by mid-2025, plus Cursor and peers; productivity gains documented; security and correctness implications still being characterized",
+  impact: "Studies report different effects on coding speed and security; a randomized study finds weaker immediate skill acquisition under one form of assistance",
   diagram: dgm.dgm-compare(
     "short term",
     "more output",
@@ -542,20 +436,7 @@
   lens-anchor: "D3/PT6",
   leo-anchor: "LEO-3",
   summary: [
-    AI-augmented coding tools — GitHub Copilot, Cursor, Codeium, and peers
-    — represent the largest real-time experiment in human-AI collaboration
-    in this book, with twenty million Copilot users alone by mid-2025.
-    Published studies (Peng et al. 2023) document real short-term
-    productivity gains; other work (Pearce et al. 2022) finds a substantial
-    share of AI-generated completions in security-sensitive settings contain
-    vulnerabilities, though a controlled study (Sandoval et al. 2023) found
-    AI assistance did not significantly raise the rate of critical security
-    bugs. The capability
-    question is open: are developers becoming more capable, or more
-    dependent? The short-term gains are real; the long-term consequences —
-    especially for those who learn the craft with these tools always
-    available — are not yet known. The discipline is being asked to define
-    good before the longitudinal evidence is in.
+    AI coding assistance affects the task people can complete and the skills they practice while completing it. Peng and colleagues found faster completion on a single JavaScript server task, while METR found a 19% increase in time for experienced developers using early-2025 tools on familiar open-source projects. Those settings answer different questions. In a 2026 randomized study of learning a new Python library, Shen and Tamkin found lower immediate mastery with AI access and no statistically significant average speed gain. Security studies also differ by task and by whether they examine generated suggestions or users' completed work. Delayed retention, transfer and workforce effects remain open.
   ],
   sections: (
     // -- The Shift --
@@ -598,7 +479,7 @@
       et al. (2023) found a "jagged frontier" in professional LLM use:
       performance improves on tasks inside the tool's competence and
       degrades on tasks just outside it, where users over-trust the output.
-      The short-term gains are real; the long-term capability consequences
+      Short-term effects vary by tool, task and user; the long-term capability consequences
       remain uncharacterized — and the jagged frontier is hard to navigate
       precisely because its edge is invisible from inside the task, so the
       user cannot tell when they have crossed from where the tool helps to
@@ -648,16 +529,19 @@
     [Dell'Acqua et al. (2023), "Navigating the Jagged Technological Frontier" (HBS / BCG) — professional LLM use.],
     [METR (2025), "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity," arXiv:2507.09089 — the randomized trial finding a 19% slowdown against a self-reported speedup.],
     [Sandoval et al. (2023), "Lost at C," USENIX Security — AI assistance did not significantly increase critical security-bug rates.],
+    [#link("https://arxiv.org/abs/2601.20245")[Shen and Tamkin, How AI Impacts Skill Formation] (2026 preprint), randomized Python-library study.],
+    [#link("https://metr.org/blog/2026-02-24-uplift-update/")[METR’s 2026 follow-up design update] — tool changes, selection and measurement limits.],
   ),
   quote: [AI assistance changes what developers can do; it may also change what they need to know.],
   quote-source: "Editors' synthesis",
   le-insight: [
-    AI-augmented coding is the live test case for human-AI teaming in professional knowledge work. The short-term gains are
-    real. The long-term capability question — does the tool make the
+    AI-augmented coding is the live test case for human-AI teaming in professional knowledge work. The studies measure different short-term outcomes in different settings. The long-term capability question — does the tool make the
     operator more capable, or more dependent — is the question the
     discipline must learn to ask and answer.
   ],
   lens-approach: [
+    Distinguish aided productivity and security from the developer’s unaided knowledge and judgment. In a prospective study, compare explanation-first assistance, fuller delegation and unaided practice, then assess both work quality and delayed debugging or transfer. Shen and Tamkin's immediate quiz result informs the hypothesis without settling long-term effects.
+
     The teaching point is a measurement-design problem, and it is the one that decides the rest: productivity metrics count output and so cannot
     distinguish a developer whose skill is growing from one whose skill
     is quietly eroding under augmentation. The learning engineer's task
@@ -678,11 +562,7 @@
     [Pearce et al. (2022)],
     [Dell'Acqua et al. (2023), "Navigating the Jagged Technological Frontier" (HBS / BCG study on professional use of LLMs)],
   ),
-  reflection-list: (
-    [In your domain, identify a class of practitioners whose work is currently being augmented by AI tools. What evidence would tell you whether their capability is growing or eroding?],
-    [Design the longitudinal study that would distinguish capability growth from capability erosion in an AI-augmented professional practice.],
-    [The "jagged frontier" is hard to navigate because its edge is invisible from inside the task. Design a signal or practice that would tell a practitioner in your domain when they have crossed from where the tool helps to where it misleads.],
-  ),
+  reflection-list: ([How would you measure speed with assistance and skill without it?], [What follow-up task would test retention?]),
   courses: ("LEN 10", "LEN 2", "LEN 8"),
   scale: "big",
 )

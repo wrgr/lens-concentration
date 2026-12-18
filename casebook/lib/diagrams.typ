@@ -77,14 +77,14 @@
 // ============================================================
 
 #let dgm-737max = diagram-frame(
-  caption: "MCAS — capability engineered out at four decision points",
+  caption: "737 MAX — assumptions that shaped the crew response",
   cetz.canvas({
     import cetz.draw: *
     let nodes = (
-      (1, "MCAS\nundisclosed"),
-      (3.5, "Removed\nfrom manual"),
-      (6, "No simulator\ntraining"),
-      (8.5, "Single-AOA\nsensor logic"),
+      (1, "Single-sensor\nMCAS input"),
+      (3.5, "Repeated\ntrim authority"),
+      (6, "Omitted from\noriginal manuals"),
+      (8.5, "No simulator\ndifferences training"),
     )
     line((0.4, 1), (9.2, 1), stroke: 0.6pt + dgm-rule)
     for (x, lab) in nodes {
@@ -137,7 +137,7 @@
 // ============================================================
 
 #let dgm-crm = diagram-frame(
-  caption: "Authority gradient flattened; communication closes the loop",
+  caption: "CRM gives crew members an explicit way to share and challenge information",
   cetz.canvas({
     import cetz.draw: *
     content((1.5, 3.4), text(font: sans, size: 6.5pt, fill: dgm-dim, tracking: 1pt, upper("before")), anchor: "south")
@@ -154,8 +154,7 @@
     circle((8.0, 2.0), radius: 0.14, fill: dgm-accent, stroke: none)
     content((4.9, 1.7), text(font: sans, size: 6pt, fill: dgm-ink, "FO"), anchor: "north")
     content((8.1, 1.7), text(font: sans, size: 6pt, fill: dgm-ink, "Capt"), anchor: "north")
-    outcome-mark("good", 4.1, 0.62)
-    content((6.5, 0.6), text(font: serif, size: 9pt, style: "italic", fill: dgm-good, "83% — CAST portfolio, 1998–2008"))
+    content((6.5, 0.6), text(font: serif, size: 8pt, style: "italic", fill: dgm-ink, "Practice and assess team coordination"))
   })
 )
 
@@ -180,19 +179,16 @@
 )
 
 #let dgm-keystone = diagram-frame(
-  caption: "Bloodstream-infection rate across 103 Michigan ICUs",
+  caption: "Michigan Keystone reported median infections per 1,000 catheter-days (Pronovost et al., 2006)",
   cetz.canvas({
     import cetz.draw: *
-    line((0.5, 0.6), (9, 0.6), stroke: 0.6pt + dgm-rule)
-    line((0.5, 0.6), (0.5, 3.4), stroke: 0.6pt + dgm-rule)
-    let drop = ((0.7, 3.0), (1.5, 2.85), (2.4, 2.3), (3.5, 1.6), (5, 1.0), (7, 0.78), (9, 0.7))
-    line(..drop, stroke: 1.2pt + dgm-good)
-    line((2.4, 0.6), (2.4, 3.3), stroke: (paint: dgm-ink, thickness: 0.5pt, dash: "dashed"))
-    content((2.4, 3.4), text(font: sans, size: 6pt, fill: dgm-ink, "checklist + nurse authority"), anchor: "south")
-    content((9, 0.4), text(font: sans, size: 6pt, fill: dgm-dim, tracking: 1pt, upper("18 months")), anchor: "north-east")
-    content((0.3, 3.4), text(font: sans, size: 6pt, fill: dgm-dim, tracking: 1pt, upper("rate")), anchor: "south-east")
-    outcome-mark("good", 5.55, 1.7)
-    content((6.5, 1.7), text(font: serif, size: 9pt, style: "italic", fill: dgm-good, "≈ zero"))
+    line((0.8, 0.6), (8.6, 0.6), stroke: 0.6pt + dgm-rule)
+    rect((1.5, 0.6), (3.1, 2.75), fill: dgm-ink, stroke: none)
+    content((2.3, 2.95), text(font: sans, size: 8pt, fill: dgm-ink, "2.7"), anchor: "south")
+    circle((6.7, 0.6), radius: 0.11, fill: dgm-good, stroke: none)
+    content((6.7, 0.85), text(font: sans, size: 8pt, fill: dgm-good, "0"), anchor: "south")
+    content((2.3, 0.42), text(font: sans, size: 6.5pt, fill: dgm-dim, "Baseline"), anchor: "north")
+    content((6.7, 0.42), text(font: sans, size: 6.5pt, fill: dgm-dim, "At 3 months"), anchor: "north")
   })
 )
 
@@ -220,17 +216,20 @@
 // ============================================================
 
 #let dgm-fitzgerald = diagram-frame(
-  caption: "Surface Warfare Officer training, 2003 → 2017",
+  caption: "Surface Warfare Officer training before the two 2017 collisions (GAO-20-154)",
   cetz.canvas({
     import cetz.draw: *
-    // Two horizontal bars showing training hours decreasing
-    rect((0.5, 2.4), (8.5, 2.9), fill: dgm-ink, stroke: none)
-    content((0.5, 3.1), text(font: sans, size: 6.5pt, fill: dgm-ink, "1990s — classroom + simulator course"), anchor: "south-west")
-    rect((0.5, 1.2), (1.6, 1.7), fill: dgm-accent, stroke: none)
-    content((0.5, 1.9), text(font: sans, size: 6.5pt, fill: dgm-accent, "2003 — CD-ROM self-study"), anchor: "south-west")
-    line((4, 0.5), (4, 3.4), stroke: (paint: dgm-rule, thickness: 0.4pt, dash: "dashed"))
-    outcome-mark("adverse", 4.9, 0.55)
-    content((6.2, 0.55), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "17 sailors dead"))
+    let stages = (
+      (1.2, "2003", "Computer-based\nshipboard instruction"),
+      (4.7, "2010", "Classroom and simulator\ntraining resumes"),
+      (8.0, "2017", "174 required hours\nof ship-driving training"),
+    )
+    line((1.2, 1.5), (8.0, 1.5), stroke: 0.6pt + dgm-rule)
+    for (x, year, label) in stages {
+      circle((x, 1.5), radius: 0.14, fill: dgm-accent, stroke: none)
+      content((x, 2.0), text(font: sans, size: 7pt, weight: "bold", fill: dgm-ink, year), anchor: "south")
+      content((x, 1.2), text(font: sans, size: 6.5pt, fill: dgm-ink, label), anchor: "north")
+    }
   })
 )
 
@@ -483,7 +482,7 @@
 // ============================================================
 
 #let dgm-inbloom = diagram-frame(
-  caption: "$100M of working technology; a coalition of nine shrank to three",
+  caption: "Nine announced partners withdrew or disavowed participation",
   cetz.canvas({
     import cetz.draw: *
     // central hub
@@ -500,7 +499,7 @@
       line((cx - 0.18, cy + 0.18), (cx + 0.18, cy - 0.18), stroke: 1pt + dgm-accent-soft)
     }
     outcome-mark("adverse", 1.9, 0.15)
-    content((4.7, 0.3), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "the tech worked; the governance did not"), anchor: "north")
+    content((4.7, 0.3), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "student data, disputed terms"), anchor: "north")
   })
 )
 
@@ -815,30 +814,29 @@
 )
 
 #let dgm-gsu = diagram-frame(
-  caption: "Graduation rate, with equity as a primary constraint",
+  caption: "GPS Advising routes a signal to a person who can offer help",
   cetz.canvas({
     import cetz.draw: *
-    line((0.5, 0.6), (9, 0.6), stroke: 0.4pt + dgm-rule)
-    line((0.5, 0.6), (0.5, 3.4), stroke: 0.4pt + dgm-rule)
-    // 32 → 54
-    let pts = ((1.0, 1.1), (2.5, 1.4), (4.0, 1.9), (5.5, 2.4), (7.0, 2.7), (8.5, 2.9))
-    line(..pts, stroke: 1.2pt + dgm-good)
-    content((1.0, 1.35), text(font: sans, size: 6pt, fill: dgm-good, "32%"), anchor: "south-west")
-    outcome-mark("good", 8.85, 2.78)
-    content((8.5, 2.9), text(font: sans, size: 6pt, fill: dgm-good, "54%"), anchor: "south-east")
-    content((4.7, 3.2), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "equity gap eliminated"))
+    let stages = ((1.55, "Academic signal"), (4.7, "Advisor review"), (7.85, "Offer of support"))
+    for (x, label) in stages {
+      rect((x - 1.25, 1.5), (x + 1.25, 2.25), fill: dgm-panel-alt, stroke: 0.5pt + dgm-rule)
+      content((x, 1.88), text(font: sans, size: 7pt, fill: dgm-ink, label))
+    }
+    content((3.13, 1.88), text(font: sans, size: 8pt, fill: dgm-dim, "→"))
+    content((6.27, 1.88), text(font: sans, size: 8pt, fill: dgm-dim, "→"))
+    content((4.7, 0.75), text(font: serif, size: 8pt, style: "italic", fill: dgm-dim, "The student decides whether to use the support."))
   })
 )
 
 #let dgm-cogtutor = diagram-frame(
-  caption: "Theory → engineering → evidence → scale",
+  caption: "A skill model informed a blended curriculum tested in schools",
   cetz.canvas({
     import cetz.draw: *
     let stages = (
       (1.0, "ACT-R"),
       (3.4, "Tutor"),
       (5.8, "RCT"),
-      (8.2, "2,600\ndistricts"),
+      (8.2, "Year 2\nresult"),
     )
     for i in range(stages.len()) {
       let (x, lab) = stages.at(i)
@@ -849,7 +847,7 @@
       }
     }
     outcome-mark("good", 9.1, 2.0)
-    content((4.7, 0.5), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "the LE process working as intended"), anchor: "north")
+    content((4.7, 0.5), text(font: serif, size: 9pt, style: "italic", fill: dgm-ink, "high-school gain; package effect, not software alone"), anchor: "north")
   })
 )
 
