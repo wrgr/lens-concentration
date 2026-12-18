@@ -8,15 +8,16 @@ Format: JHU SOE `SyllabusTemplate_2026.docx`. Required sections, in order: SOE l
 
 | Course | File | State |
 | --- | --- | --- |
-| LEN 1 | `LEN01_Principles_Syllabus.docx` | **Spring 2027, revised December 16, 2026.** The 15-week course has seven modules and five unchanged CLOs. Its 23 assignments total 100 points across projects (68), Reflections (14), Hypothes.is (14), and individual check-ins (4). Rubrics use Excellent, Proficient, Developing, Beginning, and No Evidence with whole and half points. Projects have separate criteria. Each 2-point activity receives one overall rating. The syllabus includes the current weekly cases, reading assignments, disclosure policy, and meeting windows. The course description, objective mappings, and university grade scale are unchanged. |
-| LEN 1 filing | `LEN01_CPC_Course_Proposal_approved.pdf` | The approved CPC new-course proposal (seven-CLO version, 20/20/20/30/10 weights). The CLO set and weights changed in the September redesign; CPC does not need the revised syllabus (editor decision, 2026-09-11; CLOs and weights are course-owned) |
+| LEN 1 | [Spring 2027 syllabus](LEN01_Principles_Syllabus.docx) | **December 18, 2026.** Seven CLOs with the approved PLO mappings, seven modules, 15 weeks and 23 assignments totaling 100 points. Projects earn 68, reflections 14, annotations 14 and check-ins 4. |
+| LEN 1 alignment | [Spring 2027 assessment map](../decisions/12_len01_assessment_map.md) | All 27 module outcomes, seven course objectives and 23 graded assignments. |
+| LEN 1 filing | [Original CPC proposal](LEN01_CPC_Course_Proposal_approved.pdf) | The current syllabus follows the faculty-supplied table, including the shorter CLO 4 and the December 18 wording edits to CLOs 6 and 7. The syllabus lists current assessment names and weights. |
 | LEN 2–10 | — | **Not regenerated.** The June 2026 drafts carry v1 tags, 14-week schedules, and the pre-template format |
 
 ## Conventions
 
 **Objective tiers.** PLO (program) → LEO (concentration) → CLO (course) → MLO (module). Doc 2 §4. The syllabus carries CLOs and inherits PLOs; MLOs live in the module guide and Canvas, not here.
 
-**The alignment table's five rows are a default, not a cap.** LEN 1 used seven until the September 2026 redesign; it now uses five.
+**Alignment table.** LEN 1 uses all seven approved rows.
 
 **Term length is 15 weeks**, organized in LEN01 as seven modules with week ranges. The template's outline column is headed *Session/Module + Week(s)/Dates* and takes both.
 
@@ -26,7 +27,7 @@ Format: JHU SOE `SyllabusTemplate_2026.docx`. Required sections, in order: SOE l
 
 **The syllabus `.docx` has no `.md` source.** Edits are made in the docx itself (python-docx or Word) and logged in the Status row; this is the one `lens_program/` docx that is not regenerated from Markdown.
 
-**Divergences from the documents of record are visible.** LEN 1 carries PLO 4.2 with a dagger and a footnote naming the pending doc 2 edit. A syllabus may run ahead of the record; it may not do so silently.
+**PLO 4.2.** The final briefing for a mixed audience carries this outcome under CLO 6.
 
 ## Before regenerating LEN 2–10
 

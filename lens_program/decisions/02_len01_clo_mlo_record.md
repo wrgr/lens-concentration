@@ -30,7 +30,9 @@ Every syllabus, every casebook `lens-anchor` field, and every rubric line carryi
 
 ---
 
-## 2. CLOs
+## 2. CLOs in the September 2026 design (historical)
+
+**Spring 2027.** Use the [seven course objectives and assessment map](12_len01_assessment_map.md) and [syllabus](../syllabi/LEN01_Principles_Syllabus.docx). The statements below preserve the September design for historical reference.
 
 LEN 1 serves **LEO-1** (Systems Analysis) and **LEO-2** (Iterative Development), and **PLO-1, PLO-2, PLO-3**, per doc 2 §5.2.
 
@@ -55,14 +57,14 @@ MLOs live in the module guide and Canvas, not the syllabus. Module grain, 2 to 4
 | Module | Weeks | Title | CLOs |
 | --- | --- | --- | --- |
 | 1 | 1–2 | Framing Capability | 1 |
-| 2 | 3–4 | What the Science of Learning Contributes | 2 |
-| 3 | 5–6 | Seeing the System | 3 |
-| 4 | 7–9 | Measuring Capability | 4 |
-| 5 | 10–11 | Designing and Building an Intervention | 2, 5 |
-| 6 | 12–13 | Evaluating and Refining | 5 |
-| 7 | 14–15 | Making the Case | 5 |
+| 2 | 3–4 | What the Science of Learning Contributes | 4 |
+| 3 | 5–6 | Seeing the System | 2, 3 |
+| 4 | 7–9 | Measuring Capability | 5 |
+| 5 | 10–11 | Designing and Building an Intervention | 4, 5 |
+| 6 | 12–13 | Evaluating and Refining | 5, 7 |
+| 7 | 14–15 | Making the Case | 5, 6, 7 |
 
-See [decision 10](10_len01_seven_module_authoring.md) for authorization, unchanged assessments, Capability Matters explorations, and the Week 7 case replacement. Sections 1, 4, and 5 preserve earlier development findings; they are not a current build-status checklist.
+See [decision 10](10_len01_seven_module_authoring.md) for the October authorization, Capability Matters explorations, and the Week 7 case replacement. Sections 1, 4, and 5 preserve earlier development findings; they are not a current build-status checklist.
 
 ---
 
