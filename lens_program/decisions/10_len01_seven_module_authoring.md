@@ -7,18 +7,18 @@ The course owner authorized this structure on October 13, 2026, while requesting
 | Module | Weeks | Title | CLOs |
 | --- | --- | --- | --- |
 | 1 | 1–2 | Framing Capability | 1 |
-| 2 | 3–4 | What the Science of Learning Contributes | 2 |
-| 3 | 5–6 | Seeing the System | 3 |
-| 4 | 7–9 | Measuring Capability | 4 |
-| 5 | 10–11 | Designing and Building an Intervention | 2, 5 |
-| 6 | 12–13 | Evaluating and Refining | 5 |
-| 7 | 14–15 | Making the Case | 4, 5 |
+| 2 | 3–4 | What the Science of Learning Contributes | 4 |
+| 3 | 5–6 | Seeing the System | 2, 3 |
+| 4 | 7–9 | Measuring Capability | 5 |
+| 5 | 10–11 | Designing and Building an Intervention | 4, 5 |
+| 6 | 12–13 | Evaluating and Refining | 5, 7 |
+| 7 | 14–15 | Making the Case | 5, 6, 7 |
 
-The complete cycle—Understand → Map → Design → Build → Instrument → Experiment → Evaluate → Understand, with 8. Refine throughout—spans Modules 5–6. Module 5 explicitly revisits the learning-sciences principle under constraint from CLO 2; Module 6 evaluates, revises, and documents the cycle. The Module 7 Gates analysis assesses CLO 4. The recommendation and peer reviews assess CLO 5.
+The cycle runs from Understand through Map, Design, Build, Instrument, Experiment and Evaluate, then returns to Understand. Step 8, Refine, applies throughout. Module 4 begins the evidence plan for CLO 5. Modules 5 and 6 carry out the cycle. The Module 7 Gates analysis addresses CLO 6, the deployment recommendation addresses CLO 7 and peer feedback addresses CLO 5.
 
 ## October 2026 baseline
 
-The [December assessment map](12_len01_assessment_map.md) replaces the point scale and deadlines below for Spring 2027. The module sequence remains in effect. Decision 12 gives the revised wording of the five CLOs and the comparison with the original seven.
+Use the [December assessment map](12_len01_assessment_map.md) for Spring 2027. The original October planning assumptions below are historical.
 
 - Course title and numbers: Principles of Learning Engineering for Next-Generation Systems, ED.893.660 / ED.893.860.
 - Fifteen teaching weeks, five CLO statements, and the adopted concentration objectives.

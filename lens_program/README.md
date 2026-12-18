@@ -1,5 +1,7 @@
 # LENS Core Guiding Documents
 
+**Spring 2027 LEN01 delivery.** Use the [seven course objectives and current assessment map](decisions/12_len01_assessment_map.md). The September history below records an earlier course design.
+
 > **STATUS: doc 1 v2.6, doc 2 v2.9 (September 2026 — ADOPTED).** The LEN 1 redesign (seven CLOs to five: frame, measure, build) and the associated concentration changes were approved by the program director (J. Diamond) in September 2026, closing the program-owner round-trip that had been open on the v2.1 through v2.9 changes. These documents are now the current record. Highlights of the adopted batch: the eight-step iterative engineering cycle in LEO-2 (now the concentration's core diagram); the governance-objection diagnostic re-homed from LEO-1 (1.5) to LEO-5 (5.7); LEO-4 renamed Data, Measurement, and Evaluation; LEN 4 recorded as the shared LDT methods course; and the LEN 1 five-CLO redesign. Source of record: JHU SOE LDT/LENS program documentation; PLO text follows the LDT Program Learning Objectives of record dated 03-06-2025. Versions are tracked inline via a `Change Log` at the bottom of docs 1 and 2; prior prose is retrievable from git history. The `.docx` companions are regenerated from the `.md`. Decision records are in `decisions/`.
 
 The complete, synced set. The five competencies, their names, taglines, and the LEO (LENS Educational Objective — the concentration-level objective tier; see doc 2 §4) crosswalk
